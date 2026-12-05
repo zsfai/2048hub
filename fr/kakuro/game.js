@@ -207,7 +207,8 @@
 
   function buildBoard() {
     boardEl.innerHTML = "";
-    boardEl.style.gridTemplateColumns = "repeat(" + state.cols + ", auto)";
+    boardEl.style.gridTemplateColumns = "repeat(" + state.cols + ", minmax(0, 1fr))";
+    boardEl.style.setProperty("--cols", String(state.cols));
     boardEl.setAttribute("data-cols", String(state.cols));
     cellEls = [];
     for (var r = 0; r < state.rows; r++) {

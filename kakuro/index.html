@@ -109,7 +109,7 @@
     data-msg-notes="Notes"
     data-msg-hint-none="No empty cell left">
     <h1>Kakuro</h1>
-    <p class="tagline">Cross-sum number puzzle · Easy to Expert</p>
+    <p class="tagline">Cross-sum number puzzle</p>
     <div class="toolbar">
       <label class="diff-label">Difficulty
         <select id="difficulty" aria-label="Difficulty">
@@ -134,11 +134,18 @@
       <button type="button" id="btn-check">Check</button>
       <button type="button" id="btn-new" class="primary">New Puzzle</button>
     </div>
+    <a class="pro-link" href="https://kakuro.pro/" target="_blank" rel="noopener">
+      <span>
+        <span class="pro-link__label">Professional version</span>
+        <span class="pro-link__host">kakuro.pro</span>
+      </span>
+      <span class="pro-link__go">Open →</span>
+    </a>
   </main>
   <script src="./game.js"></script>
   <script src="../hub-bar.js" defer></script>
 
-  <section class="geo-seo" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+  <section class="geo-seo">
     <h2 style="font-size:1.15rem;margin:0 0 8px;">Kakuro on 2048 Hub</h2>
     <p>Cross-sum Kakuro with Easy, Medium, Hard, and Expert boards, pencil notes, undo, and hints. Free on 2048 Hub.</p>
     <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
@@ -148,7 +155,7 @@
       <h4 style="font-size:0.95rem;margin:12px 0 4px;">Is Kakuro free?</h4>
       <p style="margin:0 0 8px;">Yes. Play in the browser on 2048 Hub.</p>
     </div>
-    <p style="margin-top:12px;font-size:0.9rem;">Professional version: <a href="https://kakuro.pro/" target="_blank" rel="noopener">Kakuro · kakuro.pro</a></p>
+    <p class="pro-inline"><a href="https://kakuro.pro/" target="_blank" rel="noopener">Professional Kakuro · kakuro.pro</a></p>
     <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/">← Home · 2048 Hub</a></p>
   </section>
 </body>
