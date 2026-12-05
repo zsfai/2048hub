@@ -79,11 +79,11 @@ GAME_META = {
         "Nerdleを無料でオンラインプレイ。8文字の数式を6回以内に当てるWordle風数字パズル。",
     ),
     "sudoku": (
-        "Sudoku | 2048 Hub",
+        "数独 | 2048 Hub",
         "数独を無料でオンラインプレイ。かんたん・ふつう・むずかしい、メモ・ヒント・タイマー付き。",
     ),
     "kakuro": (
-        "Kakuro | 2048 Hub",
+        "カックロ | 2048 Hub",
         "カックロを無料でオンラインプレイ。合計が合うように1〜9を埋めるクロスサムパズル。",
     ),
 }
@@ -143,7 +143,6 @@ TEXT_REPLACEMENTS = [
     ("Controls:", "操作:"),
     ("movement", "移動"),
     # Geometry dash
-    ("Question", "質問"),
     ("...", "読み込み中..."),
     # Astro-math / couch - common buttons
     ("Start Game", "ゲーム開始"),
@@ -315,6 +314,12 @@ def patch_index_meta(html: str, slug: str) -> str:
     html = re.sub(
         r'property="og:title" content="[^"]*"',
         f'property="og:title" content="{title}"',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'property="og:url" content="[^"]*"',
+        f'property="og:url" content="{SITE}/ja/{slug}/"',
         html,
         count=1,
     )
