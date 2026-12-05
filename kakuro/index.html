@@ -12,26 +12,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kakuro | 2048 Hub</title>
-  <meta name="description" content="Play Kakuro online for free. Cross-sum number puzzles with Easy, Medium, and Hard grids—fill cells so each run adds up without repeating digits." />
+  <meta name="description" content="Play Kakuro online for free. Cross-sum puzzles from Easy to Expert with pencil notes, undo, hints, and larger irregular grids." />
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://2048hub.com/kakuro/">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://2048hub.com/kakuro/">
   <meta property="og:title" content="Kakuro | 2048 Hub">
-  <meta property="og:description" content="Play Kakuro online for free. Cross-sum number puzzles with Easy, Medium, and Hard grids—fill cells so each run adds up without repeating digits.">
+  <meta property="og:description" content="Play Kakuro online for free. Cross-sum puzzles from Easy to Expert with pencil notes, undo, hints, and larger irregular grids.">
   <meta property="og:site_name" content="2048 Hub">
   <meta property="og:image" content="https://2048hub.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kakuro | 2048 Hub" />
-  <meta name="twitter:description" content="Play Kakuro online for free. Cross-sum number puzzles with Easy, Medium, and Hard grids—fill cells so each run adds up without repeating digits." />
+  <meta name="twitter:description" content="Play Kakuro online for free. Cross-sum puzzles from Easy to Expert with pencil notes, undo, hints, and larger irregular grids." />
   <link rel="stylesheet" href="./style.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "Kakuro",
-  "description": "Cross-sum Kakuro puzzles with Easy, Medium, and Hard boards. Fill runs so sums match without repeating 1–9. Free on 2048 Hub.",
+  "description": "Cross-sum Kakuro with Easy, Medium, Hard, and Expert boards, pencil notes, undo, and hints. Free on 2048 Hub.",
   "url": "https://2048hub.com/kakuro/",
   "applicationCategory": "Game",
   "operatingSystem": "Web Browser",
@@ -64,7 +64,7 @@
       "name": "How do you play Kakuro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run."
+        "text": "Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run. Use pencil notes and undo on tougher Expert grids."
       }
     },
     {
@@ -106,15 +106,17 @@
     data-msg-win="Puzzle complete!"
     data-msg-ok="Looking good"
     data-msg-errors="Conflicts or wrong sums"
+    data-msg-notes="Notes"
     data-msg-hint-none="No empty cell left">
     <h1>Kakuro</h1>
-    <p class="tagline">Cross-sum number puzzle</p>
+    <p class="tagline">Cross-sum number puzzle · Easy to Expert</p>
     <div class="toolbar">
       <label class="diff-label">Difficulty
         <select id="difficulty" aria-label="Difficulty">
           <option value="easy">Easy</option>
           <option value="medium" selected>Medium</option>
           <option value="hard">Hard</option>
+          <option value="expert">Expert</option>
         </select>
       </label>
       <div id="timer" aria-live="polite">Time: 0s</div>
@@ -125,7 +127,9 @@
     <p id="status" role="status" aria-live="polite"></p>
     <div id="numpad" aria-label="Number pad"></div>
     <div class="actions">
+      <button type="button" id="btn-notes" aria-pressed="false">Notes</button>
       <button type="button" id="btn-erase">Erase</button>
+      <button type="button" id="btn-undo">Undo</button>
       <button type="button" id="btn-hint">Hint</button>
       <button type="button" id="btn-check">Check</button>
       <button type="button" id="btn-new" class="primary">New Puzzle</button>
@@ -136,11 +140,11 @@
 
   <section class="geo-seo" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
     <h2 style="font-size:1.15rem;margin:0 0 8px;">Kakuro on 2048 Hub</h2>
-    <p>Cross-sum Kakuro puzzles with Easy, Medium, and Hard boards. Fill runs so sums match without repeating 1–9. Free on 2048 Hub.</p>
+    <p>Cross-sum Kakuro with Easy, Medium, Hard, and Expert boards, pencil notes, undo, and hints. Free on 2048 Hub.</p>
     <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
     <div>
       <h4 style="font-size:0.95rem;margin:12px 0 4px;">How do you play Kakuro?</h4>
-      <p style="margin:0 0 8px;">Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run.</p>
+      <p style="margin:0 0 8px;">Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run. Use pencil notes and undo on tougher Expert grids.</p>
       <h4 style="font-size:0.95rem;margin:12px 0 4px;">Is Kakuro free?</h4>
       <p style="margin:0 0 8px;">Yes. Play in the browser on 2048 Hub.</p>
     </div>

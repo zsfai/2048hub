@@ -2,39 +2,38 @@
 <html lang="fr">
 
 <head>
+  <meta property="og:locale" content="fr_FR">
   <link rel="alternate" hreflang="en" href="https://2048hub.com/kakuro/">
   <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/kakuro/">
   <link rel="alternate" hreflang="es" href="https://2048hub.com/es/kakuro/">
   <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/kakuro/">
   <link rel="alternate" hreflang="it" href="https://2048hub.com/it/kakuro/">
   <link rel="alternate" hreflang="x-default" href="https://2048hub.com/kakuro/">
-
-  <meta property="og:locale" content="fr_FR">
   <meta name="twitter:image" content="https://2048hub.com/og-image.png">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kakuro | 2048 Hub</title>
-  <meta name="description" content="Kakuro gratuit : remplissez les cases pour que chaque somme corresponde sans répéter les chiffres.">
+  <meta name="description" content="Kakuro gratuit de Facile à Expert, avec notes, annuler et indices. Sommes croisées dans le navigateur.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://2048hub.com/fr/kakuro/">
-  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://2048hub.com/fr/kakuro/">
   <meta property="og:title" content="Kakuro | 2048 Hub">
-  <meta property="og:description" content="Kakuro gratuit : remplissez les cases pour que chaque somme corresponde sans répéter les chiffres.">
+  <meta property="og:description" content="Kakuro gratuit de Facile à Expert, avec notes, annuler et indices. Sommes croisées dans le navigateur.">
   <meta property="og:site_name" content="2048 Hub">
   <meta property="og:image" content="https://2048hub.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kakuro | 2048 Hub" />
-  <meta name="twitter:description" content="Kakuro gratuit : remplissez les cases pour que chaque somme corresponde sans répéter les chiffres." />
+  <meta name="twitter:description" content="Kakuro gratuit de Facile à Expert, avec notes, annuler et indices. Sommes croisées dans le navigateur." />
   <link rel="stylesheet" href="./style.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "Kakuro",
-  "description": "Kakuro de sommes croisées avec plateaux Facile, Moyen et Difficile. Gratuit sur 2048 Hub.",
-  "url": "https://2048hub.com/fr/kakuro/",
+  "description": "Kakuro de sommes croisées avec Facile, Moyen, Difficile et Expert, notes, annuler et indices. Gratuit sur 2048 Hub.",
+  "url": "https://2048hub.com/kakuro/",
   "applicationCategory": "Game",
   "operatingSystem": "Web Browser",
   "isAccessibleForFree": true,
@@ -66,7 +65,7 @@
       "name": "Comment jouer au Kakuro ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Remplissez les cases blanches avec 1–9 pour que chaque somme corresponde. Pas de chiffre répété dans une même série."
+        "text": "Remplissez les cases blanches avec 1–9 pour que chaque somme corresponde. Pas de chiffre répété dans une même série. Utilisez notes et annuler sur les grilles Expert."
       }
     },
     {
@@ -89,13 +88,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Accueil",
-      "item": "https://2048hub.com/fr/"
+      "item": "https://2048hub.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Kakuro",
-      "item": "https://2048hub.com/fr/kakuro/"
+      "item": "https://2048hub.com/kakuro/"
     }
   ]
 }
@@ -108,15 +107,17 @@
     data-msg-win="Puzzle terminé !"
     data-msg-ok="Tout est bon"
     data-msg-errors="Conflits ou sommes incorrectes"
+    data-msg-notes="Notes"
     data-msg-hint-none="Plus de case vide">
     <h1>Kakuro</h1>
-    <p class="tagline">Puzzle de sommes croisées</p>
+    <p class="tagline">Puzzle de sommes croisées · De Facile à Expert</p>
     <div class="toolbar">
       <label class="diff-label">Difficulté
         <select id="difficulty" aria-label="Difficulté">
           <option value="easy">Facile</option>
           <option value="medium" selected>Moyen</option>
           <option value="hard">Difficile</option>
+          <option value="expert">Expert</option>
         </select>
       </label>
       <div id="timer" aria-live="polite">Temps : 0s</div>
@@ -127,27 +128,29 @@
     <p id="status" role="status" aria-live="polite"></p>
     <div id="numpad" aria-label="Number pad"></div>
     <div class="actions">
+      <button type="button" id="btn-notes" aria-pressed="false">Notes</button>
       <button type="button" id="btn-erase">Effacer</button>
+      <button type="button" id="btn-undo">Annuler</button>
       <button type="button" id="btn-hint">Indice</button>
       <button type="button" id="btn-check">Vérifier</button>
       <button type="button" id="btn-new" class="primary">Nouveau puzzle</button>
     </div>
   </main>
   <script src="./game.js"></script>
-  <script src="../../hub-bar.js" defer></script>
+  <script src="../hub-bar.js" defer></script>
 
   <section class="geo-seo" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
     <h2 style="font-size:1.15rem;margin:0 0 8px;">Kakuro sur 2048 Hub</h2>
-    <p>Kakuro de sommes croisées avec plateaux Facile, Moyen et Difficile. Gratuit sur 2048 Hub.</p>
+    <p>Kakuro de sommes croisées avec Facile, Moyen, Difficile et Expert, notes, annuler et indices. Gratuit sur 2048 Hub.</p>
     <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
     <div>
       <h4 style="font-size:0.95rem;margin:12px 0 4px;">Comment jouer au Kakuro ?</h4>
-      <p style="margin:0 0 8px;">Remplissez les cases blanches avec 1–9 pour que chaque somme corresponde. Pas de chiffre répété dans une même série.</p>
+      <p style="margin:0 0 8px;">Remplissez les cases blanches avec 1–9 pour que chaque somme corresponde. Pas de chiffre répété dans une même série. Utilisez notes et annuler sur les grilles Expert.</p>
       <h4 style="font-size:0.95rem;margin:12px 0 4px;">Le Kakuro est-il gratuit ?</h4>
       <p style="margin:0 0 8px;">Oui. Jouez dans le navigateur sur 2048 Hub.</p>
     </div>
     <p style="margin-top:12px;font-size:0.9rem;">Version professionnelle: <a href="https://kakuro.pro/fr/" target="_blank" rel="noopener">Kakuro · kakuro.pro</a></p>
-    <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/fr/">← Accueil · 2048 Hub</a></p>
+    <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/">← Accueil · 2048 Hub</a></p>
   </section>
 </body>
 

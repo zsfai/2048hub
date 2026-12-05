@@ -84,7 +84,7 @@ GAME_META = {
     ),
     "kakuro": (
         "カックロ | 2048 Hub",
-        "カックロを無料でオンラインプレイ。合計が合うように1〜9を埋めるクロスサムパズル。",
+        "カックロを無料で。かんたん〜上級、メモ・戻す・ヒント付きのクロスサムパズル。",
     ),
 }
 
@@ -151,12 +151,14 @@ TEXT_REPLACEMENTS = [
     # Nerdle / Sudoku / Kakuro
     ("Guess the 8-character equation in 6 tries", "8文字の数式を6回以内に当てよう"),
     ("Classic 9×9 number puzzle", "クラシック9×9数独"),
+    ("Cross-sum number puzzle · Easy to Expert", "クロスサム数字パズル · かんたん〜上級"),
     ("Cross-sum number puzzle", "クロスサム数字パズル"),
     ("Difficulty", "難易度"),
     (">Easy<", ">かんたん<"),
     (">Normal<", ">ふつう<"),
     (">Medium<", ">ふつう<"),
     (">Hard<", ">むずかしい<"),
+    (">Expert<", ">上級<"),
     ("New Puzzle", "新しいパズル"),
     ("Reveal", "答えを見る"),
     (">Notes<", ">メモ<"),
@@ -196,6 +198,8 @@ TEXT_REPLACEMENTS = [
      "正しい8文字の数式（数字と+−×÷=）を入力。緑は位置正解、紫は含まれるが位置違い、灰は含まれない。"),
     ("Fill the 9×9 grid so every row, column, and 3×3 box contains the digits 1–9 exactly once. Use notes, hints, and check as needed.",
      "各行・列・3×3ブロックに1〜9が一度ずつ入るように埋めます。メモ・ヒント・チェックも使えます。"),
+    ("Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run. Use pencil notes and undo on tougher Expert grids.",
+     "白マスに1〜9を入れ、各ヨコ/タテの合計がヒントと一致するようにします。同じ並びで数字の重複は不可。上級盤ではメモと戻すを活用。"),
     ("Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run.",
      "白マスに1〜9を入れ、各ヨコ/タテの合計がヒントと一致するようにします。同じ並びで数字の重複は不可。"),
     ("Yes. Play in the browser on 2048 Hub.", "はい。2048 Hubのブラウザで無料プレイできます。"),
@@ -203,6 +207,8 @@ TEXT_REPLACEMENTS = [
      "隠された8文字の数式を6回以内に当てる、無料のWordle風数字パズル。"),
     ("Classic 9×9 Sudoku with Easy, Medium, and Hard puzzles, pencil notes, hints, and a timer. Free on 2048 Hub.",
      "かんたん・ふつう・むずかしいの9×9数独。メモ・ヒント・タイマー付き。2048 Hubで無料。"),
+    ("Cross-sum Kakuro with Easy, Medium, Hard, and Expert boards, pencil notes, undo, and hints. Free on 2048 Hub.",
+     "かんたん〜上級のカックロ。メモ・戻す・ヒント付き。2048 Hubで無料。"),
     ("Cross-sum Kakuro puzzles with Easy, Medium, and Hard boards. Fill runs so sums match without repeating 1–9. Free on 2048 Hub.",
      "かんたん・ふつう・むずかしいのカックロ。1〜9を重複なく入れて合計を合わせよう。2048 Hubで無料。"),
     ('"name": "Home"', '"name": "ホーム"'),
@@ -444,10 +450,15 @@ def process_game_dir(slug: str) -> None:
         return
     title = GAME_META.get(slug, (slug, ""))[0].split("|")[0].strip()
 
+    # Puzzle engines keep English identifiers; UI strings live in index.html.
+    skip_js_rewrite = slug in {"nerdle", "sudoku", "kakuro"}
+
     for path in d.rglob("*"):
         if not path.is_file():
             continue
         if path.suffix.lower() not in {".html", ".js", ".css", ".htm"}:
+            continue
+        if skip_js_rewrite and path.name == "game.js":
             continue
         try:
             text = path.read_text(encoding="utf-8")

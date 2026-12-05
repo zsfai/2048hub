@@ -127,7 +127,7 @@ GAME_META_ES: dict[str, tuple[str, str]] = {
     ),
     "kakuro": (
         "Kakuro | 2048 Hub",
-        "Kakuro gratis: rellena las casillas para que cada suma coincida sin repetir dígitos.",
+        "Kakuro gratis de Fácil a Experto, con notas, deshacer y pistas. Sumas cruzadas en el navegador.",
     ),
 }
 
@@ -238,7 +238,7 @@ GAME_META_FR: dict[str, tuple[str, str]] = {
     ),
     "kakuro": (
         "Kakuro | 2048 Hub",
-        "Kakuro gratuit : remplissez les cases pour que chaque somme corresponde sans répéter les chiffres.",
+        "Kakuro gratuit de Facile à Expert, avec notes, annuler et indices. Sommes croisées dans le navigateur.",
     ),
 }
 
@@ -349,7 +349,7 @@ GAME_META_IT: dict[str, tuple[str, str]] = {
     ),
     "kakuro": (
         "Kakuro | 2048 Hub",
-        "Kakuro gratis: riempi le celle affinché ogni somma corrisponda senza ripetere le cifre.",
+        "Kakuro gratis da Facile a Esperto, con note, annulla e suggerimenti. Somme incrociate nel browser.",
     ),
 }
 
@@ -461,12 +461,14 @@ COMMON_REPLACEMENTS = {
         ("NEW GAME", "NUEVA PARTIDA"),
         ("Guess the 8-character equation in 6 tries", "Adivina la ecuación de 8 caracteres en 6 intentos"),
         ("Classic 9×9 number puzzle", "Puzzle numérico clásico 9×9"),
+        ("Cross-sum number puzzle · Easy to Expert", "Puzzle de sumas cruzadas · De Fácil a Experto"),
         ("Cross-sum number puzzle", "Puzzle de sumas cruzadas"),
         ("Difficulty", "Dificultad"),
         (">Easy<", ">Fácil<"),
         (">Normal<", ">Normal<"),
         (">Medium<", ">Medio<"),
         (">Hard<", ">Difícil<"),
+        (">Expert<", ">Experto<"),
         ("New Puzzle", "Nuevo puzzle"),
         ("Reveal", "Revelar"),
         (">Notes<", ">Notas<"),
@@ -489,6 +491,7 @@ COMMON_REPLACEMENTS = {
         ('data-msg-ok="Looking good"', 'data-msg-ok="Todo bien"'),
         ('data-msg-errors="Conflicts found"', 'data-msg-errors="Hay conflictos"'),
         ('data-msg-errors="Conflicts or wrong sums"', 'data-msg-errors="Conflictos o sumas incorrectas"'),
+        ('data-msg-notes="Notes"', 'data-msg-notes="Notas"'),
         ('data-msg-hint-none="No empty cell left"', 'data-msg-hint-none="No quedan celdas vacías"'),
         ("How do you play Nerdle?", "¿Cómo se juega a Nerdle?"),
         ("Is Nerdle free?", "¿Nerdle es gratis?"),
@@ -505,6 +508,8 @@ COMMON_REPLACEMENTS = {
          "Introduce ecuaciones válidas de 8 caracteres (dígitos y + − × ÷ =). Verde: lugar correcto; morado: está pero mal colocado; gris: no está."),
         ("Fill the 9×9 grid so every row, column, and 3×3 box contains the digits 1–9 exactly once. Use notes, hints, and check as needed.",
          "Rellena la cuadrícula 9×9 para que cada fila, columna y bloque 3×3 tenga los dígitos 1–9 una sola vez. Usa notas, pistas y comprobar."),
+        ("Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run. Use pencil notes and undo on tougher Expert grids.",
+         "Rellena las casillas blancas con 1–9 para que cada suma horizontal/vertical coincida. No repitas dígitos en una misma racha. Usa notas y deshacer en los tableros Experto."),
         ("Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run.",
          "Rellena las casillas blancas con 1–9 para que cada suma horizontal/vertical coincida. No repitas dígitos en una misma racha."),
         ("Yes. Play in the browser on 2048 Hub.", "Sí. Juega en el navegador en 2048 Hub."),
@@ -512,6 +517,8 @@ COMMON_REPLACEMENTS = {
          "Adivina la ecuación matemática oculta de 8 caracteres en seis intentos. Puzzle numérico gratis en 2048 Hub."),
         ("Classic 9×9 Sudoku with Easy, Medium, and Hard puzzles, pencil notes, hints, and a timer. Free on 2048 Hub.",
          "Sudoku 9×9 clásico con Fácil, Medio y Difícil, notas, pistas y temporizador. Gratis en 2048 Hub."),
+        ("Cross-sum Kakuro with Easy, Medium, Hard, and Expert boards, pencil notes, undo, and hints. Free on 2048 Hub.",
+         "Kakuro de sumas cruzadas con Fácil, Medio, Difícil y Experto, notas, deshacer y pistas. Gratis en 2048 Hub."),
         ("Cross-sum Kakuro puzzles with Easy, Medium, and Hard boards. Fill runs so sums match without repeating 1–9. Free on 2048 Hub.",
          "Kakuro de sumas cruzadas con tableros Fácil, Medio y Difícil. Gratis en 2048 Hub."),
         ('"name": "Home"', '"name": "Inicio"'),
@@ -564,12 +571,14 @@ COMMON_REPLACEMENTS = {
         ("NEW GAME", "NOUVELLE PARTIE"),
         ("Guess the 8-character equation in 6 tries", "Devinez l'équation de 8 caractères en 6 essais"),
         ("Classic 9×9 number puzzle", "Puzzle numérique classique 9×9"),
+        ("Cross-sum number puzzle · Easy to Expert", "Puzzle de sommes croisées · De Facile à Expert"),
         ("Cross-sum number puzzle", "Puzzle de sommes croisées"),
         ("Difficulty", "Difficulté"),
         (">Easy<", ">Facile<"),
         (">Normal<", ">Normal<"),
         (">Medium<", ">Moyen<"),
         (">Hard<", ">Difficile<"),
+        (">Expert<", ">Expert<"),
         ("New Puzzle", "Nouveau puzzle"),
         ("Reveal", "Révéler"),
         (">Notes<", ">Notes<"),
@@ -592,6 +601,7 @@ COMMON_REPLACEMENTS = {
         ('data-msg-ok="Looking good"', 'data-msg-ok="Tout est bon"'),
         ('data-msg-errors="Conflicts found"', 'data-msg-errors="Conflits détectés"'),
         ('data-msg-errors="Conflicts or wrong sums"', 'data-msg-errors="Conflits ou sommes incorrectes"'),
+        ('data-msg-notes="Notes"', 'data-msg-notes="Notes"'),
         ('data-msg-hint-none="No empty cell left"', 'data-msg-hint-none="Plus de case vide"'),
         ("How do you play Nerdle?", "Comment jouer à Nerdle ?"),
         ("Is Nerdle free?", "Nerdle est-il gratuit ?"),
@@ -608,6 +618,8 @@ COMMON_REPLACEMENTS = {
          "Saisissez des équations valides de 8 caractères (chiffres et + − × ÷ =). Vert : bonne place ; violet : présent ailleurs ; gris : absent."),
         ("Fill the 9×9 grid so every row, column, and 3×3 box contains the digits 1–9 exactly once. Use notes, hints, and check as needed.",
          "Remplissez la grille 9×9 pour que chaque ligne, colonne et bloc 3×3 contienne les chiffres 1–9 une seule fois."),
+        ("Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run. Use pencil notes and undo on tougher Expert grids.",
+         "Remplissez les cases blanches avec 1–9 pour que chaque somme corresponde. Pas de chiffre répété dans une même série. Utilisez notes et annuler sur les grilles Expert."),
         ("Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run.",
          "Remplissez les cases blanches avec 1–9 pour que chaque somme corresponde. Pas de chiffre répété dans une même série."),
         ("Yes. Play in the browser on 2048 Hub.", "Oui. Jouez dans le navigateur sur 2048 Hub."),
@@ -615,6 +627,8 @@ COMMON_REPLACEMENTS = {
          "Devinez l'équation mathématique cachée de 8 caractères en six essais. Puzzle gratuit sur 2048 Hub."),
         ("Classic 9×9 Sudoku with Easy, Medium, and Hard puzzles, pencil notes, hints, and a timer. Free on 2048 Hub.",
          "Sudoku 9×9 classique avec Facile, Moyen et Difficile, notes, indices et chronomètre. Gratuit sur 2048 Hub."),
+        ("Cross-sum Kakuro with Easy, Medium, Hard, and Expert boards, pencil notes, undo, and hints. Free on 2048 Hub.",
+         "Kakuro de sommes croisées avec Facile, Moyen, Difficile et Expert, notes, annuler et indices. Gratuit sur 2048 Hub."),
         ("Cross-sum Kakuro puzzles with Easy, Medium, and Hard boards. Fill runs so sums match without repeating 1–9. Free on 2048 Hub.",
          "Kakuro de sommes croisées avec plateaux Facile, Moyen et Difficile. Gratuit sur 2048 Hub."),
         ('"name": "Home"', '"name": "Accueil"'),
@@ -667,12 +681,14 @@ COMMON_REPLACEMENTS = {
         ("<strong class=\"important\">Tile Legend:</strong>", "<strong class=\"important\">Legenda tessere:</strong>"),
         ("Guess the 8-character equation in 6 tries", "Indovina l'equazione di 8 caratteri in 6 tentativi"),
         ("Classic 9×9 number puzzle", "Puzzle numerico classico 9×9"),
+        ("Cross-sum number puzzle · Easy to Expert", "Puzzle di somme incrociate · Da Facile a Esperto"),
         ("Cross-sum number puzzle", "Puzzle di somme incrociate"),
         ("Difficulty", "Difficoltà"),
         (">Easy<", ">Facile<"),
         (">Normal<", ">Normale<"),
         (">Medium<", ">Medio<"),
         (">Hard<", ">Difficile<"),
+        (">Expert<", ">Esperto<"),
         ("New Puzzle", "Nuovo puzzle"),
         ("Reveal", "Rivela"),
         (">Notes<", ">Note<"),
@@ -695,6 +711,7 @@ COMMON_REPLACEMENTS = {
         ('data-msg-ok="Looking good"', 'data-msg-ok="Tutto ok"'),
         ('data-msg-errors="Conflicts found"', 'data-msg-errors="Ci sono conflitti"'),
         ('data-msg-errors="Conflicts or wrong sums"', 'data-msg-errors="Conflitti o somme errate"'),
+        ('data-msg-notes="Notes"', 'data-msg-notes="Note"'),
         ('data-msg-hint-none="No empty cell left"', 'data-msg-hint-none="Nessuna cella vuota"'),
         ("How do you play Nerdle?", "Come si gioca a Nerdle?"),
         ("Is Nerdle free?", "Nerdle è gratis?"),
@@ -711,6 +728,8 @@ COMMON_REPLACEMENTS = {
          "Inserisci equazioni valide di 8 caratteri (cifre e + − × ÷ =). Verde: posto giusto; viola: presente ma altrove; grigio: assente."),
         ("Fill the 9×9 grid so every row, column, and 3×3 box contains the digits 1–9 exactly once. Use notes, hints, and check as needed.",
          "Riempi la griglia 9×9 così che ogni riga, colonna e blocco 3×3 contenga le cifre 1–9 una sola volta."),
+        ("Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run. Use pencil notes and undo on tougher Expert grids.",
+         "Riempi le celle bianche con 1–9 affinché ogni somma corrisponda. Niente cifre ripetute nella stessa serie. Usa note e annulla sulle griglie Esperto."),
         ("Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run.",
          "Riempi le celle bianche con 1–9 affinché ogni somma corrisponda. Niente cifre ripetute nella stessa serie."),
         ("Yes. Play in the browser on 2048 Hub.", "Sì. Gioca nel browser su 2048 Hub."),
@@ -718,6 +737,8 @@ COMMON_REPLACEMENTS = {
          "Indovina l'equazione matematica nascosta di 8 caratteri in sei tentativi. Puzzle gratis su 2048 Hub."),
         ("Classic 9×9 Sudoku with Easy, Medium, and Hard puzzles, pencil notes, hints, and a timer. Free on 2048 Hub.",
          "Sudoku 9×9 classico con Facile, Medio e Difficile, note, suggerimenti e timer. Gratis su 2048 Hub."),
+        ("Cross-sum Kakuro with Easy, Medium, Hard, and Expert boards, pencil notes, undo, and hints. Free on 2048 Hub.",
+         "Kakuro a somme incrociate con Facile, Medio, Difficile ed Esperto, note, annulla e suggerimenti. Gratis su 2048 Hub."),
         ("Cross-sum Kakuro puzzles with Easy, Medium, and Hard boards. Fill runs so sums match without repeating 1–9. Free on 2048 Hub.",
          "Kakuro a somme incrociate con tabelloni Facile, Medio e Difficile. Gratis su 2048 Hub."),
         ('"name": "Home"', '"name": "Inizio"'),
@@ -1106,8 +1127,13 @@ def process_slug(slug: str, locale: str) -> None:
     meta_map = GAME_META_BY_LOCALE[locale]
     title = meta_map.get(slug, (slug, ""))[0].split("|")[0].strip()
 
+    # Puzzle engines keep English identifiers; UI strings live in index.html.
+    skip_js_rewrite = slug in {"nerdle", "sudoku", "kakuro"}
+
     for path in d.rglob("*"):
         if not path.is_file() or path.suffix.lower() not in {".html", ".js", ".css", ".htm"}:
+            continue
+        if skip_js_rewrite and path.name == "game.js":
             continue
         try:
             text = path.read_text(encoding="utf-8")

@@ -43,6 +43,8 @@ META = {
         "footer1": "© 2048 Hub - Todos los derechos reservados.",
         "footer2": "¡Los mejores puzzles gratis en línea!",
         "guide_footer": "¿Listo para practicar? <strong>¡Elige un juego en el menú y empieza!</strong>",
+        "friend_label": "Enlaces:",
+        "friend_aria": "Enlaces",
     },
     "fr": {
         "lang": "fr",
@@ -67,6 +69,8 @@ META = {
         "footer1": "© 2048 Hub - Tous droits réservés.",
         "footer2": "Les meilleurs puzzles gratuits en ligne !",
         "guide_footer": "Prêt à vous entraîner ? <strong>Choisissez un jeu dans le menu !</strong>",
+        "friend_label": "Liens amis:",
+        "friend_aria": "Liens amis",
     },
     "it": {
         "lang": "it",
@@ -91,6 +95,8 @@ META = {
         "footer1": "© 2048 Hub - Tutti i diritti riservati.",
         "footer2": "I migliori puzzle gratis online!",
         "guide_footer": "Pronto a giocare? <strong>Scegli un gioco dal menu!</strong>",
+        "friend_label": "Link amici:",
+        "friend_aria": "Link amici",
     },
 }
 
@@ -288,6 +294,11 @@ def build_index(locale: str) -> None:
         rf'href="{SITE}/{locale}/\1/"',
         html,
     )
+    # Friend links: locale-specific pro sites (Sudoku / Schulte only; no Nerdle/Kakuro)
+    html = html.replace('aria-label="Friend links"', f'aria-label="{m["friend_aria"]}"')
+    html = html.replace("Friend Links:", m["friend_label"])
+    html = html.replace('href="https://schultetable.pro/"', f'href="https://schultetable.pro/{locale}/"')
+    html = html.replace('href="https://sudokux.pro/"', f'href="https://sudokux.pro/{locale}/"')
     html = apply_hub_guide(html, locale)
     (ROOT / locale / "index.html").write_text(html, encoding="utf-8")
 
