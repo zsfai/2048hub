@@ -1,0 +1,209 @@
+:root {
+  --bg: #0f1c24;
+  --panel: #162832;
+  --ink: #e7f0f4;
+  --muted: #8aa0ab;
+  --black: #0b1419;
+  --white: #f4f8fa;
+  --line: #2a4250;
+  --select: #2f6f84;
+  --user: #1b4f63;
+  --error: #d35a4a;
+  --accent: #d4a017;
+  --clue: #c9d8df;
+  --font: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font);
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 10%, #1d3a48 0%, transparent 42%),
+    radial-gradient(circle at 90% 0%, #3a2e14 0%, transparent 35%),
+    var(--bg);
+}
+
+#game-container {
+  max-width: 520px;
+  margin: 56px auto 24px;
+  padding: 16px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  letter-spacing: 0.03em;
+}
+
+.tagline {
+  margin: 4px 0 14px;
+  color: var(--muted);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.diff-label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+#difficulty {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 8px;
+  background: var(--panel);
+  color: var(--ink);
+}
+
+#timer {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.board-wrap {
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 4px;
+}
+
+#board {
+  display: grid;
+  gap: 1px;
+  background: var(--line);
+  border: 2px solid var(--line);
+  margin: 0 auto;
+  width: max-content;
+  max-width: 100%;
+}
+
+.cell {
+  width: clamp(28px, 8vw, 42px);
+  height: clamp(28px, 8vw, 42px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-weight: 700;
+  user-select: none;
+}
+
+.cell.block {
+  background: var(--black);
+}
+
+.cell.clue {
+  background: var(--black);
+  color: var(--clue);
+  font-size: clamp(0.45rem, 2.2vw, 0.68rem);
+  font-weight: 600;
+}
+
+.cell.clue::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top right, transparent 49%, var(--line) 49%, var(--line) 51%, transparent 51%);
+  pointer-events: none;
+}
+
+.clue-down {
+  position: absolute;
+  left: 3px;
+  bottom: 2px;
+}
+
+.clue-across {
+  position: absolute;
+  right: 3px;
+  top: 2px;
+}
+
+.cell.empty {
+  background: var(--white);
+  color: #123;
+  cursor: pointer;
+  font-size: clamp(0.95rem, 3.5vw, 1.25rem);
+}
+
+.cell.empty.selected {
+  outline: 2px solid var(--select);
+  outline-offset: -2px;
+  background: #dceef4;
+}
+
+.cell.empty.error {
+  background: #f7d6d1;
+  color: var(--error);
+}
+
+.cell.empty.ok-sum {
+  box-shadow: inset 0 0 0 2px rgba(47, 158, 107, 0.45);
+}
+
+#status {
+  min-height: 1.35em;
+  margin: 10px 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+#numpad {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 6px;
+  max-width: 420px;
+  margin: 0 auto 12px;
+}
+
+#numpad button {
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 9px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.actions button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #1a1405;
+}
+
+@media (max-width: 420px) {
+  #game-container { margin-top: 48px; padding: 10px; }
+}

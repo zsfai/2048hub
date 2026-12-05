@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/sudoku/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/sudoku/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/sudoku/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/sudoku/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/sudoku/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/sudoku/">
+
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:image" content="https://2048hub.com/og-image.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudoku | 2048 Hub</title>
+  <meta name="description" content="Sudoku 9×9 gratuit avec niveaux Facile, Moyen et Difficile, notes et indices.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://2048hub.com/fr/sudoku/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://2048hub.com/fr/sudoku/">
+  <meta property="og:title" content="Sudoku | 2048 Hub">
+  <meta property="og:description" content="Sudoku 9×9 gratuit avec niveaux Facile, Moyen et Difficile, notes et indices.">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta property="og:image" content="https://2048hub.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sudoku | 2048 Hub" />
+  <meta name="twitter:description" content="Sudoku 9×9 gratuit avec niveaux Facile, Moyen et Difficile, notes et indices." />
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Sudoku",
+  "description": "Sudoku 9×9 classique avec Facile, Moyen et Difficile, notes, indices et chronomètre. Gratuit sur 2048 Hub.",
+  "url": "https://2048hub.com/fr/sudoku/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Comment jouer au Sudoku ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Remplissez la grille 9×9 pour que chaque ligne, colonne et bloc 3×3 contienne les chiffres 1–9 une seule fois."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le Sudoku est-il gratuit ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Jouez dans le navigateur sur 2048 Hub."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://2048hub.com/fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Sudoku",
+      "item": "https://2048hub.com/fr/sudoku/"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <main id="game-container"
+    data-msg-time="Temps"
+    data-msg-win="Puzzle terminé !"
+    data-msg-ok="Tout est bon"
+    data-msg-errors="Conflits détectés"
+    data-msg-notes="Notes"
+    data-msg-hint-none="Plus de case vide">
+    <h1>Sudoku</h1>
+    <p class="tagline">Puzzle numérique classique 9×9</p>
+    <div class="toolbar">
+      <label class="diff-label">Difficulté
+        <select id="difficulty" aria-label="Difficulté">
+          <option value="easy">Facile</option>
+          <option value="medium" selected>Moyen</option>
+          <option value="hard">Difficile</option>
+        </select>
+      </label>
+      <div id="timer" aria-live="polite">Temps : 0s</div>
+    </div>
+    <div id="board" role="grid" aria-label="Sudoku board"></div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="numpad" aria-label="Number pad"></div>
+    <div class="actions">
+      <button type="button" id="btn-notes" aria-pressed="false">Notes</button>
+      <button type="button" id="btn-erase">Effacer</button>
+      <button type="button" id="btn-undo">Annuler</button>
+      <button type="button" id="btn-hint">Indice</button>
+      <button type="button" id="btn-check">Vérifier</button>
+      <button type="button" id="btn-new" class="primary">Nouvelle partie</button>
+    </div>
+  </main>
+  <script src="./game.js"></script>
+  <script src="../../hub-bar.js" defer></script>
+
+  <section class="geo-seo" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+    <h2 style="font-size:1.15rem;margin:0 0 8px;">Sudoku sur 2048 Hub</h2>
+    <p>Sudoku 9×9 classique avec Facile, Moyen et Difficile, notes, indices et chronomètre. Gratuit sur 2048 Hub.</p>
+    <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+    <div>
+      <h4 style="font-size:0.95rem;margin:12px 0 4px;">Comment jouer au Sudoku ?</h4>
+      <p style="margin:0 0 8px;">Remplissez la grille 9×9 pour que chaque ligne, colonne et bloc 3×3 contienne les chiffres 1–9 une seule fois.</p>
+      <h4 style="font-size:0.95rem;margin:12px 0 4px;">Le Sudoku est-il gratuit ?</h4>
+      <p style="margin:0 0 8px;">Oui. Jouez dans le navigateur sur 2048 Hub.</p>
+    </div>
+    <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/fr/">← Accueil · 2048 Hub</a></p>
+  </section>
+</body>
+
+</html>

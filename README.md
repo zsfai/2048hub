@@ -78,6 +78,9 @@
 | Schulte Grid | [英语版](https://2048hub.com/schulte-grid/) · [日语版](https://2048hub.com/ja/schulte-grid/) | `schulte-grid/` | 舒尔特方格，按序点击数字 |
 | Parity | [英语版](https://2048hub.com/parity/) · [日语版](https://2048hub.com/ja/parity/) | `parity/` | 黑白格数字翻转解谜 |
 | 8 Puzzle | [英语版](https://2048hub.com/8-puzzle/) · [日语版](https://2048hub.com/ja/8-puzzle/) | `8-puzzle/` | 经典八数码滑块 |
+| Nerdle | [英语版](https://2048hub.com/nerdle/) · [日语版](https://2048hub.com/ja/nerdle/) | `nerdle/` | 猜 8 字符算式（Wordle 风） |
+| Sudoku | [英语版](https://2048hub.com/sudoku/) · [日语版](https://2048hub.com/ja/sudoku/) | `sudoku/` | 经典 9×9 数独 |
+| Kakuro | [英语版](https://2048hub.com/kakuro/) · [日语版](https://2048hub.com/ja/kakuro/) | `kakuro/` | 纵横填数 / 交叉和 |
 | Black Hole Square | [英语版](https://2048hub.com/blackholesquare/) · [日语版](https://2048hub.com/ja/blackholesquare/) | `blackholesquare/` | 黑洞方块空间解谜 |
 
 ### 街机 / 动作

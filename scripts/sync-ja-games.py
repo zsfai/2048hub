@@ -74,6 +74,18 @@ GAME_META = {
         "Taylor Swift 2048 - 無料パズル | 2048 Hub",
         "Taylor Swiftテーマの2048を無料でオンラインプレイ。",
     ),
+    "nerdle": (
+        "Nerdle | 2048 Hub",
+        "Nerdleを無料でオンラインプレイ。8文字の数式を6回以内に当てるWordle風数字パズル。",
+    ),
+    "sudoku": (
+        "Sudoku | 2048 Hub",
+        "数独を無料でオンラインプレイ。かんたん・ふつう・むずかしい、メモ・ヒント・タイマー付き。",
+    ),
+    "kakuro": (
+        "Kakuro | 2048 Hub",
+        "カックロを無料でオンラインプレイ。合計が合うように1〜9を埋めるクロスサムパズル。",
+    ),
 }
 
 JA_LOCALE_INTRO = {
@@ -137,6 +149,62 @@ TEXT_REPLACEMENTS = [
     ("Start Game", "ゲーム開始"),
     ("Play Game", "プレイ"),
     ("Loading", "読み込み中"),
+    # Nerdle / Sudoku / Kakuro
+    ("Guess the 8-character equation in 6 tries", "8文字の数式を6回以内に当てよう"),
+    ("Classic 9×9 number puzzle", "クラシック9×9数独"),
+    ("Cross-sum number puzzle", "クロスサム数字パズル"),
+    ("Difficulty", "難易度"),
+    (">Easy<", ">かんたん<"),
+    (">Normal<", ">ふつう<"),
+    (">Medium<", ">ふつう<"),
+    (">Hard<", ">むずかしい<"),
+    ("New Puzzle", "新しいパズル"),
+    ("Reveal", "答えを見る"),
+    (">Notes<", ">メモ<"),
+    ("Erase", "消去"),
+    ("Undo", "戻す"),
+    ("Hint", "ヒント"),
+    ("Check", "チェック"),
+    ('data-msg-invalid="Not a valid equation"', 'data-msg-invalid="正しい数式ではありません"'),
+    ('data-msg-win="You solved it!"', 'data-msg-win="クリア！"'),
+    ('data-msg-lose="Out of tries. Answer:"', 'data-msg-lose="回数オーバー。答え:"'),
+    ('data-msg-time="Time"', 'data-msg-time="時間"'),
+    ('data-msg-enter="Enter"', 'data-msg-enter="確定"'),
+    ('data-msg-back="Back"', 'data-msg-back="削除"'),
+    ('data-msg-win="Puzzle complete!"', 'data-msg-win="クリア！"'),
+    ('data-msg-ok="Looking good"', 'data-msg-ok="問題なし"'),
+    ('data-msg-errors="Conflicts found"', 'data-msg-errors="矛盾があります"'),
+    ('data-msg-errors="Conflicts or wrong sums"', 'data-msg-errors="矛盾または合計ミス"'),
+    ('data-msg-notes="Notes"', 'data-msg-notes="メモ"'),
+    ('data-msg-hint-none="No empty cell left"', 'data-msg-hint-none="空きマスがありません"'),
+    ("How do you play Nerdle?", "Nerdleの遊び方は？"),
+    ("Is Nerdle free?", "Nerdleは無料？"),
+    ("How do you play Sudoku?", "数独の遊び方は？"),
+    ("Is Sudoku free?", "数独は無料？"),
+    ("How do you play Kakuro?", "カックロの遊び方は？"),
+    ("Is Kakuro free?", "カックロは無料？"),
+    ("Nerdle on 2048 Hub", "2048 HubのNerdle"),
+    ("Sudoku on 2048 Hub", "2048 Hubの数独"),
+    ("Kakuro on 2048 Hub", "2048 Hubのカックロ"),
+    ("← Home · 2048 Hub", "← ホーム · 2048 Hub"),
+    ("Time: 0s", "時間: 0秒"),
+    ("Enter valid 8-character equations (digits and + − × ÷ =). Green means correct place, purple means wrong place, gray means not in the equation.",
+     "正しい8文字の数式（数字と+−×÷=）を入力。緑は位置正解、紫は含まれるが位置違い、灰は含まれない。"),
+    ("Fill the 9×9 grid so every row, column, and 3×3 box contains the digits 1–9 exactly once. Use notes, hints, and check as needed.",
+     "各行・列・3×3ブロックに1〜9が一度ずつ入るように埋めます。メモ・ヒント・チェックも使えます。"),
+    ("Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run.",
+     "白マスに1〜9を入れ、各ヨコ/タテの合計がヒントと一致するようにします。同じ並びで数字の重複は不可。"),
+    ("Yes. Play in the browser on 2048 Hub.", "はい。2048 Hubのブラウザで無料プレイできます。"),
+    ("Guess the hidden 8-character math equation in six tries. Free Wordle-style number puzzle on 2048 Hub.",
+     "隠された8文字の数式を6回以内に当てる、無料のWordle風数字パズル。"),
+    ("Classic 9×9 Sudoku with Easy, Medium, and Hard puzzles, pencil notes, hints, and a timer. Free on 2048 Hub.",
+     "かんたん・ふつう・むずかしいの9×9数独。メモ・ヒント・タイマー付き。2048 Hubで無料。"),
+    ("Cross-sum Kakuro puzzles with Easy, Medium, and Hard boards. Fill runs so sums match without repeating 1–9. Free on 2048 Hub.",
+     "かんたん・ふつう・むずかしいのカックロ。1〜9を重複なく入れて合計を合わせよう。2048 Hubで無料。"),
+    ('"name": "Home"', '"name": "ホーム"'),
+    ('"name": "Sudoku"', '"name": "数独"'),
+    ('"name": "Kakuro"', '"name": "カックロ"'),
+
     # classic-2048 SEO section
     ("Pure 2048 Experience - No Ads, No Distractions", "純粋な2048体験 — 広告なし、邪魔なし"),
     (
@@ -239,6 +307,30 @@ def patch_index_meta(html: str, slug: str) -> str:
         )
     else:
         html = html.replace("<head>", f'<head>\n  <meta name="description" content="{desc}">', 1)
+    html = re.sub(
+        r'property="og:title" content="[^"]*"',
+        f'property="og:title" content="{title}"',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'property="og:description" content="[^"]*"',
+        f'property="og:description" content="{desc}"',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'name="twitter:title" content="[^"]*"',
+        f'name="twitter:title" content="{title}"',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'name="twitter:description" content="[^"]*"',
+        f'name="twitter:description" content="{desc}"',
+        html,
+        count=1,
+    )
     canon = f"{SITE}/ja/{slug}/"
     en = f"{SITE}/{slug}/"
     if 'rel="canonical"' in html:
@@ -409,6 +501,9 @@ def main() -> None:
         "captaincallisto",
         "chromedino",
         "blackholesquare",
+        "nerdle",
+        "sudoku",
+        "kakuro",
     ]:
         if (JA / extra).is_dir():
             process_game_dir(extra)

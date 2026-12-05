@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/nerdle/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/nerdle/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/nerdle/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/nerdle/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/nerdle/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/nerdle/">
+
+  <meta name="twitter:image" content="https://2048hub.com/og-image.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nerdle | 2048 Hub</title>
+  <meta name="description" content="Nerdleを無料でオンラインプレイ。8文字の数式を6回以内に当てるWordle風数字パズル。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://2048hub.com/ja/nerdle/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://2048hub.com/nerdle/">
+  <meta property="og:title" content="Nerdle | 2048 Hub">
+  <meta property="og:description" content="Nerdleを無料でオンラインプレイ。8文字の数式を6回以内に当てるWordle風数字パズル。">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta property="og:image" content="https://2048hub.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nerdle | 2048 Hub" />
+  <meta name="twitter:description" content="Nerdleを無料でオンラインプレイ。8文字の数式を6回以内に当てるWordle風数字パズル。" />
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Nerdle",
+  "description": "隠された8文字の数式を6回以内に当てる、無料のWordle風数字パズル。",
+  "url": "https://2048hub.com/ja/nerdle/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "質問",
+      "name": "Nerdleの遊び方は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "正しい8文字の数式（数字と+−×÷=）を入力。緑は位置正解、紫は含まれるが位置違い、灰は含まれない。"
+      }
+    },
+    {
+      "@type": "質問",
+      "name": "Nerdleは無料？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。2048 Hubのブラウザで無料プレイできます。"
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://2048hub.com/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Nerdle",
+      "item": "https://2048hub.com/ja/nerdle/"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <main id="game-container" data-msg-invalid="正しい数式ではありません" data-msg-win="クリア！" data-msg-lose="回数オーバー。答え:" data-msg-time="時間" data-msg-enter="確定" data-msg-back="削除">
+    <h1>Nerdle</h1>
+    <p class="tagline">8文字の数式を6回以内に当てよう</p>
+    <div class="toolbar">
+      <label class="diff-label">難易度
+        <select id="difficulty" aria-label="難易度">
+          <option value="easy">かんたん</option>
+          <option value="normal" selected>ふつう</option>
+          <option value="hard">むずかしい</option>
+        </select>
+      </label>
+      <div id="timer" aria-live="polite">時間: 0秒</div>
+    </div>
+    <div id="board" aria-label="Guess board"></div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="keyboard" aria-label="Equation keyboard"></div>
+    <div class="actions">
+      <button type="button" id="new-game">新しいゲーム</button>
+      <button type="button" id="reveal">答えを見る</button>
+    </div>
+  </main>
+  <script src="./game.js"></script>
+  <script src="../../hub-bar.js" defer></script>
+
+  <section class="geo-seo" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+    <h2 style="font-size:1.15rem;margin:0 0 8px;">2048 HubのNerdle</h2>
+    <p>隠された8文字の数式を6回以内に当てる、無料のWordle風数字パズル。</p>
+    <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+    <div>
+      <h4 style="font-size:0.95rem;margin:12px 0 4px;">Nerdleの遊び方は？</h4>
+      <p style="margin:0 0 8px;">正しい8文字の数式（数字と+−×÷=）を入力。緑は位置正解、紫は含まれるが位置違い、灰は含まれない。</p>
+      <h4 style="font-size:0.95rem;margin:12px 0 4px;">Nerdleは無料？</h4>
+      <p style="margin:0 0 8px;">はい。2048 Hubのブラウザで無料プレイできます。</p>
+    </div>
+    <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/ja/">← ホーム · 2048 Hub</a></p>
+  </section>
+</body>
+
+</html>

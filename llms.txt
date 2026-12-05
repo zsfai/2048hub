@@ -22,6 +22,9 @@
 - [2048 Remastered](https://2048hub.com/2048-remastered/): 2048 Remastered is Classic 2048 with polish and undo-friendly practice. Free online, no download.
 - [2048 Cupcakes Christmas](https://2048hub.com/2048cupcakes-christmas/): Holiday cupcake 2048: merge festive sweets to 2048 free in your browser.
 - [8 Puzzle](https://2048hub.com/8-puzzle/): Classic 3×3 sliding puzzle: arrange tiles 1–8 in order with shuffle, reset, and a timer.
+- [Kakuro](https://2048hub.com/kakuro/): Cross-sum Kakuro puzzles with Easy, Medium, and Hard boards. Fill runs so sums match without repeating 1–9. Free on 2048 Hub.
+- [Nerdle](https://2048hub.com/nerdle/): Guess the hidden 8-character math equation in six tries. Free Wordle-style number puzzle on 2048 Hub.
+- [Sudoku](https://2048hub.com/sudoku/): Classic 9×9 Sudoku with Easy, Medium, and Hard puzzles, pencil notes, hints, and a timer. Free on 2048 Hub.
 - [Astro Math](https://2048hub.com/astro-math/): Astro Math is a free space-themed math game: practice arithmetic and mental math in the browser.
 - [Astro Math modes](https://2048hub.com/astro-math/howto.html): How to play, levels, survival, and bonus mode pages
 - [Basket Random Unblocked](https://2048hub.com/basket-random-unblocked/): Physics basketball with random characters. Solo or local two-player, free online.

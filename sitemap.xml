@@ -1711,4 +1711,184 @@
         <changefreq>weekly</changefreq>
         <priority>0.95</priority>
     </url>
+    <url>
+        <loc>https://2048hub.com/kakuro/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/kakuro/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/ja/kakuro/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/kakuro/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/es/kakuro/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/kakuro/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/fr/kakuro/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/kakuro/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/it/kakuro/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/kakuro/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/kakuro/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/nerdle/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/nerdle/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/ja/nerdle/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/nerdle/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/es/nerdle/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/nerdle/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/fr/nerdle/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/nerdle/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/it/nerdle/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/nerdle/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/nerdle/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/sudoku/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/sudoku/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/ja/sudoku/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/sudoku/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/es/sudoku/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/sudoku/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/fr/sudoku/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/sudoku/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://2048hub.com/it/sudoku/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://2048hub.com/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://2048hub.com/es/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://2048hub.com/it/sudoku/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://2048hub.com/sudoku/"/>
+        <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
 </urlset>
