@@ -17,10 +17,14 @@ HREF_RE = re.compile(
 
 def game_slugs() -> list[str]:
     ja = ROOT / "ja"
+    skip = {"guides"}
     return sorted(
         p.name
         for p in ja.iterdir()
-        if p.is_dir() and (ROOT / p.name).is_dir() and (ja / p.name / "index.html").is_file()
+        if p.is_dir()
+        and p.name not in skip
+        and (ROOT / p.name).is_dir()
+        and (ja / p.name / "index.html").is_file()
     )
 
 

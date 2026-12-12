@@ -1,15 +1,19 @@
 /* Shared styles for 2048 Hub guides */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
 :root {
-  --bg: #faf8ef;
-  --bg-card: #fff;
-  --text: #3c3a32;
-  --text-muted: #6b665c;
-  --text-light: #8a8478;
-  --accent: #8f7a66;
-  --accent-hover: #776e65;
-  --accent-soft: #eee4da;
-  --border: rgba(120, 110, 101, 0.14);
-  --tile-warm: #edc22e;
+  --bg: #eef1f4;
+  --bg-card: #f7f8fa;
+  --text: #171a1f;
+  --text-muted: #3a414c;
+  --text-light: #6b7380;
+  --accent: #2c5f52;
+  --accent-hover: #234c42;
+  --accent-soft: rgba(44, 95, 82, 0.1);
+  --border: rgba(23, 26, 31, 0.1);
+  --tile-warm: #c99212;
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -17,9 +21,13 @@
 html, body {
   margin: 0;
   padding: 0;
-  background: var(--bg);
+  background:
+    linear-gradient(rgba(23, 26, 31, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 26, 31, 0.03) 1px, transparent 1px),
+    var(--bg);
+  background-size: 28px 28px, 28px 28px, auto;
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: var(--font-body);
   font-size: 17px;
   line-height: 1.75;
 }
@@ -60,11 +68,13 @@ article {
 }
 
 h1 {
+  font-family: var(--font-display);
   font-size: clamp(1.75rem, 5vw, 2.35rem);
   line-height: 1.25;
   margin: 0 0 16px;
   color: var(--text);
   font-weight: 700;
+  letter-spacing: -0.03em;
 }
 
 .deck {
@@ -104,9 +114,11 @@ h1 {
   display: inline-block;
   margin-bottom: 10px;
   padding: 2px 8px;
+  font-family: var(--font-display);
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   color: var(--text-muted);
   background: var(--accent-soft);
   border-radius: 3px;
@@ -207,11 +219,12 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 10px;
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
 }
 
 .game-icon {
-  font-size: 1.5rem;
-  line-height: 1;
+  display: none;
 }
 
 .tagline {

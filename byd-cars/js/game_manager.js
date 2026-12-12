@@ -106,7 +106,7 @@ GameManager.prototype.setup = function () {
   // Localize page elements
   this.localizeElements();
 
-  // Fill legend - disabled, now handled in HTML for SEO
+  // Fill legend - disabled, now handled in HTML
   // this.fillLegend();
 
   // Update the actuator

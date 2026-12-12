@@ -2,127 +2,127 @@
 const games = [
     {
         id: 'classic-2048',
-        title: 'クラシック 2048',
-        description: '初心者にもやさしい、オリジナルの2048パズル',
-        icon: '🔢',
-        url: 'https://2048hub.com/ja/classic-2048/', // Replace with actual game URL
+        title: 'Classic 2048',
+        description: 'Original 2048 game, simple and easy to learn for beginners',
+        mark: '2',
+        url: 'https://2048hub.com/classic-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'flower-field',
-        title: '2048 花野',
-        description: 'タネを合体させ、花言葉を集めながら癒しの庭を育てる',
-        icon: '🌼',
-        url: 'https://2048hub.com/ja/flower-field/',
+        title: '2048 Flower Field',
+        description: 'Merge seeds into blooms and collect gentle flower messages',
+        mark: 'F',
+        url: 'https://2048hub.com/flower-field/',
         iframe: true,
         isNew: true
     },
     {
         id: 'taylor-swift-2048',
         title: 'Taylor Swift 2048',
-        description: 'Taylor Swiftテーマの2048',
-        icon: '🎤',
-        url: 'https://2048hub.com/ja/taylor-swift-2048/', // Replace with actual game URL
+        description: 'Taylor Swift 2048 game with Taylor Swift theme, perfect for all ages',
+        mark: 'T',
+        url: 'https://2048hub.com/taylor-swift-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-cupcakes',
-        title: '2048 カップケーキ',
-        description: 'かわいいカップケーキテーマの2048',
-        icon: '🧁',
-        url: 'https://2048hub.com/ja/2048-cupcakes/', // Replace with actual game URL
+        title: '2048 Cupcakes',
+        description: 'Classic 2048 game with adorable cupcake theme, perfect for all ages',
+        mark: 'C',
+        url: 'https://2048hub.com/2048-cupcakes/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-cupcakes-christmas',
-        title: '2048 クリスマスカップケーキ',
-        description: 'クリスマステーマのカップケーキ2048',
-        icon: '🎄',
-        url: 'https://2048hub.com/ja/2048cupcakes-christmas/', // Replace with actual game URL
+        title: '2048 Cupcakes Christmas',
+        description: '2048 Cupcakes Christmas game with Christmas theme, perfect for all ages',
+        mark: 'X',
+        url: 'https://2048hub.com/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-princess',
-        title: '2048 プリンセス',
-        description: 'ローズピンクテーマでプリンセスを集める2048',
-        icon: '👸',
-        url: 'https://2048hub.com/ja/2048-princess/',
+        title: '2048 Princess',
+        description: 'Merge tiles to reveal Disney princesses in a rose pink theme',
+        mark: 'P',
+        url: 'https://2048hub.com/2048-princess/',
         iframe: true,
         isNew: true
     },
     {
         id: '2048-cats',
-        title: '2048 キャッツ',
-        description: '尊い猫を合体させて王室の猫を目指す2048',
-        icon: '🐱',
-        url: 'https://2048hub.com/ja/2048-cats/',
+        title: '2048 Cats',
+        description: 'Merge cats by nobility from alley kitten to Royal Cat',
+        mark: 'A',
+        url: 'https://2048hub.com/2048-cats/',
         iframe: true,
         isNew: true
     },
     {
         id: '2048-minecraft',
-        title: '2048 マインクラフト',
-        description: 'マインクラフトブロックを合体させて2048を目指す',
-        icon: '🟩',
-        url: 'https://2048hub.com/ja/2048-minecraft/',
+        title: '2048 Minecraft',
+        description: 'Combine Minecraft blocks in this themed 2048 game to reach 2048',
+        mark: 'M',
+        url: 'https://2048hub.com/2048-minecraft/',
         iframe: true,
         isNew: true
     },
     {
         id: 'couch-2048',
-        title: 'カウチ 2048',
-        description: 'リラックスできる2048',
-        icon: '🛋️',
-        url: 'https://2048hub.com/ja/couch-2048/', // Replace with actual game URL
+        title: 'Couch 2048',
+        description: 'Couch 2048 game with couch theme, perfect for all ages',
+        mark: 'U',
+        url: 'https://2048hub.com/couch-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'card-2048',
-        title: 'カード 2048',
-        description: 'トランプの数字で遊ぶ2048',
-        icon: '🃏',
-        url: 'https://2048hub.com/ja/card-2048/', // Replace with actual game URL
+        title: 'Card 2048',
+        description: 'Card 2048 game with card numbers, perfect for all ages',
+        mark: 'K',
+        url: 'https://2048hub.com/card-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-byd-cars',
-        title: '2048 BYD カーズ',
-        description: 'BYD車テーマの2048',
-        icon: '🚗',
-        url: 'https://2048hub.com/ja/byd-cars/', // Replace with actual game URL
+        title: '2048 BYD Cars',
+        description: 'Merge BYD cars to Yangwang U9X — the 503 km/h record hypercar tile',
+        mark: 'B',
+        url: 'https://2048hub.com/byd-cars/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'flappy-2048',
         title: 'Flappy 2048',
-        description: 'Flappy Bird × 2048。パイプをくぐりながらタイルを合体',
-        icon: '🐦',
-        url: 'https://2048hub.com/ja/flappy-2048/',
+        description: 'Flappy Bird meets 2048—fly through pipes while merging numbered tiles',
+        mark: 'Y',
+        url: 'https://2048hub.com/flappy-2048/',
         iframe: true,
         isNew: true
     },
     {
         id: 'doge-2048',
         title: 'Doge 2048',
-        description: 'ドージミームタイルの2048',
-        icon: '🐶',
-        url: 'https://2048hub.com/ja/doge-2048/', // Replace with actual game URL
+        description: 'Doge 2048 game with Doge meme tiles, perfect for all ages',
+        mark: 'D',
+        url: 'https://2048hub.com/doge-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-remastered',
-        title: '2048 リマスター',
-        description: '高品質グラフィックの2048',
-        icon: '🎮',
-        url: 'https://2048hub.com/ja/2048-remastered/', // Replace with actual game URL
+        title: '2048 Remastered',
+        description: '2048 Remastered game with 2048 theme, perfect for all ages',
+        mark: 'R',
+        url: 'https://2048hub.com/2048-remastered/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'hex-2048',
-        title: 'ヘックス 2048',
-        description: '六角形グリッドの戦略的2048',
-        icon: '⬡',
-        url: 'https://2048hub.com/ja/hex-2048/', // Replace with actual game URL
+        title: 'Hex 2048',
+        description: 'Hexagonal grid 2048 variant with more strategic gameplay',
+        mark: 'H',
+        url: 'https://2048hub.com/hex-2048/', // Replace with actual game URL
         iframe: true
     }
 ];
@@ -169,7 +169,7 @@ function renderGameList() {
         const newBadge = game.isNew ? '<span class="new-badge">NEW</span>' : '';
         gameItem.innerHTML = `
             ${newBadge}
-            <span class="game-icon">${game.icon}</span>
+            <span class="game-icon" aria-hidden="true">${game.mark || "·"}</span>
             <div class="game-info">
                 <div class="game-title">${game.title}</div>
                 <div class="game-description">${game.description}</div>
@@ -179,6 +179,26 @@ function renderGameList() {
         gameItem.addEventListener('click', () => selectGame(game.id));
         gameList.appendChild(gameItem);
     });
+    applyHubGameArt();
+}
+
+function applyHubGameArt() {
+    if (!window.HubGameArt) return;
+
+    document.querySelectorAll('.game-item').forEach(function (item) {
+        var id = item.dataset.gameId;
+        var game = id ? games.find(function (g) { return g.id === id; }) : null;
+        var icon = item.querySelector('.game-icon');
+        if (icon && id) {
+            HubGameArt.mountThumb(icon, id, game && game.mark);
+        }
+    });
+
+    HubGameArt.decorateQuickLinks();
+    var welcome = document.querySelector('.welcome-message');
+    if (welcome) {
+        HubGameArt.decorateWelcome(welcome);
+    }
 }
 
 // Setup event listeners
@@ -340,6 +360,7 @@ function showGame(game) {
         // Set iframe src after setting up event handlers
         // This ensures onload can fire properly
         iframe.onload = function() {
+            if (window.hubTrack) window.hubTrack("game_start", { game_id: game.id, transport_type: "iframe" });
             // onload fires when iframe document is loaded
             hideLoading();
         };
@@ -382,13 +403,13 @@ function showGame(game) {
             loading.innerHTML = `
                 <div style="text-align: center; color: #666; padding: 40px;">
                     <div style="font-size: 3rem; margin-bottom: 20px;">⚠️</div>
-                    <h3 style="color: #2c3e50; margin-bottom: 15px;">ゲームの読み込みに失敗しました</h3>
-                    <p style="margin-bottom: 25px; color: #7f8c8d;">サーバーに接続できません。しばらくしてからお試しください。</p>
+                    <h3 style="color: #2c3e50; margin-bottom: 15px;">Game Loading Failed</h3>
+                    <p style="margin-bottom: 25px; color: #7f8c8d;">Unable to connect to the game server. Please try again later.</p>
                     <button onclick="window.open('${game.url}', '_blank')" 
                             style="padding: 12px 24px; background: linear-gradient(135deg, #4ecdc4, #44a08d); color: white; border: none; border-radius: 25px; font-size: 1rem; cursor: pointer; transition: transform 0.3s ease;"
                             onmouseover="this.style.transform='scale(1.05)'"
                             onmouseout="this.style.transform='scale(1)'">
-                        新しいウィンドウで開く
+                        Open in New Window
                     </button>
                 </div>
             `;
@@ -408,7 +429,7 @@ function showGame(game) {
                         style="padding: 15px 30px; background: linear-gradient(135deg, #4ecdc4, #44a08d); color: white; border: none; border-radius: 25px; font-size: 1.1rem; cursor: pointer; transition: transform 0.3s ease;"
                         onmouseover="this.style.transform='scale(1.05)'"
                         onmouseout="this.style.transform='scale(1)'">
-                    ゲームを始める →
+                    Start Game →
                 </button>
             </div>
         `;
@@ -470,7 +491,7 @@ function showWelcome(clearHash = true) {
     // Setup quick game links again (in case content was recreated)
     setupQuickGameLinks();
     
-    // Clear URL hash only if explicitly requested (e.g., when user clicks ホーム button)
+    // Clear URL hash only if explicitly requested (e.g., when user clicks Home button)
     if (clearHash) {
         window.history.replaceState(null, null, window.location.pathname);
     }
@@ -511,7 +532,7 @@ function addGame(gameData) {
     
     // Add default values
     const newGame = {
-        icon: gameData.icon || '🎮',
+        mark: gameData.mark || gameData.icon || '·',
         description: gameData.description || 'An interesting 2048 game',
         iframe: gameData.iframe !== false, // Default to true
         ...gameData

@@ -2,118 +2,127 @@
 const games = [
     {
         id: 'classic-2048',
-        title: '2048 Classico',
-        description: 'Il 2048 originale, facile per principianti',
-        icon: '🔢',
-        url: 'https://2048hub.com/it/classic-2048/', // Replace with actual game URL
+        title: 'Classic 2048',
+        description: 'Original 2048 game, simple and easy to learn for beginners',
+        mark: '2',
+        url: 'https://2048hub.com/classic-2048/', // Replace with actual game URL
         iframe: true
+    },
+    {
+        id: 'flower-field',
+        title: '2048 Flower Field',
+        description: 'Merge seeds into blooms and collect gentle flower messages',
+        mark: 'F',
+        url: 'https://2048hub.com/flower-field/',
+        iframe: true,
+        isNew: true
     },
     {
         id: 'taylor-swift-2048',
         title: 'Taylor Swift 2048',
-        description: '2048 a tema Taylor Swift, per tutte le età',
-        icon: '🎤',
-        url: 'https://2048hub.com/it/taylor-swift-2048/', // Replace with actual game URL
+        description: 'Taylor Swift 2048 game with Taylor Swift theme, perfect for all ages',
+        mark: 'T',
+        url: 'https://2048hub.com/taylor-swift-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-cupcakes',
         title: '2048 Cupcakes',
-        description: '2048 con cupcakes adorabili',
-        icon: '🧁',
-        url: 'https://2048hub.com/it/2048-cupcakes/', // Replace with actual game URL
+        description: 'Classic 2048 game with adorable cupcake theme, perfect for all ages',
+        mark: 'C',
+        url: 'https://2048hub.com/2048-cupcakes/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-cupcakes-christmas',
-        title: '2048 Cupcakes Natale',
-        description: 'Cupcakes natalizi in 2048',
-        icon: '🎄',
-        url: 'https://2048hub.com/it/2048cupcakes-christmas/', // Replace with actual game URL
+        title: '2048 Cupcakes Christmas',
+        description: '2048 Cupcakes Christmas game with Christmas theme, perfect for all ages',
+        mark: 'X',
+        url: 'https://2048hub.com/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-princess',
         title: '2048 Princess',
-        description: 'Unisci e scopri le principesse Disney',
-        icon: '👸',
-        url: 'https://2048hub.com/it/2048-princess/',
+        description: 'Merge tiles to reveal Disney princesses in a rose pink theme',
+        mark: 'P',
+        url: 'https://2048hub.com/2048-princess/',
         iframe: true,
         isNew: true
     },
     {
         id: '2048-cats',
         title: '2048 Cats',
-        description: 'Gatti per nobiltà fino al Gatto Reale',
-        icon: '🐱',
-        url: 'https://2048hub.com/it/2048-cats/',
+        description: 'Merge cats by nobility from alley kitten to Royal Cat',
+        mark: 'A',
+        url: 'https://2048hub.com/2048-cats/',
         iframe: true,
         isNew: true
     },
     {
         id: '2048-minecraft',
         title: '2048 Minecraft',
-        description: 'Blocchi Minecraft fino al 2048',
-        icon: '🟩',
-        url: 'https://2048hub.com/it/2048-minecraft/',
+        description: 'Combine Minecraft blocks in this themed 2048 game to reach 2048',
+        mark: 'M',
+        url: 'https://2048hub.com/2048-minecraft/',
         iframe: true,
         isNew: true
     },
     {
         id: 'couch-2048',
         title: 'Couch 2048',
-        description: '2048 rilassante con tessere trascinabili',
-        icon: '🛋️',
-        url: 'https://2048hub.com/it/couch-2048/', // Replace with actual game URL
+        description: 'Couch 2048 game with couch theme, perfect for all ages',
+        mark: 'U',
+        url: 'https://2048hub.com/couch-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'card-2048',
         title: 'Card 2048',
-        description: '2048 con carte da gioco',
-        icon: '🃏',
-        url: 'https://2048hub.com/it/card-2048/', // Replace with actual game URL
+        description: 'Card 2048 game with card numbers, perfect for all ages',
+        mark: 'K',
+        url: 'https://2048hub.com/card-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-byd-cars',
         title: '2048 BYD Cars',
-        description: 'Auto BYD in 2048',
-        icon: '🚗',
-        url: 'https://2048hub.com/it/byd-cars/', // Replace with actual game URL
+        description: 'Merge BYD cars to Yangwang U9X — the 503 km/h record hypercar tile',
+        mark: 'B',
+        url: 'https://2048hub.com/byd-cars/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'flappy-2048',
         title: 'Flappy 2048',
-        description: 'Flappy Bird e 2048 insieme',
-        icon: '🐦',
-        url: 'https://2048hub.com/it/flappy-2048/',
+        description: 'Flappy Bird meets 2048—fly through pipes while merging numbered tiles',
+        mark: 'Y',
+        url: 'https://2048hub.com/flappy-2048/',
         iframe: true,
         isNew: true
     },
     {
         id: 'doge-2048',
         title: 'Doge 2048',
-        description: 'Meme Doge in 2048',
-        icon: '🐶',
-        url: 'https://2048hub.com/it/doge-2048/', // Replace with actual game URL
+        description: 'Doge 2048 game with Doge meme tiles, perfect for all ages',
+        mark: 'D',
+        url: 'https://2048hub.com/doge-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-remastered',
         title: '2048 Remastered',
-        description: '2048 remastered, grafica migliorata',
-        icon: '🎮',
-        url: 'https://2048hub.com/it/2048-remastered/', // Replace with actual game URL
+        description: '2048 Remastered game with 2048 theme, perfect for all ages',
+        mark: 'R',
+        url: 'https://2048hub.com/2048-remastered/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'hex-2048',
         title: 'Hex 2048',
-        description: '2048 su griglia esagonale',
-        icon: '⬡',
-        url: 'https://2048hub.com/it/hex-2048/', // Replace with actual game URL
+        description: 'Hexagonal grid 2048 variant with more strategic gameplay',
+        mark: 'H',
+        url: 'https://2048hub.com/hex-2048/', // Replace with actual game URL
         iframe: true
     }
 ];
@@ -157,10 +166,10 @@ function renderGameList() {
         gameItem.className = 'game-item';
         gameItem.dataset.gameId = game.id;
         
-        const newBadge = game.isNew ? '<span class="new-badge">NUOVO</span>' : '';
+        const newBadge = game.isNew ? '<span class="new-badge">NEW</span>' : '';
         gameItem.innerHTML = `
             ${newBadge}
-            <span class="game-icon">${game.icon}</span>
+            <span class="game-icon" aria-hidden="true">${game.mark || "·"}</span>
             <div class="game-info">
                 <div class="game-title">${game.title}</div>
                 <div class="game-description">${game.description}</div>
@@ -170,6 +179,26 @@ function renderGameList() {
         gameItem.addEventListener('click', () => selectGame(game.id));
         gameList.appendChild(gameItem);
     });
+    applyHubGameArt();
+}
+
+function applyHubGameArt() {
+    if (!window.HubGameArt) return;
+
+    document.querySelectorAll('.game-item').forEach(function (item) {
+        var id = item.dataset.gameId;
+        var game = id ? games.find(function (g) { return g.id === id; }) : null;
+        var icon = item.querySelector('.game-icon');
+        if (icon && id) {
+            HubGameArt.mountThumb(icon, id, game && game.mark);
+        }
+    });
+
+    HubGameArt.decorateQuickLinks();
+    var welcome = document.querySelector('.welcome-message');
+    if (welcome) {
+        HubGameArt.decorateWelcome(welcome);
+    }
 }
 
 // Setup event listeners
@@ -331,6 +360,7 @@ function showGame(game) {
         // Set iframe src after setting up event handlers
         // This ensures onload can fire properly
         iframe.onload = function() {
+            if (window.hubTrack) window.hubTrack("game_start", { game_id: game.id, transport_type: "iframe" });
             // onload fires when iframe document is loaded
             hideLoading();
         };
@@ -502,7 +532,7 @@ function addGame(gameData) {
     
     // Add default values
     const newGame = {
-        icon: gameData.icon || '🎮',
+        mark: gameData.mark || gameData.icon || '·',
         description: gameData.description || 'An interesting 2048 game',
         iframe: gameData.iframe !== false, // Default to true
         ...gameData

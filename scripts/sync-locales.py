@@ -129,6 +129,10 @@ GAME_META_ES: dict[str, tuple[str, str]] = {
         "Kakuro | 2048 Hub",
         "Kakuro gratis de Fácil a Experto, con notas, deshacer y pistas. Sumas cruzadas en el navegador.",
     ),
+    "flower-field": (
+        "2048 Flower Field - Puzzle gratis | 2048 Hub",
+        "Fusiona semillas en flores y recoge mensajes. Misma base que el 2048 clásico, sin descarga.",
+    ),
 }
 
 GAME_META_FR: dict[str, tuple[str, str]] = {
@@ -240,6 +244,10 @@ GAME_META_FR: dict[str, tuple[str, str]] = {
         "Kakuro | 2048 Hub",
         "Kakuro gratuit de Facile à Expert, avec notes, annuler et indices. Sommes croisées dans le navigateur.",
     ),
+    "flower-field": (
+        "2048 Flower Field - Puzzle gratuit | 2048 Hub",
+        "Fusionnez des graines en fleurs et collectez des messages. Même base que le 2048 classique, sans téléchargement.",
+    ),
 }
 
 GAME_META_IT: dict[str, tuple[str, str]] = {
@@ -350,6 +358,10 @@ GAME_META_IT: dict[str, tuple[str, str]] = {
     "kakuro": (
         "Kakuro | 2048 Hub",
         "Kakuro gratis da Facile a Esperto, con note, annulla e suggerimenti. Somme incrociate nel browser.",
+    ),
+    "flower-field": (
+        "2048 Flower Field - Puzzle gratis | 2048 Hub",
+        "Unisci semi in fiori e raccogli messaggi. Stessa base del 2048 classico, senza download.",
     ),
 }
 
@@ -1005,8 +1017,26 @@ def patch_index_meta(html: str, slug: str, locale: str) -> str:
     html = re.sub(r'property="og:url" content="[^"]*"', f'property="og:url" content="{canon}"', html, count=1)
     html = re.sub(r'property="og:title" content="[^"]*"', f'property="og:title" content="{title}"', html, count=1)
     html = re.sub(r'property="og:description" content="[^"]*"', f'property="og:description" content="{desc}"', html, count=1)
-    html = re.sub(r'name="twitter:title" content="[^"]*"', f'name="twitter:title" content="{title}"', html, count=1)
-    html = re.sub(r'name="twitter:description" content="[^"]*"', f'name="twitter:description" content="{desc}"', html, count=1)
+    # Support both name= and property= twitter meta (some shells use property=).
+    html = re.sub(
+        r'(?:name|property)="twitter:title" content="[^"]*"',
+        f'name="twitter:title" content="{title}"',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'(?:name|property)="twitter:description"\s*content="[^"]*"',
+        f'name="twitter:description" content="{desc}"',
+        html,
+        count=1,
+    )
+    # Multiline twitter:description (content on next line)
+    html = re.sub(
+        r'(?:name|property)="twitter:description"\s*\n\s*content="[^"]*"',
+        f'name="twitter:description" content="{desc}"',
+        html,
+        count=1,
+    )
     og_locale = OG_LOCALE[locale]
     if 'property="og:locale"' not in html:
         html = html.replace("<head>", f'<head>\n  <meta property="og:locale" content="{og_locale}">', 1)

@@ -4,7 +4,7 @@ const games = [
         id: 'classic-2048',
         title: 'Classic 2048',
         description: 'Original 2048 game, simple and easy to learn for beginners',
-        icon: '🔢',
+        mark: '2',
         url: 'https://2048hub.com/classic-2048/', // Replace with actual game URL
         iframe: true
     },
@@ -12,7 +12,7 @@ const games = [
         id: 'flower-field',
         title: '2048 Flower Field',
         description: 'Merge seeds into blooms and collect gentle flower messages',
-        icon: '🌼',
+        mark: 'F',
         url: 'https://2048hub.com/flower-field/',
         iframe: true,
         isNew: true
@@ -21,7 +21,7 @@ const games = [
         id: 'taylor-swift-2048',
         title: 'Taylor Swift 2048',
         description: 'Taylor Swift 2048 game with Taylor Swift theme, perfect for all ages',
-        icon: '🎤',
+        mark: 'T',
         url: 'https://2048hub.com/taylor-swift-2048/', // Replace with actual game URL
         iframe: true
     },
@@ -29,7 +29,7 @@ const games = [
         id: '2048-cupcakes',
         title: '2048 Cupcakes',
         description: 'Classic 2048 game with adorable cupcake theme, perfect for all ages',
-        icon: '🧁',
+        mark: 'C',
         url: 'https://2048hub.com/2048-cupcakes/', // Replace with actual game URL
         iframe: true
     },
@@ -37,7 +37,7 @@ const games = [
         id: '2048-cupcakes-christmas',
         title: '2048 Cupcakes Christmas',
         description: '2048 Cupcakes Christmas game with Christmas theme, perfect for all ages',
-        icon: '🎄',
+        mark: 'X',
         url: 'https://2048hub.com/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     },
@@ -45,7 +45,7 @@ const games = [
         id: '2048-princess',
         title: '2048 Princess',
         description: 'Merge tiles to reveal Disney princesses in a rose pink theme',
-        icon: '👸',
+        mark: 'P',
         url: 'https://2048hub.com/2048-princess/',
         iframe: true,
         isNew: true
@@ -54,7 +54,7 @@ const games = [
         id: '2048-cats',
         title: '2048 Cats',
         description: 'Merge cats by nobility from alley kitten to Royal Cat',
-        icon: '🐱',
+        mark: 'A',
         url: 'https://2048hub.com/2048-cats/',
         iframe: true,
         isNew: true
@@ -63,7 +63,7 @@ const games = [
         id: '2048-minecraft',
         title: '2048 Minecraft',
         description: 'Combine Minecraft blocks in this themed 2048 game to reach 2048',
-        icon: '🟩',
+        mark: 'M',
         url: 'https://2048hub.com/2048-minecraft/',
         iframe: true,
         isNew: true
@@ -72,7 +72,7 @@ const games = [
         id: 'couch-2048',
         title: 'Couch 2048',
         description: 'Couch 2048 game with couch theme, perfect for all ages',
-        icon: '🛋️',
+        mark: 'U',
         url: 'https://2048hub.com/couch-2048/', // Replace with actual game URL
         iframe: true
     },
@@ -80,7 +80,7 @@ const games = [
         id: 'card-2048',
         title: 'Card 2048',
         description: 'Card 2048 game with card numbers, perfect for all ages',
-        icon: '🃏',
+        mark: 'K',
         url: 'https://2048hub.com/card-2048/', // Replace with actual game URL
         iframe: true
     },
@@ -88,7 +88,7 @@ const games = [
         id: '2048-byd-cars',
         title: '2048 BYD Cars',
         description: 'Merge BYD cars to Yangwang U9X — the 503 km/h record hypercar tile',
-        icon: '🚗',
+        mark: 'B',
         url: 'https://2048hub.com/byd-cars/', // Replace with actual game URL
         iframe: true
     },
@@ -96,7 +96,7 @@ const games = [
         id: 'flappy-2048',
         title: 'Flappy 2048',
         description: 'Flappy Bird meets 2048—fly through pipes while merging numbered tiles',
-        icon: '🐦',
+        mark: 'Y',
         url: 'https://2048hub.com/flappy-2048/',
         iframe: true,
         isNew: true
@@ -105,7 +105,7 @@ const games = [
         id: 'doge-2048',
         title: 'Doge 2048',
         description: 'Doge 2048 game with Doge meme tiles, perfect for all ages',
-        icon: '🐶',
+        mark: 'D',
         url: 'https://2048hub.com/doge-2048/', // Replace with actual game URL
         iframe: true
     },
@@ -113,7 +113,7 @@ const games = [
         id: '2048-remastered',
         title: '2048 Remastered',
         description: '2048 Remastered game with 2048 theme, perfect for all ages',
-        icon: '🎮',
+        mark: 'R',
         url: 'https://2048hub.com/2048-remastered/', // Replace with actual game URL
         iframe: true
     },
@@ -121,7 +121,7 @@ const games = [
         id: 'hex-2048',
         title: 'Hex 2048',
         description: 'Hexagonal grid 2048 variant with more strategic gameplay',
-        icon: '⬡',
+        mark: 'H',
         url: 'https://2048hub.com/hex-2048/', // Replace with actual game URL
         iframe: true
     }
@@ -169,7 +169,7 @@ function renderGameList() {
         const newBadge = game.isNew ? '<span class="new-badge">NEW</span>' : '';
         gameItem.innerHTML = `
             ${newBadge}
-            <span class="game-icon">${game.icon}</span>
+            <span class="game-icon" aria-hidden="true">${game.mark || "·"}</span>
             <div class="game-info">
                 <div class="game-title">${game.title}</div>
                 <div class="game-description">${game.description}</div>
@@ -179,6 +179,26 @@ function renderGameList() {
         gameItem.addEventListener('click', () => selectGame(game.id));
         gameList.appendChild(gameItem);
     });
+    applyHubGameArt();
+}
+
+function applyHubGameArt() {
+    if (!window.HubGameArt) return;
+
+    document.querySelectorAll('.game-item').forEach(function (item) {
+        var id = item.dataset.gameId;
+        var game = id ? games.find(function (g) { return g.id === id; }) : null;
+        var icon = item.querySelector('.game-icon');
+        if (icon && id) {
+            HubGameArt.mountThumb(icon, id, game && game.mark);
+        }
+    });
+
+    HubGameArt.decorateQuickLinks();
+    var welcome = document.querySelector('.welcome-message');
+    if (welcome) {
+        HubGameArt.decorateWelcome(welcome);
+    }
 }
 
 // Setup event listeners
@@ -512,7 +532,7 @@ function addGame(gameData) {
     
     // Add default values
     const newGame = {
-        icon: gameData.icon || '🎮',
+        mark: gameData.mark || gameData.icon || '·',
         description: gameData.description || 'An interesting 2048 game',
         iframe: gameData.iframe !== false, // Default to true
         ...gameData

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Localize FAQ answers and geo-seo copy for 2048 games, and split hub ItemLists."""
+"""Localize FAQ answers and game-about copy for 2048 games, and split hub ItemLists."""
 from __future__ import annotations
 
 import json
@@ -58,7 +58,7 @@ VARIANT_LABEL = {
     "it": "Guida alle varianti",
 }
 
-# h2, lead paragraph, FAQ answer. Lead replaces the whole first <p> in geo-seo.
+# h2, lead paragraph, FAQ answer. Lead replaces the whole first <p> in game-about.
 COPY = {
     "classic-2048": {
         "ja": (
@@ -446,14 +446,15 @@ def patch_game(loc: str, slug: str) -> None:
     if old in text:
         text = text.replace(old, answer)
     elif answer not in text:
-        # card-2048 ja already had a Japanese answer; still refresh geo if present
+        # card-2048 ja already had a Japanese answer; still refresh about block if present
         print("answer not found", loc, slug)
 
     def repl_h2(m: re.Match) -> str:
         return m.group(1) + h2 + m.group(3)
 
+    about_cls = r'class="(?:geo-seo|game-about)"'
     text2, n_h2 = re.subn(
-        r'(class="geo-seo"[^>]*>\s*<h2[^>]*>)(.*?)(</h2>)',
+        rf'({about_cls}[^>]*>\s*<h2[^>]*>)(.*?)(</h2>)',
         repl_h2,
         text,
         count=1,
@@ -462,7 +463,7 @@ def patch_game(loc: str, slug: str) -> None:
     if n_h2:
         text = text2
         text2, n_p = re.subn(
-            r'(class="geo-seo"[^>]*>.*?</h2>\s*)<p>.*?</p>',
+            rf'({about_cls}[^>]*>.*?</h2>\s*)<p>.*?</p>',
             lambda m: m.group(1) + "<p>" + lead + "</p>",
             text,
             count=1,
@@ -483,7 +484,7 @@ def patch_game(loc: str, slug: str) -> None:
         else:
             print("no footer p", loc, slug)
     path.write_text(text, encoding="utf-8")
-    print("patched", loc, slug, "h2" if n_h2 else "no-geo")
+    print("patched", loc, slug, "h2" if n_h2 else "no-about")
 
 
 def patch_ja_descriptions() -> None:
