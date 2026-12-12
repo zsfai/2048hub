@@ -1,0 +1,54 @@
+{
+  "ja": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "couch.css",
+      "couch.js",
+      "favicon.svg",
+      "manifest.json",
+      "sound.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "es": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "couch.css",
+      "couch.js",
+      "favicon.svg",
+      "manifest.json",
+      "sound.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "fr": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "couch.css",
+      "couch.js",
+      "favicon.svg",
+      "manifest.json",
+      "sound.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "it": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "couch.css",
+      "couch.js",
+      "favicon.svg",
+      "manifest.json",
+      "sound.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ja": {
+    "prune_assets_2a": [
+      "icon.png"
+    ],
+    "prune_all_identical": [
+      "icon.png",
+      "manifest.json",
+      "sw.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "es": {
+    "prune_assets_2a": [
+      "icon.png"
+    ],
+    "prune_all_identical": [
+      "icon.png",
+      "manifest.json",
+      "sw.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "fr": {
+    "prune_assets_2a": [
+      "icon.png"
+    ],
+    "prune_all_identical": [
+      "icon.png",
+      "manifest.json",
+      "sw.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "it": {
+    "prune_assets_2a": [
+      "icon.png"
+    ],
+    "prune_all_identical": [
+      "icon.png",
+      "manifest.json",
+      "sw.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  }
+}

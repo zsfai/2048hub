@@ -1,0 +1,123 @@
+{
+  "ja": {
+    "prune_assets_2a": [
+      "clicktostart.png",
+      "coin.wav",
+      "flap.wav",
+      "gameover.png",
+      "ground.png",
+      "logo.png",
+      "playagain.png",
+      "punch.wav",
+      "soundoff.png",
+      "wing.png",
+      "wingfill.png"
+    ],
+    "prune_all_identical": [
+      "clicktostart.png",
+      "coin.wav",
+      "flap.wav",
+      "gameover.png",
+      "ground.png",
+      "logo.png",
+      "playagain.png",
+      "punch.wav",
+      "soundoff.png",
+      "wing.png",
+      "wingfill.png"
+    ],
+    "keep_mismatch_or_root_only": [
+      "flappy2048.js"
+    ]
+  },
+  "es": {
+    "prune_assets_2a": [
+      "clicktostart.png",
+      "coin.wav",
+      "flap.wav",
+      "gameover.png",
+      "ground.png",
+      "logo.png",
+      "playagain.png",
+      "punch.wav",
+      "soundoff.png",
+      "wing.png",
+      "wingfill.png"
+    ],
+    "prune_all_identical": [
+      "clicktostart.png",
+      "coin.wav",
+      "flap.wav",
+      "flappy2048.js",
+      "gameover.png",
+      "ground.png",
+      "logo.png",
+      "playagain.png",
+      "punch.wav",
+      "soundoff.png",
+      "wing.png",
+      "wingfill.png"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "fr": {
+    "prune_assets_2a": [
+      "clicktostart.png",
+      "coin.wav",
+      "flap.wav",
+      "gameover.png",
+      "ground.png",
+      "logo.png",
+      "playagain.png",
+      "punch.wav",
+      "soundoff.png",
+      "wing.png",
+      "wingfill.png"
+    ],
+    "prune_all_identical": [
+      "clicktostart.png",
+      "coin.wav",
+      "flap.wav",
+      "flappy2048.js",
+      "gameover.png",
+      "ground.png",
+      "logo.png",
+      "playagain.png",
+      "punch.wav",
+      "soundoff.png",
+      "wing.png",
+      "wingfill.png"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "it": {
+    "prune_assets_2a": [
+      "clicktostart.png",
+      "coin.wav",
+      "flap.wav",
+      "gameover.png",
+      "ground.png",
+      "logo.png",
+      "playagain.png",
+      "punch.wav",
+      "soundoff.png",
+      "wing.png",
+      "wingfill.png"
+    ],
+    "prune_all_identical": [
+      "clicktostart.png",
+      "coin.wav",
+      "flap.wav",
+      "flappy2048.js",
+      "gameover.png",
+      "ground.png",
+      "logo.png",
+      "playagain.png",
+      "punch.wav",
+      "soundoff.png",
+      "wing.png",
+      "wingfill.png"
+    ],
+    "keep_mismatch_or_root_only": []
+  }
+}

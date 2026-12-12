@@ -1,0 +1,138 @@
+{
+  "ja": {
+    "prune_assets_2a": [
+      "images/down.png",
+      "images/paving.jpg",
+      "images/up.png",
+      "sound/breakout/brick.mp3",
+      "sound/breakout/gameover.mp3",
+      "sound/breakout/go.mp3",
+      "sound/breakout/levelup.mp3",
+      "sound/breakout/loselife.mp3",
+      "sound/breakout/paddle.mp3",
+      "sound/license.txt"
+    ],
+    "prune_all_identical": [
+      "breakout.css",
+      "images/down.png",
+      "images/paving.jpg",
+      "images/up.png",
+      "levels.js",
+      "LICENSE",
+      "sound/breakout/brick.mp3",
+      "sound/breakout/gameover.mp3",
+      "sound/breakout/go.mp3",
+      "sound/breakout/levelup.mp3",
+      "sound/breakout/loselife.mp3",
+      "sound/breakout/paddle.mp3",
+      "sound/license.txt"
+    ],
+    "keep_mismatch_or_root_only": [
+      "breakout.js",
+      "game.js",
+      "sound/soundmanager2-nodebug-jsmin.js"
+    ]
+  },
+  "es": {
+    "prune_assets_2a": [
+      "images/down.png",
+      "images/paving.jpg",
+      "images/up.png",
+      "sound/breakout/brick.mp3",
+      "sound/breakout/gameover.mp3",
+      "sound/breakout/go.mp3",
+      "sound/breakout/levelup.mp3",
+      "sound/breakout/loselife.mp3",
+      "sound/breakout/paddle.mp3",
+      "sound/license.txt",
+      "sound/soundmanager2-nodebug-jsmin.js"
+    ],
+    "prune_all_identical": [
+      "breakout.css",
+      "breakout.js",
+      "game.js",
+      "images/down.png",
+      "images/paving.jpg",
+      "images/up.png",
+      "levels.js",
+      "LICENSE",
+      "sound/breakout/brick.mp3",
+      "sound/breakout/gameover.mp3",
+      "sound/breakout/go.mp3",
+      "sound/breakout/levelup.mp3",
+      "sound/breakout/loselife.mp3",
+      "sound/breakout/paddle.mp3",
+      "sound/license.txt",
+      "sound/soundmanager2-nodebug-jsmin.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "fr": {
+    "prune_assets_2a": [
+      "images/down.png",
+      "images/paving.jpg",
+      "images/up.png",
+      "sound/breakout/brick.mp3",
+      "sound/breakout/gameover.mp3",
+      "sound/breakout/go.mp3",
+      "sound/breakout/levelup.mp3",
+      "sound/breakout/loselife.mp3",
+      "sound/breakout/paddle.mp3",
+      "sound/license.txt",
+      "sound/soundmanager2-nodebug-jsmin.js"
+    ],
+    "prune_all_identical": [
+      "breakout.css",
+      "breakout.js",
+      "game.js",
+      "images/down.png",
+      "images/paving.jpg",
+      "images/up.png",
+      "levels.js",
+      "LICENSE",
+      "sound/breakout/brick.mp3",
+      "sound/breakout/gameover.mp3",
+      "sound/breakout/go.mp3",
+      "sound/breakout/levelup.mp3",
+      "sound/breakout/loselife.mp3",
+      "sound/breakout/paddle.mp3",
+      "sound/license.txt",
+      "sound/soundmanager2-nodebug-jsmin.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "it": {
+    "prune_assets_2a": [
+      "images/down.png",
+      "images/paving.jpg",
+      "images/up.png",
+      "sound/breakout/brick.mp3",
+      "sound/breakout/gameover.mp3",
+      "sound/breakout/go.mp3",
+      "sound/breakout/levelup.mp3",
+      "sound/breakout/loselife.mp3",
+      "sound/breakout/paddle.mp3",
+      "sound/license.txt",
+      "sound/soundmanager2-nodebug-jsmin.js"
+    ],
+    "prune_all_identical": [
+      "breakout.css",
+      "breakout.js",
+      "game.js",
+      "images/down.png",
+      "images/paving.jpg",
+      "images/up.png",
+      "levels.js",
+      "LICENSE",
+      "sound/breakout/brick.mp3",
+      "sound/breakout/gameover.mp3",
+      "sound/breakout/go.mp3",
+      "sound/breakout/levelup.mp3",
+      "sound/breakout/loselife.mp3",
+      "sound/breakout/paddle.mp3",
+      "sound/license.txt",
+      "sound/soundmanager2-nodebug-jsmin.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  }
+}

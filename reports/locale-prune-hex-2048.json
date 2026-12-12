@@ -1,0 +1,102 @@
+{
+  "ja": {
+    "prune_assets_2a": [
+      "hex-2048.svg",
+      "hexgrid.png",
+      "hexgrid2.png",
+      "keys.png",
+      "movement_example.png",
+      "phaser.png"
+    ],
+    "prune_all_identical": [
+      "hex-2048.svg",
+      "hexgrid.png",
+      "hexgrid2.png",
+      "keys.png",
+      "movement_example.png",
+      "phaser.png",
+      "README.md",
+      "style.css",
+      "upheaval.otf"
+    ],
+    "keep_mismatch_or_root_only": [
+      "game.js",
+      "phaser.js"
+    ]
+  },
+  "es": {
+    "prune_assets_2a": [
+      "hex-2048.svg",
+      "hexgrid.png",
+      "hexgrid2.png",
+      "keys.png",
+      "movement_example.png",
+      "phaser.png"
+    ],
+    "prune_all_identical": [
+      "hex-2048.svg",
+      "hexgrid.png",
+      "hexgrid2.png",
+      "keys.png",
+      "movement_example.png",
+      "phaser.png",
+      "README.md",
+      "style.css",
+      "upheaval.otf"
+    ],
+    "keep_mismatch_or_root_only": [
+      "game.js",
+      "phaser.js"
+    ]
+  },
+  "fr": {
+    "prune_assets_2a": [
+      "hex-2048.svg",
+      "hexgrid.png",
+      "hexgrid2.png",
+      "keys.png",
+      "movement_example.png",
+      "phaser.png"
+    ],
+    "prune_all_identical": [
+      "hex-2048.svg",
+      "hexgrid.png",
+      "hexgrid2.png",
+      "keys.png",
+      "movement_example.png",
+      "phaser.png",
+      "README.md",
+      "style.css",
+      "upheaval.otf"
+    ],
+    "keep_mismatch_or_root_only": [
+      "game.js",
+      "phaser.js"
+    ]
+  },
+  "it": {
+    "prune_assets_2a": [
+      "hex-2048.svg",
+      "hexgrid.png",
+      "hexgrid2.png",
+      "keys.png",
+      "movement_example.png",
+      "phaser.png"
+    ],
+    "prune_all_identical": [
+      "hex-2048.svg",
+      "hexgrid.png",
+      "hexgrid2.png",
+      "keys.png",
+      "movement_example.png",
+      "phaser.png",
+      "README.md",
+      "style.css",
+      "upheaval.otf"
+    ],
+    "keep_mismatch_or_root_only": [
+      "game.js",
+      "phaser.js"
+    ]
+  }
+}

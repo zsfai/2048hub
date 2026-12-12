@@ -1,0 +1,38 @@
+{
+  "ja": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [
+      "style.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "game.js"
+    ]
+  },
+  "es": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [
+      "style.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "game.js"
+    ]
+  },
+  "fr": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [
+      "style.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "game.js"
+    ]
+  },
+  "it": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [
+      "style.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "game.js"
+    ]
+  }
+}

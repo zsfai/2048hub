@@ -1,0 +1,47 @@
+{
+  "ja": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "favicon.svg",
+      "main.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "main.js"
+    ]
+  },
+  "es": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "favicon.svg",
+      "main.css",
+      "main.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "fr": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "favicon.svg",
+      "main.css",
+      "main.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  },
+  "it": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "favicon.svg",
+      "main.css",
+      "main.js"
+    ],
+    "keep_mismatch_or_root_only": []
+  }
+}

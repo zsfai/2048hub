@@ -103,10 +103,61 @@ def pack(out: Path) -> tuple[int, int]:
     return count, out.stat().st_size
 
 
+def duplicate_waste_bytes(min_size: int = 10240) -> int:
+    import hashlib
+    from collections import defaultdict
+
+    def digest(path: Path) -> str:
+        h = hashlib.sha256()
+        with open(path, "rb") as f:
+            while block := f.read(1024 * 1024):
+                h.update(block)
+        return h.hexdigest()
+
+    by_hash: dict[str, list[Path]] = defaultdict(list)
+    sizes: dict[str, int] = {}
+    for path, rel in iter_files():
+        st = path.stat()
+        sizes[rel.as_posix()] = st.st_size
+        if st.st_size < min_size:
+            continue
+        by_hash[digest(path)].append(rel)
+    waste = 0
+    for paths in by_hash.values():
+        if len(paths) < 2:
+            continue
+        sz = sizes[paths[0].as_posix()]
+        waste += sz * (len(paths) - 1)
+    return waste
+
+
 def main() -> None:
     import sys
 
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_OUT
+    argv = sys.argv[1:]
+    check_dup = False
+    if "--check-duplicates" in argv:
+        check_dup = True
+        argv = [a for a in argv if a != "--check-duplicates"]
+    waste_mb_threshold = 5.0
+    if "--dup-threshold-mb" in argv:
+        i = argv.index("--dup-threshold-mb")
+        waste_mb_threshold = float(argv[i + 1])
+        del argv[i : i + 2]
+
+    out = DEFAULT_OUT
+    if argv:
+        out = Path(argv[0])
+
+    if check_dup:
+        waste = duplicate_waste_bytes() / (1024 * 1024)
+        print(f"Deploy duplicate waste (>=10KB groups): {waste:.2f} MB")
+        if waste > waste_mb_threshold:
+            raise SystemExit(
+                f"Duplicate waste {waste:.2f} MB exceeds {waste_mb_threshold} MB threshold"
+            )
+        return
+
     n, size = pack(out)
     mb = size / (1024 * 1024)
     print(f"Wrote {out}")

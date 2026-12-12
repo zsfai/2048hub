@@ -1,0 +1,1556 @@
+{
+  "duplicate_groups": 243,
+  "waste_bytes": 143700488,
+  "top_groups": [
+    {
+      "sha256": "7dab0aee2012427990b3bab0e968fd9ccdf6e5d299556e89959ca87585b30422",
+      "size_bytes": 6044354,
+      "waste_bytes": 24177416,
+      "paths": [
+        "astro-math/assets/intro-video.mp4",
+        "es/astro-math/assets/intro-video.mp4",
+        "fr/astro-math/assets/intro-video.mp4",
+        "it/astro-math/assets/intro-video.mp4",
+        "ja/astro-math/assets/intro-video.mp4"
+      ]
+    },
+    {
+      "sha256": "452850b8d037af6575df3fa9af15aaec986b07c1f7056beca09f8d797b24bcd9",
+      "size_bytes": 3205481,
+      "waste_bytes": 12821924,
+      "paths": [
+        "2048-princess/style/12.png",
+        "es/2048-princess/style/12.png",
+        "fr/2048-princess/style/12.png",
+        "it/2048-princess/style/12.png",
+        "ja/2048-princess/style/12.png"
+      ]
+    },
+    {
+      "sha256": "fef410683b4e9e432f8bb389990ec55251201fb0e7da748a831f6195ec7bde81",
+      "size_bytes": 1728602,
+      "waste_bytes": 6914408,
+      "paths": [
+        "astro-math/assets/music/game/firework.wav",
+        "es/astro-math/assets/music/game/firework.wav",
+        "fr/astro-math/assets/music/game/firework.wav",
+        "it/astro-math/assets/music/game/firework.wav",
+        "ja/astro-math/assets/music/game/firework.wav"
+      ]
+    },
+    {
+      "sha256": "6bcd22bd061804191e385f99f38f5dda5e9987a11b3d90ee32d4c60f05927322",
+      "size_bytes": 1576145,
+      "waste_bytes": 6304580,
+      "paths": [
+        "astro-math/assets/music/themeMusic.mp3",
+        "es/astro-math/assets/music/themeMusic.mp3",
+        "fr/astro-math/assets/music/themeMusic.mp3",
+        "it/astro-math/assets/music/themeMusic.mp3",
+        "ja/astro-math/assets/music/themeMusic.mp3"
+      ]
+    },
+    {
+      "sha256": "295d99e075d8ee88296d415e2343ffdf7b5b8d911b22071dd9481ec8f7df4524",
+      "size_bytes": 1410394,
+      "waste_bytes": 5641576,
+      "paths": [
+        "astro-math/assets/images/earth-space-scene/32313.jpg",
+        "es/astro-math/assets/images/earth-space-scene/32313.jpg",
+        "fr/astro-math/assets/images/earth-space-scene/32313.jpg",
+        "it/astro-math/assets/images/earth-space-scene/32313.jpg",
+        "ja/astro-math/assets/images/earth-space-scene/32313.jpg"
+      ]
+    },
+    {
+      "sha256": "f44f625b7d85f870149c70a929da83481838df141d0df4b10e9fc236d7d538bd",
+      "size_bytes": 1172154,
+      "waste_bytes": 4688616,
+      "paths": [
+        "astro-math/assets/music/game/explode.wav",
+        "es/astro-math/assets/music/game/explode.wav",
+        "fr/astro-math/assets/music/game/explode.wav",
+        "it/astro-math/assets/music/game/explode.wav",
+        "ja/astro-math/assets/music/game/explode.wav"
+      ]
+    },
+    {
+      "sha256": "f3c6ab44ab895482ecaddac1f7bc4ca7504efac5aeaa03e73542b788c016ae6a",
+      "size_bytes": 1053230,
+      "waste_bytes": 4212920,
+      "paths": [
+        "astro-math/assets/gifs/high_score.gif",
+        "es/astro-math/assets/gifs/high_score.gif",
+        "fr/astro-math/assets/gifs/high_score.gif",
+        "it/astro-math/assets/gifs/high_score.gif",
+        "ja/astro-math/assets/gifs/high_score.gif"
+      ]
+    },
+    {
+      "sha256": "fbfb273ed80872ecac64500ff9897d6a29b05683414c6fc22501cde74c7984f4",
+      "size_bytes": 911437,
+      "waste_bytes": 3645748,
+      "paths": [
+        "card-2048/media/music.mp3",
+        "es/card-2048/media/music.mp3",
+        "fr/card-2048/media/music.mp3",
+        "it/card-2048/media/music.mp3",
+        "ja/card-2048/media/music.mp3"
+      ]
+    },
+    {
+      "sha256": "75c9bd464ea17e5a09ddb93bbdeb10dcb122a8c5ce085b0b510fdf3cbb3255da",
+      "size_bytes": 716583,
+      "waste_bytes": 2866332,
+      "paths": [
+        "astro-math/assets/gifs/personal_best.gif",
+        "es/astro-math/assets/gifs/personal_best.gif",
+        "fr/astro-math/assets/gifs/personal_best.gif",
+        "it/astro-math/assets/gifs/personal_best.gif",
+        "ja/astro-math/assets/gifs/personal_best.gif"
+      ]
+    },
+    {
+      "sha256": "8a2185c2b64a6d95cabcd0545c69f363e2ea84186e3eec8c4715b65498a0bd90",
+      "size_bytes": 96940,
+      "waste_bytes": 2326560,
+      "paths": [
+        "2048-cupcakes/style/fonts/ClearSans-Light-webfont.svg",
+        "2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.svg",
+        "byd-cars/style/fonts/ClearSans-Light-webfont.svg",
+        "classic-2048/style/fonts/ClearSans-Light-webfont.svg",
+        "es/2048-cupcakes/style/fonts/ClearSans-Light-webfont.svg",
+        "es/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.svg",
+        "es/byd-cars/style/fonts/ClearSans-Light-webfont.svg",
+        "es/classic-2048/style/fonts/ClearSans-Light-webfont.svg",
+        "es/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.svg",
+        "fr/2048-cupcakes/style/fonts/ClearSans-Light-webfont.svg",
+        "fr/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.svg",
+        "fr/byd-cars/style/fonts/ClearSans-Light-webfont.svg",
+        "fr/classic-2048/style/fonts/ClearSans-Light-webfont.svg",
+        "fr/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.svg",
+        "it/2048-cupcakes/style/fonts/ClearSans-Light-webfont.svg",
+        "it/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.svg",
+        "it/byd-cars/style/fonts/ClearSans-Light-webfont.svg",
+        "it/classic-2048/style/fonts/ClearSans-Light-webfont.svg",
+        "it/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.svg",
+        "ja/2048-cupcakes/style/fonts/ClearSans-Light-webfont.svg",
+        "ja/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.svg",
+        "ja/byd-cars/style/fonts/ClearSans-Light-webfont.svg",
+        "ja/classic-2048/style/fonts/ClearSans-Light-webfont.svg",
+        "ja/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.svg",
+        "taylor-swift-2048/style/fonts/ClearSans-Light-webfont.svg"
+      ]
+    },
+    {
+      "sha256": "479b93be69942f1f809e31c1a53521cb6f36386a3370d8ba3dfd315fbffb8959",
+      "size_bytes": 505316,
+      "waste_bytes": 2021264,
+      "paths": [
+        "es/taylor-swift-2048/style/png/2.png",
+        "fr/taylor-swift-2048/style/png/2.png",
+        "it/taylor-swift-2048/style/png/2.png",
+        "ja/taylor-swift-2048/style/png/2.png",
+        "taylor-swift-2048/style/png/2.png"
+      ]
+    },
+    {
+      "sha256": "d29e6b38ed8bae1477947810c0aac73a46dc60b00d2c62e6d462a599f5250e2a",
+      "size_bytes": 83342,
+      "waste_bytes": 2000208,
+      "paths": [
+        "2048-cupcakes/style/fonts/ClearSans-Regular-webfont.svg",
+        "2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.svg",
+        "byd-cars/style/fonts/ClearSans-Regular-webfont.svg",
+        "classic-2048/style/fonts/ClearSans-Regular-webfont.svg",
+        "es/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.svg",
+        "es/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.svg",
+        "es/byd-cars/style/fonts/ClearSans-Regular-webfont.svg",
+        "es/classic-2048/style/fonts/ClearSans-Regular-webfont.svg",
+        "es/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.svg",
+        "fr/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.svg",
+        "fr/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.svg",
+        "fr/byd-cars/style/fonts/ClearSans-Regular-webfont.svg",
+        "fr/classic-2048/style/fonts/ClearSans-Regular-webfont.svg",
+        "fr/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.svg",
+        "it/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.svg",
+        "it/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.svg",
+        "it/byd-cars/style/fonts/ClearSans-Regular-webfont.svg",
+        "it/classic-2048/style/fonts/ClearSans-Regular-webfont.svg",
+        "it/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.svg",
+        "ja/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.svg",
+        "ja/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.svg",
+        "ja/byd-cars/style/fonts/ClearSans-Regular-webfont.svg",
+        "ja/classic-2048/style/fonts/ClearSans-Regular-webfont.svg",
+        "ja/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.svg",
+        "taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.svg"
+      ]
+    },
+    {
+      "sha256": "724eb4003635c81eca203095afc5d21ed1eff6385463f11733ca03d9614db256",
+      "size_bytes": 498270,
+      "waste_bytes": 1993080,
+      "paths": [
+        "astro-math/assets/images/how-to-play/howToPlay.png",
+        "es/astro-math/assets/images/how-to-play/howToPlay.png",
+        "fr/astro-math/assets/images/how-to-play/howToPlay.png",
+        "it/astro-math/assets/images/how-to-play/howToPlay.png",
+        "ja/astro-math/assets/images/how-to-play/howToPlay.png"
+      ]
+    },
+    {
+      "sha256": "d1a27b2c439539d2a0d0e0d0344fc31b3ad84b0f1734c59076985edcb7c22d06",
+      "size_bytes": 490533,
+      "waste_bytes": 1962132,
+      "paths": [
+        "2048-princess/style/11.jpg",
+        "es/2048-princess/style/11.jpg",
+        "fr/2048-princess/style/11.jpg",
+        "it/2048-princess/style/11.jpg",
+        "ja/2048-princess/style/11.jpg"
+      ]
+    },
+    {
+      "sha256": "a033469876e276094f1daa5848856efe7b34422d362f0a033355ae7992adbb77",
+      "size_bytes": 79845,
+      "waste_bytes": 1916280,
+      "paths": [
+        "2048-cupcakes/style/fonts/ClearSans-Bold-webfont.svg",
+        "2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.svg",
+        "byd-cars/style/fonts/ClearSans-Bold-webfont.svg",
+        "classic-2048/style/fonts/ClearSans-Bold-webfont.svg",
+        "es/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.svg",
+        "es/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.svg",
+        "es/byd-cars/style/fonts/ClearSans-Bold-webfont.svg",
+        "es/classic-2048/style/fonts/ClearSans-Bold-webfont.svg",
+        "es/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.svg",
+        "fr/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.svg",
+        "fr/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.svg",
+        "fr/byd-cars/style/fonts/ClearSans-Bold-webfont.svg",
+        "fr/classic-2048/style/fonts/ClearSans-Bold-webfont.svg",
+        "fr/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.svg",
+        "it/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.svg",
+        "it/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.svg",
+        "it/byd-cars/style/fonts/ClearSans-Bold-webfont.svg",
+        "it/classic-2048/style/fonts/ClearSans-Bold-webfont.svg",
+        "it/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.svg",
+        "ja/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.svg",
+        "ja/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.svg",
+        "ja/byd-cars/style/fonts/ClearSans-Bold-webfont.svg",
+        "ja/classic-2048/style/fonts/ClearSans-Bold-webfont.svg",
+        "ja/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.svg",
+        "taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.svg"
+      ]
+    },
+    {
+      "sha256": "5ca13c41e9e67038188dcbccad3f227c6f43eb0d939380472cd94aa30306e4a0",
+      "size_bytes": 432099,
+      "waste_bytes": 1728396,
+      "paths": [
+        "2048-remastered/media/music.webm",
+        "es/2048-remastered/media/music.webm",
+        "fr/2048-remastered/media/music.webm",
+        "it/2048-remastered/media/music.webm",
+        "ja/2048-remastered/media/music.webm"
+      ]
+    },
+    {
+      "sha256": "7fc426eaca7f72dfef9711e630f2f5c139cb6ae541d5e4465ec097c2f5f33363",
+      "size_bytes": 354255,
+      "waste_bytes": 1417020,
+      "paths": [
+        "astro-math/assets/favicon.png",
+        "es/astro-math/assets/favicon.png",
+        "fr/astro-math/assets/favicon.png",
+        "it/astro-math/assets/favicon.png",
+        "ja/astro-math/assets/favicon.png"
+      ]
+    },
+    {
+      "sha256": "16d4ec0b8b22aa660b96555a6a98b81f4ac3592bf7926fe6037429ff50ebafe4",
+      "size_bytes": 342869,
+      "waste_bytes": 1371476,
+      "paths": [
+        "card-2048/images/shared-0-sheet0.png",
+        "es/card-2048/images/shared-0-sheet0.png",
+        "fr/card-2048/images/shared-0-sheet0.png",
+        "it/card-2048/images/shared-0-sheet0.png",
+        "ja/card-2048/images/shared-0-sheet0.png"
+      ]
+    },
+    {
+      "sha256": "5080487cca23fe9b6dae38256b7b4f6ff714e91861ccb9f01c43b9ef84069f71",
+      "size_bytes": 96271,
+      "waste_bytes": 1347794,
+      "paths": [
+        "2048-cats/style/fonts/ClearSans-Light-webfont.svg",
+        "2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.svg",
+        "2048-princess/style/fonts/ClearSans-Light-webfont.svg",
+        "es/2048-cats/style/fonts/ClearSans-Light-webfont.svg",
+        "es/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.svg",
+        "es/2048-princess/style/fonts/ClearSans-Light-webfont.svg",
+        "fr/2048-cats/style/fonts/ClearSans-Light-webfont.svg",
+        "fr/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.svg",
+        "fr/2048-princess/style/fonts/ClearSans-Light-webfont.svg",
+        "it/2048-cats/style/fonts/ClearSans-Light-webfont.svg",
+        "it/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.svg",
+        "it/2048-princess/style/fonts/ClearSans-Light-webfont.svg",
+        "ja/2048-cats/style/fonts/ClearSans-Light-webfont.svg",
+        "ja/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.svg",
+        "ja/2048-princess/style/fonts/ClearSans-Light-webfont.svg"
+      ]
+    },
+    {
+      "sha256": "76eede71ed7b0fdf2995352fd685498a70cbb9109fb09fd693ef79e6f2cee6a6",
+      "size_bytes": 70707,
+      "waste_bytes": 1343433,
+      "paths": [
+        "2048-cats/meta/apple-touch-startup-image-640x1096.png",
+        "2048-princess/meta/apple-touch-startup-image-640x1096.png",
+        "classic-2048/meta/apple-touch-startup-image-640x1096.png",
+        "es/2048-cats/meta/apple-touch-startup-image-640x1096.png",
+        "es/2048-princess/meta/apple-touch-startup-image-640x1096.png",
+        "es/classic-2048/meta/apple-touch-startup-image-640x1096.png",
+        "es/taylor-swift-2048/meta/apple-touch-startup-image-640x1096.png",
+        "fr/2048-cats/meta/apple-touch-startup-image-640x1096.png",
+        "fr/2048-princess/meta/apple-touch-startup-image-640x1096.png",
+        "fr/classic-2048/meta/apple-touch-startup-image-640x1096.png",
+        "fr/taylor-swift-2048/meta/apple-touch-startup-image-640x1096.png",
+        "it/2048-cats/meta/apple-touch-startup-image-640x1096.png",
+        "it/2048-princess/meta/apple-touch-startup-image-640x1096.png",
+        "it/classic-2048/meta/apple-touch-startup-image-640x1096.png",
+        "it/taylor-swift-2048/meta/apple-touch-startup-image-640x1096.png",
+        "ja/2048-cats/meta/apple-touch-startup-image-640x1096.png",
+        "ja/2048-princess/meta/apple-touch-startup-image-640x1096.png",
+        "ja/classic-2048/meta/apple-touch-startup-image-640x1096.png",
+        "ja/taylor-swift-2048/meta/apple-touch-startup-image-640x1096.png",
+        "taylor-swift-2048/meta/apple-touch-startup-image-640x1096.png"
+      ]
+    },
+    {
+      "sha256": "1d71b89dac93f0490860331a85c257f3d707d3527bfdc4ae55219b1656c33e7c",
+      "size_bytes": 322563,
+      "waste_bytes": 1290252,
+      "paths": [
+        "byd-cars/style/img/2048.jpg",
+        "es/byd-cars/style/img/2048.jpg",
+        "fr/byd-cars/style/img/2048.jpg",
+        "it/byd-cars/style/img/2048.jpg",
+        "ja/byd-cars/style/img/2048.jpg"
+      ]
+    },
+    {
+      "sha256": "548e77a8b43c594629b57f7a5c59995ed098ab8b7181d451d4f9ecad1ef998fe",
+      "size_bytes": 293943,
+      "waste_bytes": 1175772,
+      "paths": [
+        "astro-math/assets/images/earth-space-scene/bg-compressed.jpg",
+        "es/astro-math/assets/images/earth-space-scene/bg-compressed.jpg",
+        "fr/astro-math/assets/images/earth-space-scene/bg-compressed.jpg",
+        "it/astro-math/assets/images/earth-space-scene/bg-compressed.jpg",
+        "ja/astro-math/assets/images/earth-space-scene/bg-compressed.jpg"
+      ]
+    },
+    {
+      "sha256": "5d7fbc7adb4b5909809d02e48db0981c11ff99981b9e2bdecbca51d90cb057b3",
+      "size_bytes": 82674,
+      "waste_bytes": 1157436,
+      "paths": [
+        "2048-cats/style/fonts/ClearSans-Regular-webfont.svg",
+        "2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.svg",
+        "2048-princess/style/fonts/ClearSans-Regular-webfont.svg",
+        "es/2048-cats/style/fonts/ClearSans-Regular-webfont.svg",
+        "es/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.svg",
+        "es/2048-princess/style/fonts/ClearSans-Regular-webfont.svg",
+        "fr/2048-cats/style/fonts/ClearSans-Regular-webfont.svg",
+        "fr/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.svg",
+        "fr/2048-princess/style/fonts/ClearSans-Regular-webfont.svg",
+        "it/2048-cats/style/fonts/ClearSans-Regular-webfont.svg",
+        "it/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.svg",
+        "it/2048-princess/style/fonts/ClearSans-Regular-webfont.svg",
+        "ja/2048-cats/style/fonts/ClearSans-Regular-webfont.svg",
+        "ja/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.svg",
+        "ja/2048-princess/style/fonts/ClearSans-Regular-webfont.svg"
+      ]
+    },
+    {
+      "sha256": "465697ff07395574f9771970ca020bf64019dfbd96c2c64ba419c5d074336d90",
+      "size_bytes": 28700,
+      "waste_bytes": 1119300,
+      "paths": [
+        "2048-cats/style/fonts/ClearSans-Light-webfont.woff",
+        "2048-cupcakes/style/fonts/ClearSans-Light-webfont.woff",
+        "2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.woff",
+        "2048-princess/style/fonts/ClearSans-Light-webfont.woff",
+        "2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.woff",
+        "byd-cars/style/fonts/ClearSans-Light-webfont.woff",
+        "classic-2048/style/fonts/ClearSans-Light-webfont.woff",
+        "es/2048-cats/style/fonts/ClearSans-Light-webfont.woff",
+        "es/2048-cupcakes/style/fonts/ClearSans-Light-webfont.woff",
+        "es/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.woff",
+        "es/2048-princess/style/fonts/ClearSans-Light-webfont.woff",
+        "es/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.woff",
+        "es/byd-cars/style/fonts/ClearSans-Light-webfont.woff",
+        "es/classic-2048/style/fonts/ClearSans-Light-webfont.woff",
+        "es/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.woff",
+        "fr/2048-cats/style/fonts/ClearSans-Light-webfont.woff",
+        "fr/2048-cupcakes/style/fonts/ClearSans-Light-webfont.woff",
+        "fr/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.woff",
+        "fr/2048-princess/style/fonts/ClearSans-Light-webfont.woff",
+        "fr/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.woff",
+        "fr/byd-cars/style/fonts/ClearSans-Light-webfont.woff",
+        "fr/classic-2048/style/fonts/ClearSans-Light-webfont.woff",
+        "fr/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.woff",
+        "it/2048-cats/style/fonts/ClearSans-Light-webfont.woff",
+        "it/2048-cupcakes/style/fonts/ClearSans-Light-webfont.woff",
+        "it/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.woff",
+        "it/2048-princess/style/fonts/ClearSans-Light-webfont.woff",
+        "it/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.woff",
+        "it/byd-cars/style/fonts/ClearSans-Light-webfont.woff",
+        "it/classic-2048/style/fonts/ClearSans-Light-webfont.woff",
+        "it/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.woff",
+        "ja/2048-cats/style/fonts/ClearSans-Light-webfont.woff",
+        "ja/2048-cupcakes/style/fonts/ClearSans-Light-webfont.woff",
+        "ja/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.woff",
+        "ja/2048-princess/style/fonts/ClearSans-Light-webfont.woff",
+        "ja/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.woff",
+        "ja/byd-cars/style/fonts/ClearSans-Light-webfont.woff",
+        "ja/classic-2048/style/fonts/ClearSans-Light-webfont.woff",
+        "ja/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.woff",
+        "taylor-swift-2048/style/fonts/ClearSans-Light-webfont.woff"
+      ]
+    },
+    {
+      "sha256": "a669c919329969e1538d8bce550d37495587be1aceb587242eac901f4abaae36",
+      "size_bytes": 79206,
+      "waste_bytes": 1108884,
+      "paths": [
+        "2048-cats/style/fonts/ClearSans-Bold-webfont.svg",
+        "2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.svg",
+        "2048-princess/style/fonts/ClearSans-Bold-webfont.svg",
+        "es/2048-cats/style/fonts/ClearSans-Bold-webfont.svg",
+        "es/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.svg",
+        "es/2048-princess/style/fonts/ClearSans-Bold-webfont.svg",
+        "fr/2048-cats/style/fonts/ClearSans-Bold-webfont.svg",
+        "fr/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.svg",
+        "fr/2048-princess/style/fonts/ClearSans-Bold-webfont.svg",
+        "it/2048-cats/style/fonts/ClearSans-Bold-webfont.svg",
+        "it/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.svg",
+        "it/2048-princess/style/fonts/ClearSans-Bold-webfont.svg",
+        "ja/2048-cats/style/fonts/ClearSans-Bold-webfont.svg",
+        "ja/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.svg",
+        "ja/2048-princess/style/fonts/ClearSans-Bold-webfont.svg"
+      ]
+    },
+    {
+      "sha256": "20ffb422f2bc579b18b03aeaeaea7b2c486a291e7c9356304761cd367a571598",
+      "size_bytes": 272717,
+      "waste_bytes": 1090868,
+      "paths": [
+        "doge-2048/img/212/doge-shake-space-212.gif",
+        "es/doge-2048/img/212/doge-shake-space-212.gif",
+        "fr/doge-2048/img/212/doge-shake-space-212.gif",
+        "it/doge-2048/img/212/doge-shake-space-212.gif",
+        "ja/doge-2048/img/212/doge-shake-space-212.gif"
+      ]
+    },
+    {
+      "sha256": "b16e36cc53aa72023c67ab31c38290de77905dd2285f331189b2236100b8f849",
+      "size_bytes": 27120,
+      "waste_bytes": 1057680,
+      "paths": [
+        "2048-cats/style/fonts/ClearSans-Bold-webfont.woff",
+        "2048-cupcakes/style/fonts/ClearSans-Bold-webfont.woff",
+        "2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.woff",
+        "2048-princess/style/fonts/ClearSans-Bold-webfont.woff",
+        "2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.woff",
+        "byd-cars/style/fonts/ClearSans-Bold-webfont.woff",
+        "classic-2048/style/fonts/ClearSans-Bold-webfont.woff",
+        "es/2048-cats/style/fonts/ClearSans-Bold-webfont.woff",
+        "es/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.woff",
+        "es/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.woff",
+        "es/2048-princess/style/fonts/ClearSans-Bold-webfont.woff",
+        "es/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.woff",
+        "es/byd-cars/style/fonts/ClearSans-Bold-webfont.woff",
+        "es/classic-2048/style/fonts/ClearSans-Bold-webfont.woff",
+        "es/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.woff",
+        "fr/2048-cats/style/fonts/ClearSans-Bold-webfont.woff",
+        "fr/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.woff",
+        "fr/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.woff",
+        "fr/2048-princess/style/fonts/ClearSans-Bold-webfont.woff",
+        "fr/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.woff",
+        "fr/byd-cars/style/fonts/ClearSans-Bold-webfont.woff",
+        "fr/classic-2048/style/fonts/ClearSans-Bold-webfont.woff",
+        "fr/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.woff",
+        "it/2048-cats/style/fonts/ClearSans-Bold-webfont.woff",
+        "it/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.woff",
+        "it/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.woff",
+        "it/2048-princess/style/fonts/ClearSans-Bold-webfont.woff",
+        "it/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.woff",
+        "it/byd-cars/style/fonts/ClearSans-Bold-webfont.woff",
+        "it/classic-2048/style/fonts/ClearSans-Bold-webfont.woff",
+        "it/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.woff",
+        "ja/2048-cats/style/fonts/ClearSans-Bold-webfont.woff",
+        "ja/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.woff",
+        "ja/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.woff",
+        "ja/2048-princess/style/fonts/ClearSans-Bold-webfont.woff",
+        "ja/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.woff",
+        "ja/byd-cars/style/fonts/ClearSans-Bold-webfont.woff",
+        "ja/classic-2048/style/fonts/ClearSans-Bold-webfont.woff",
+        "ja/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.woff",
+        "taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.woff"
+      ]
+    },
+    {
+      "sha256": "8c94cd2fdc93f5a86f1761c0ce14bb695f20e16dc1a585ccad7f0289bd3dbc76",
+      "size_bytes": 26764,
+      "waste_bytes": 1043796,
+      "paths": [
+        "2048-cats/style/fonts/ClearSans-Regular-webfont.woff",
+        "2048-cupcakes/style/fonts/ClearSans-Regular-webfont.woff",
+        "2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.woff",
+        "2048-princess/style/fonts/ClearSans-Regular-webfont.woff",
+        "2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.woff",
+        "byd-cars/style/fonts/ClearSans-Regular-webfont.woff",
+        "classic-2048/style/fonts/ClearSans-Regular-webfont.woff",
+        "es/2048-cats/style/fonts/ClearSans-Regular-webfont.woff",
+        "es/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.woff",
+        "es/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.woff",
+        "es/2048-princess/style/fonts/ClearSans-Regular-webfont.woff",
+        "es/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.woff",
+        "es/byd-cars/style/fonts/ClearSans-Regular-webfont.woff",
+        "es/classic-2048/style/fonts/ClearSans-Regular-webfont.woff",
+        "es/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.woff",
+        "fr/2048-cats/style/fonts/ClearSans-Regular-webfont.woff",
+        "fr/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.woff",
+        "fr/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.woff",
+        "fr/2048-princess/style/fonts/ClearSans-Regular-webfont.woff",
+        "fr/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.woff",
+        "fr/byd-cars/style/fonts/ClearSans-Regular-webfont.woff",
+        "fr/classic-2048/style/fonts/ClearSans-Regular-webfont.woff",
+        "fr/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.woff",
+        "it/2048-cats/style/fonts/ClearSans-Regular-webfont.woff",
+        "it/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.woff",
+        "it/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.woff",
+        "it/2048-princess/style/fonts/ClearSans-Regular-webfont.woff",
+        "it/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.woff",
+        "it/byd-cars/style/fonts/ClearSans-Regular-webfont.woff",
+        "it/classic-2048/style/fonts/ClearSans-Regular-webfont.woff",
+        "it/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.woff",
+        "ja/2048-cats/style/fonts/ClearSans-Regular-webfont.woff",
+        "ja/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.woff",
+        "ja/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.woff",
+        "ja/2048-princess/style/fonts/ClearSans-Regular-webfont.woff",
+        "ja/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.woff",
+        "ja/byd-cars/style/fonts/ClearSans-Regular-webfont.woff",
+        "ja/classic-2048/style/fonts/ClearSans-Regular-webfont.woff",
+        "ja/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.woff",
+        "taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.woff"
+      ]
+    },
+    {
+      "sha256": "77a3a2c6d1c4372a183b13828a93d8e326235100626b05a4b47df562bf8db16a",
+      "size_bytes": 254054,
+      "waste_bytes": 1016216,
+      "paths": [
+        "2048-remastered/images/shared-0-sheet0.png",
+        "es/2048-remastered/images/shared-0-sheet0.png",
+        "fr/2048-remastered/images/shared-0-sheet0.png",
+        "it/2048-remastered/images/shared-0-sheet0.png",
+        "ja/2048-remastered/images/shared-0-sheet0.png"
+      ]
+    },
+    {
+      "sha256": "77ef51b080b166fcf499df857408a5ba77acc5289053a8684d152aa0a2741e06",
+      "size_bytes": 25570,
+      "waste_bytes": 997230,
+      "paths": [
+        "2048-cats/style/fonts/ClearSans-Light-webfont.eot",
+        "2048-cupcakes/style/fonts/ClearSans-Light-webfont.eot",
+        "2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.eot",
+        "2048-princess/style/fonts/ClearSans-Light-webfont.eot",
+        "2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.eot",
+        "byd-cars/style/fonts/ClearSans-Light-webfont.eot",
+        "classic-2048/style/fonts/ClearSans-Light-webfont.eot",
+        "es/2048-cats/style/fonts/ClearSans-Light-webfont.eot",
+        "es/2048-cupcakes/style/fonts/ClearSans-Light-webfont.eot",
+        "es/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.eot",
+        "es/2048-princess/style/fonts/ClearSans-Light-webfont.eot",
+        "es/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.eot",
+        "es/byd-cars/style/fonts/ClearSans-Light-webfont.eot",
+        "es/classic-2048/style/fonts/ClearSans-Light-webfont.eot",
+        "es/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.eot",
+        "fr/2048-cats/style/fonts/ClearSans-Light-webfont.eot",
+        "fr/2048-cupcakes/style/fonts/ClearSans-Light-webfont.eot",
+        "fr/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.eot",
+        "fr/2048-princess/style/fonts/ClearSans-Light-webfont.eot",
+        "fr/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.eot",
+        "fr/byd-cars/style/fonts/ClearSans-Light-webfont.eot",
+        "fr/classic-2048/style/fonts/ClearSans-Light-webfont.eot",
+        "fr/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.eot",
+        "it/2048-cats/style/fonts/ClearSans-Light-webfont.eot",
+        "it/2048-cupcakes/style/fonts/ClearSans-Light-webfont.eot",
+        "it/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.eot",
+        "it/2048-princess/style/fonts/ClearSans-Light-webfont.eot",
+        "it/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.eot",
+        "it/byd-cars/style/fonts/ClearSans-Light-webfont.eot",
+        "it/classic-2048/style/fonts/ClearSans-Light-webfont.eot",
+        "it/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.eot",
+        "ja/2048-cats/style/fonts/ClearSans-Light-webfont.eot",
+        "ja/2048-cupcakes/style/fonts/ClearSans-Light-webfont.eot",
+        "ja/2048-minecraft/2048_files/fonts/ClearSans-Light-webfont.eot",
+        "ja/2048-princess/style/fonts/ClearSans-Light-webfont.eot",
+        "ja/2048cupcakes-christmas/style/fonts/ClearSans-Light-webfont.eot",
+        "ja/byd-cars/style/fonts/ClearSans-Light-webfont.eot",
+        "ja/classic-2048/style/fonts/ClearSans-Light-webfont.eot",
+        "ja/taylor-swift-2048/style/fonts/ClearSans-Light-webfont.eot",
+        "taylor-swift-2048/style/fonts/ClearSans-Light-webfont.eot"
+      ]
+    },
+    {
+      "sha256": "820a4c29047173d9284d9cdba13e8c2788b76b06cf2efb7b3d2841966a11b2c5",
+      "size_bytes": 23821,
+      "waste_bytes": 929019,
+      "paths": [
+        "2048-cats/style/fonts/ClearSans-Bold-webfont.eot",
+        "2048-cupcakes/style/fonts/ClearSans-Bold-webfont.eot",
+        "2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.eot",
+        "2048-princess/style/fonts/ClearSans-Bold-webfont.eot",
+        "2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.eot",
+        "byd-cars/style/fonts/ClearSans-Bold-webfont.eot",
+        "classic-2048/style/fonts/ClearSans-Bold-webfont.eot",
+        "es/2048-cats/style/fonts/ClearSans-Bold-webfont.eot",
+        "es/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.eot",
+        "es/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.eot",
+        "es/2048-princess/style/fonts/ClearSans-Bold-webfont.eot",
+        "es/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.eot",
+        "es/byd-cars/style/fonts/ClearSans-Bold-webfont.eot",
+        "es/classic-2048/style/fonts/ClearSans-Bold-webfont.eot",
+        "es/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.eot",
+        "fr/2048-cats/style/fonts/ClearSans-Bold-webfont.eot",
+        "fr/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.eot",
+        "fr/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.eot",
+        "fr/2048-princess/style/fonts/ClearSans-Bold-webfont.eot",
+        "fr/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.eot",
+        "fr/byd-cars/style/fonts/ClearSans-Bold-webfont.eot",
+        "fr/classic-2048/style/fonts/ClearSans-Bold-webfont.eot",
+        "fr/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.eot",
+        "it/2048-cats/style/fonts/ClearSans-Bold-webfont.eot",
+        "it/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.eot",
+        "it/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.eot",
+        "it/2048-princess/style/fonts/ClearSans-Bold-webfont.eot",
+        "it/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.eot",
+        "it/byd-cars/style/fonts/ClearSans-Bold-webfont.eot",
+        "it/classic-2048/style/fonts/ClearSans-Bold-webfont.eot",
+        "it/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.eot",
+        "ja/2048-cats/style/fonts/ClearSans-Bold-webfont.eot",
+        "ja/2048-cupcakes/style/fonts/ClearSans-Bold-webfont.eot",
+        "ja/2048-minecraft/2048_files/fonts/ClearSans-Bold-webfont.eot",
+        "ja/2048-princess/style/fonts/ClearSans-Bold-webfont.eot",
+        "ja/2048cupcakes-christmas/style/fonts/ClearSans-Bold-webfont.eot",
+        "ja/byd-cars/style/fonts/ClearSans-Bold-webfont.eot",
+        "ja/classic-2048/style/fonts/ClearSans-Bold-webfont.eot",
+        "ja/taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.eot",
+        "taylor-swift-2048/style/fonts/ClearSans-Bold-webfont.eot"
+      ]
+    },
+    {
+      "sha256": "4d1fe136c3c876669fbfb56c419ca7d875bce3c133999021b67588520d98963d",
+      "size_bytes": 23490,
+      "waste_bytes": 916110,
+      "paths": [
+        "2048-cats/style/fonts/ClearSans-Regular-webfont.eot",
+        "2048-cupcakes/style/fonts/ClearSans-Regular-webfont.eot",
+        "2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.eot",
+        "2048-princess/style/fonts/ClearSans-Regular-webfont.eot",
+        "2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.eot",
+        "byd-cars/style/fonts/ClearSans-Regular-webfont.eot",
+        "classic-2048/style/fonts/ClearSans-Regular-webfont.eot",
+        "es/2048-cats/style/fonts/ClearSans-Regular-webfont.eot",
+        "es/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.eot",
+        "es/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.eot",
+        "es/2048-princess/style/fonts/ClearSans-Regular-webfont.eot",
+        "es/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.eot",
+        "es/byd-cars/style/fonts/ClearSans-Regular-webfont.eot",
+        "es/classic-2048/style/fonts/ClearSans-Regular-webfont.eot",
+        "es/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.eot",
+        "fr/2048-cats/style/fonts/ClearSans-Regular-webfont.eot",
+        "fr/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.eot",
+        "fr/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.eot",
+        "fr/2048-princess/style/fonts/ClearSans-Regular-webfont.eot",
+        "fr/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.eot",
+        "fr/byd-cars/style/fonts/ClearSans-Regular-webfont.eot",
+        "fr/classic-2048/style/fonts/ClearSans-Regular-webfont.eot",
+        "fr/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.eot",
+        "it/2048-cats/style/fonts/ClearSans-Regular-webfont.eot",
+        "it/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.eot",
+        "it/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.eot",
+        "it/2048-princess/style/fonts/ClearSans-Regular-webfont.eot",
+        "it/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.eot",
+        "it/byd-cars/style/fonts/ClearSans-Regular-webfont.eot",
+        "it/classic-2048/style/fonts/ClearSans-Regular-webfont.eot",
+        "it/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.eot",
+        "ja/2048-cats/style/fonts/ClearSans-Regular-webfont.eot",
+        "ja/2048-cupcakes/style/fonts/ClearSans-Regular-webfont.eot",
+        "ja/2048-minecraft/2048_files/fonts/ClearSans-Regular-webfont.eot",
+        "ja/2048-princess/style/fonts/ClearSans-Regular-webfont.eot",
+        "ja/2048cupcakes-christmas/style/fonts/ClearSans-Regular-webfont.eot",
+        "ja/byd-cars/style/fonts/ClearSans-Regular-webfont.eot",
+        "ja/classic-2048/style/fonts/ClearSans-Regular-webfont.eot",
+        "ja/taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.eot",
+        "taylor-swift-2048/style/fonts/ClearSans-Regular-webfont.eot"
+      ]
+    },
+    {
+      "sha256": "87eece5989a5c60804ec2cddd515a42dde6731417267aad27ef3ea022a20b214",
+      "size_bytes": 224185,
+      "waste_bytes": 896740,
+      "paths": [
+        "doge-2048/img/212/doge-prizza-212.gif",
+        "es/doge-2048/img/212/doge-prizza-212.gif",
+        "fr/doge-2048/img/212/doge-prizza-212.gif",
+        "it/doge-2048/img/212/doge-prizza-212.gif",
+        "ja/doge-2048/img/212/doge-prizza-212.gif"
+      ]
+    },
+    {
+      "sha256": "a5c99e300ae48deec8a3d7e8598093ee60747d094ba6ad8d8f5e0c910afcd694",
+      "size_bytes": 42020,
+      "waste_bytes": 798380,
+      "paths": [
+        "2048-cats/meta/apple-touch-startup-image-640x920.png",
+        "2048-princess/meta/apple-touch-startup-image-640x920.png",
+        "classic-2048/meta/apple-touch-startup-image-640x920.png",
+        "es/2048-cats/meta/apple-touch-startup-image-640x920.png",
+        "es/2048-princess/meta/apple-touch-startup-image-640x920.png",
+        "es/classic-2048/meta/apple-touch-startup-image-640x920.png",
+        "es/taylor-swift-2048/meta/apple-touch-startup-image-640x920.png",
+        "fr/2048-cats/meta/apple-touch-startup-image-640x920.png",
+        "fr/2048-princess/meta/apple-touch-startup-image-640x920.png",
+        "fr/classic-2048/meta/apple-touch-startup-image-640x920.png",
+        "fr/taylor-swift-2048/meta/apple-touch-startup-image-640x920.png",
+        "it/2048-cats/meta/apple-touch-startup-image-640x920.png",
+        "it/2048-princess/meta/apple-touch-startup-image-640x920.png",
+        "it/classic-2048/meta/apple-touch-startup-image-640x920.png",
+        "it/taylor-swift-2048/meta/apple-touch-startup-image-640x920.png",
+        "ja/2048-cats/meta/apple-touch-startup-image-640x920.png",
+        "ja/2048-princess/meta/apple-touch-startup-image-640x920.png",
+        "ja/classic-2048/meta/apple-touch-startup-image-640x920.png",
+        "ja/taylor-swift-2048/meta/apple-touch-startup-image-640x920.png",
+        "taylor-swift-2048/meta/apple-touch-startup-image-640x920.png"
+      ]
+    },
+    {
+      "sha256": "ddd48acc2d1082db9dbd78565936a3682d432b16c9b7194e2f56def0e99438b2",
+      "size_bytes": 196790,
+      "waste_bytes": 787160,
+      "paths": [
+        "breakout/images/paving.jpg",
+        "es/breakout/images/paving.jpg",
+        "fr/breakout/images/paving.jpg",
+        "it/breakout/images/paving.jpg",
+        "ja/breakout/images/paving.jpg"
+      ]
+    },
+    {
+      "sha256": "e4b3e4c6af52bb77d288a174bdd6515f5c868eea9d5b96365f5c94fa9929036e",
+      "size_bytes": 180337,
+      "waste_bytes": 721348,
+      "paths": [
+        "es/hex-2048/phaser.png",
+        "fr/hex-2048/phaser.png",
+        "hex-2048/phaser.png",
+        "it/hex-2048/phaser.png",
+        "ja/hex-2048/phaser.png"
+      ]
+    },
+    {
+      "sha256": "38ddd555170c74f9a6fddb72e60d2cf3fae521ab72f5d7af0f644c246975e3fb",
+      "size_bytes": 166601,
+      "waste_bytes": 666404,
+      "paths": [
+        "es/parity/branding/logo.psd",
+        "fr/parity/branding/logo.psd",
+        "it/parity/branding/logo.psd",
+        "ja/parity/branding/logo.psd",
+        "parity/branding/logo.psd"
+      ]
+    },
+    {
+      "sha256": "25fc5da871814b0fcdd9a42a344cd4ff86b2edf1e757c14feccddc141b9b8cfe",
+      "size_bytes": 163689,
+      "waste_bytes": 654756,
+      "paths": [
+        "es/taylor-swift-2048/style/taylor-swift.jpg",
+        "fr/taylor-swift-2048/style/taylor-swift.jpg",
+        "it/taylor-swift-2048/style/taylor-swift.jpg",
+        "ja/taylor-swift-2048/style/taylor-swift.jpg",
+        "taylor-swift-2048/style/taylor-swift.jpg"
+      ]
+    },
+    {
+      "sha256": "62ad18f99a847a1841a511e569c7d93fcc91475cd565f368738c283d5e3b1f20",
+      "size_bytes": 163048,
+      "waste_bytes": 652192,
+      "paths": [
+        "astro-math/assets/music/game/game_lost.mp3",
+        "es/astro-math/assets/music/game/game_lost.mp3",
+        "fr/astro-math/assets/music/game/game_lost.mp3",
+        "it/astro-math/assets/music/game/game_lost.mp3",
+        "ja/astro-math/assets/music/game/game_lost.mp3"
+      ]
+    },
+    {
+      "sha256": "4d877d6c65e4a4f55c64bc6bd1372fe31b0786520f106fcce40bae0ca5502318",
+      "size_bytes": 160344,
+      "waste_bytes": 641376,
+      "paths": [
+        "doge-2048/img/144/background-lo-res.png",
+        "es/doge-2048/img/144/background-lo-res.png",
+        "fr/doge-2048/img/144/background-lo-res.png",
+        "it/doge-2048/img/144/background-lo-res.png",
+        "ja/doge-2048/img/144/background-lo-res.png"
+      ]
+    },
+    {
+      "sha256": "29422df5d6614df7a8dc48cbbd80f697653b94cf8a20e503d260b6690f287cd6",
+      "size_bytes": 160210,
+      "waste_bytes": 640840,
+      "paths": [
+        "byd-cars/style/img/16.jpg",
+        "es/byd-cars/style/img/16.jpg",
+        "fr/byd-cars/style/img/16.jpg",
+        "it/byd-cars/style/img/16.jpg",
+        "ja/byd-cars/style/img/16.jpg"
+      ]
+    },
+    {
+      "sha256": "9770e7ae5c8423e3d390a414a0c23259523f5e4394c1841af4e3a2f81e1aaea7",
+      "size_bytes": 147301,
+      "waste_bytes": 589204,
+      "paths": [
+        "es/taylor-swift-2048/style/png/10.png",
+        "fr/taylor-swift-2048/style/png/10.png",
+        "it/taylor-swift-2048/style/png/10.png",
+        "ja/taylor-swift-2048/style/png/10.png",
+        "taylor-swift-2048/style/png/10.png"
+      ]
+    },
+    {
+      "sha256": "fae7eb10b764b146a07295802d6427755292d4aac375da0e0c6e0ed444beec42",
+      "size_bytes": 282532,
+      "waste_bytes": 565064,
+      "paths": [
+        "basket-random-unblocked/box2d.wasm.js",
+        "boxing-random-unblocked/box2d.wasm.js",
+        "volley-random-unblocked/box2d.wasm.js"
+      ]
+    },
+    {
+      "sha256": "ae1a80c95727fb08777bf87bc5f6532b44a60e38629c336ffe501939be8a0c94",
+      "size_bytes": 139800,
+      "waste_bytes": 559200,
+      "paths": [
+        "es/taylor-swift-2048/style/png/5.png",
+        "fr/taylor-swift-2048/style/png/5.png",
+        "it/taylor-swift-2048/style/png/5.png",
+        "ja/taylor-swift-2048/style/png/5.png",
+        "taylor-swift-2048/style/png/5.png"
+      ]
+    },
+    {
+      "sha256": "0f81dbd0380fec45599af62c9a9849ba1af0f58649c9dda418a81d2ee81f34f2",
+      "size_bytes": 131609,
+      "waste_bytes": 526436,
+      "paths": [
+        "card-2048/images/shared-0-sheet1.png",
+        "es/card-2048/images/shared-0-sheet1.png",
+        "fr/card-2048/images/shared-0-sheet1.png",
+        "it/card-2048/images/shared-0-sheet1.png",
+        "ja/card-2048/images/shared-0-sheet1.png"
+      ]
+    },
+    {
+      "sha256": "8c4bd35391e7d3f6ccae622192a5b2efa5b0fc6f71164967b5f18352dd9bf178",
+      "size_bytes": 131400,
+      "waste_bytes": 525600,
+      "paths": [
+        "es/taylor-swift-2048/style/png/3.png",
+        "fr/taylor-swift-2048/style/png/3.png",
+        "it/taylor-swift-2048/style/png/3.png",
+        "ja/taylor-swift-2048/style/png/3.png",
+        "taylor-swift-2048/style/png/3.png"
+      ]
+    },
+    {
+      "sha256": "1a0c65072648d6fbd58457e0e17971ef7ba62307ef9bed6384dd3bae82359c8c",
+      "size_bytes": 128244,
+      "waste_bytes": 512976,
+      "paths": [
+        "2048-remastered/data.json",
+        "es/2048-remastered/data.json",
+        "fr/2048-remastered/data.json",
+        "it/2048-remastered/data.json",
+        "ja/2048-remastered/data.json"
+      ]
+    },
+    {
+      "sha256": "2d17fd8c5967f061f8fbbabe26656b7f7b91bb3cb6d80b2a8c13d2bcc3bf8081",
+      "size_bytes": 127734,
+      "waste_bytes": 510936,
+      "paths": [
+        "byd-cars/meta/apple-touch-icon.png",
+        "es/byd-cars/meta/apple-touch-icon.png",
+        "fr/byd-cars/meta/apple-touch-icon.png",
+        "it/byd-cars/meta/apple-touch-icon.png",
+        "ja/byd-cars/meta/apple-touch-icon.png"
+      ]
+    },
+    {
+      "sha256": "79ab0ea85a465520a55da7c3f219edab64476aae31307e64dfe153b9bab18653",
+      "size_bytes": 123736,
+      "waste_bytes": 494944,
+      "paths": [
+        "es/taylor-swift-2048/style/png/4.png",
+        "fr/taylor-swift-2048/style/png/4.png",
+        "it/taylor-swift-2048/style/png/4.png",
+        "ja/taylor-swift-2048/style/png/4.png",
+        "taylor-swift-2048/style/png/4.png"
+      ]
+    },
+    {
+      "sha256": "980c1932c6b690cc927a5df0cf2b483b58740979f2966922a2f1c9af7270a80e",
+      "size_bytes": 246906,
+      "waste_bytes": 493812,
+      "paths": [
+        "basket-random-unblocked/box2d.wasm",
+        "boxing-random-unblocked/box2d.wasm",
+        "volley-random-unblocked/box2d.wasm"
+      ]
+    },
+    {
+      "sha256": "a25d0675babe798e7241a88083320795b33dd3220e3d704994ba026cc807204a",
+      "size_bytes": 118661,
+      "waste_bytes": 474644,
+      "paths": [
+        "es/taylor-swift-2048/style/png/11.png",
+        "fr/taylor-swift-2048/style/png/11.png",
+        "it/taylor-swift-2048/style/png/11.png",
+        "ja/taylor-swift-2048/style/png/11.png",
+        "taylor-swift-2048/style/png/11.png"
+      ]
+    },
+    {
+      "sha256": "72f2370e14318625b58ef4c4518dfda002373581431bdf40fecb70541a9833be",
+      "size_bytes": 118506,
+      "waste_bytes": 474024,
+      "paths": [
+        "doge-2048/img/212/doge-gradient-212.gif",
+        "es/doge-2048/img/212/doge-gradient-212.gif",
+        "fr/doge-2048/img/212/doge-gradient-212.gif",
+        "it/doge-2048/img/212/doge-gradient-212.gif",
+        "ja/doge-2048/img/212/doge-gradient-212.gif"
+      ]
+    },
+    {
+      "sha256": "f13d83a1773d24cc6d743a30387bb26ecf3202bfbaea7b51afb4b7094a1b0084",
+      "size_bytes": 115354,
+      "waste_bytes": 461416,
+      "paths": [
+        "es/taylor-swift-2048/style/png/8.png",
+        "fr/taylor-swift-2048/style/png/8.png",
+        "it/taylor-swift-2048/style/png/8.png",
+        "ja/taylor-swift-2048/style/png/8.png",
+        "taylor-swift-2048/style/png/8.png"
+      ]
+    },
+    {
+      "sha256": "66228dc7eeafec2bc9e0b665b825ca7c255a06692bf8f36265770334d3758fe6",
+      "size_bytes": 114602,
+      "waste_bytes": 458408,
+      "paths": [
+        "byd-cars/style/img/8.jpg",
+        "es/byd-cars/style/img/8.jpg",
+        "fr/byd-cars/style/img/8.jpg",
+        "it/byd-cars/style/img/8.jpg",
+        "ja/byd-cars/style/img/8.jpg"
+      ]
+    },
+    {
+      "sha256": "27363f1eb5804649cc9cb1aa79c4711cafa2170bd9651f96acbbe19cb4b699e9",
+      "size_bytes": 114150,
+      "waste_bytes": 456600,
+      "paths": [
+        "byd-cars/style/img/bg.jpg",
+        "es/byd-cars/style/img/bg.jpg",
+        "fr/byd-cars/style/img/bg.jpg",
+        "it/byd-cars/style/img/bg.jpg",
+        "ja/byd-cars/style/img/bg.jpg"
+      ]
+    },
+    {
+      "sha256": "3229ba4823b6894d3d84253f797d8e8f5d33f4e5cf231c6c89f855a9304d5060",
+      "size_bytes": 113897,
+      "waste_bytes": 455588,
+      "paths": [
+        "doge-2048/img/212/doge-peepers-212.gif",
+        "es/doge-2048/img/212/doge-peepers-212.gif",
+        "fr/doge-2048/img/212/doge-peepers-212.gif",
+        "it/doge-2048/img/212/doge-peepers-212.gif",
+        "ja/doge-2048/img/212/doge-peepers-212.gif"
+      ]
+    },
+    {
+      "sha256": "407af01c4f3746ea68978ac45e473b9a064e590114c83635b730bdd5f91e248d",
+      "size_bytes": 106518,
+      "waste_bytes": 426072,
+      "paths": [
+        "doge-2048/img/212/doge-shake-212.gif",
+        "es/doge-2048/img/212/doge-shake-212.gif",
+        "fr/doge-2048/img/212/doge-shake-212.gif",
+        "it/doge-2048/img/212/doge-shake-212.gif",
+        "ja/doge-2048/img/212/doge-shake-212.gif"
+      ]
+    },
+    {
+      "sha256": "1c2409bdfce2d293245ea516e1aea9d8bc22f18720243496239cc8cef53690b8",
+      "size_bytes": 105073,
+      "waste_bytes": 420292,
+      "paths": [
+        "2048-remastered/media/win.webm",
+        "es/2048-remastered/media/win.webm",
+        "fr/2048-remastered/media/win.webm",
+        "it/2048-remastered/media/win.webm",
+        "ja/2048-remastered/media/win.webm"
+      ]
+    },
+    {
+      "sha256": "1422e889245a90c85ce550d96d42380293057842b3485b8b4118b255960553c9",
+      "size_bytes": 41652,
+      "waste_bytes": 374868,
+      "paths": [
+        "2048-cupcakes/style/img/2048.jpg",
+        "2048cupcakes-christmas/style/img/8192.jpg",
+        "es/2048-cupcakes/style/img/2048.jpg",
+        "es/2048cupcakes-christmas/style/img/8192.jpg",
+        "fr/2048-cupcakes/style/img/2048.jpg",
+        "fr/2048cupcakes-christmas/style/img/8192.jpg",
+        "it/2048-cupcakes/style/img/2048.jpg",
+        "it/2048cupcakes-christmas/style/img/8192.jpg",
+        "ja/2048-cupcakes/style/img/2048.jpg",
+        "ja/2048cupcakes-christmas/style/img/8192.jpg"
+      ]
+    },
+    {
+      "sha256": "53d79fd32f6cd0b297fbd2dd8692782d66940c5ac68032e8ee4fa817f20b0dcf",
+      "size_bytes": 93451,
+      "waste_bytes": 373804,
+      "paths": [
+        "doge-2048/img/144/doge-shake-space-114.gif",
+        "es/doge-2048/img/144/doge-shake-space-114.gif",
+        "fr/doge-2048/img/144/doge-shake-space-114.gif",
+        "it/doge-2048/img/144/doge-shake-space-114.gif",
+        "ja/doge-2048/img/144/doge-shake-space-114.gif"
+      ]
+    },
+    {
+      "sha256": "3a5122ca16759dc7aba84e5c4e20ef8a137be53b033c9a3d7707de04f120e8e5",
+      "size_bytes": 91512,
+      "waste_bytes": 366048,
+      "paths": [
+        "2048-remastered/images/shared-0-sheet3.png",
+        "es/2048-remastered/images/shared-0-sheet3.png",
+        "fr/2048-remastered/images/shared-0-sheet3.png",
+        "it/2048-remastered/images/shared-0-sheet3.png",
+        "ja/2048-remastered/images/shared-0-sheet3.png"
+      ]
+    },
+    {
+      "sha256": "a928fff886dcfa6a94d00e29287d35bed5e06359c00f8997f5ee44cf5f164911",
+      "size_bytes": 91187,
+      "waste_bytes": 364748,
+      "paths": [
+        "card-2048/images/shared-0-sheet3.png",
+        "es/card-2048/images/shared-0-sheet3.png",
+        "fr/card-2048/images/shared-0-sheet3.png",
+        "it/card-2048/images/shared-0-sheet3.png",
+        "ja/card-2048/images/shared-0-sheet3.png"
+      ]
+    },
+    {
+      "sha256": "9a922090027ff8a3252c92a197d31664765e9fd0b81b1880f15ed016271b9d99",
+      "size_bytes": 88801,
+      "waste_bytes": 355204,
+      "paths": [
+        "es/parity/images/introtutorial.psd",
+        "fr/parity/images/introtutorial.psd",
+        "it/parity/images/introtutorial.psd",
+        "ja/parity/images/introtutorial.psd",
+        "parity/images/introtutorial.psd"
+      ]
+    },
+    {
+      "sha256": "e0c267020b8d839751b2dfd69995b98b30d3eb6cdac01187889abda741144c73",
+      "size_bytes": 87004,
+      "waste_bytes": 348016,
+      "paths": [
+        "2048-princess/style/8.png",
+        "es/2048-princess/style/8.png",
+        "fr/2048-princess/style/8.png",
+        "it/2048-princess/style/8.png",
+        "ja/2048-princess/style/8.png"
+      ]
+    },
+    {
+      "sha256": "f26f1ad795fd5a171e2726e31f43a57fe9c580ce795653651b02ad073b9da9a2",
+      "size_bytes": 86008,
+      "waste_bytes": 344032,
+      "paths": [
+        "card-2048/data.json",
+        "es/card-2048/data.json",
+        "fr/card-2048/data.json",
+        "it/card-2048/data.json",
+        "ja/card-2048/data.json"
+      ]
+    },
+    {
+      "sha256": "bc1890fea28e9db72b6fcd337c6813443ed9f8b70b5e17abea5caa845c023466",
+      "size_bytes": 81672,
+      "waste_bytes": 326688,
+      "paths": [
+        "2048-princess/style/2.png",
+        "es/2048-princess/style/2.png",
+        "fr/2048-princess/style/2.png",
+        "it/2048-princess/style/2.png",
+        "ja/2048-princess/style/2.png"
+      ]
+    },
+    {
+      "sha256": "ea1ca7281fdc68c572e23051b914ce036a83c447f86d4306a33a2d27184626a3",
+      "size_bytes": 81266,
+      "waste_bytes": 325064,
+      "paths": [
+        "es/taylor-swift-2048/style/png/9.png",
+        "fr/taylor-swift-2048/style/png/9.png",
+        "it/taylor-swift-2048/style/png/9.png",
+        "ja/taylor-swift-2048/style/png/9.png",
+        "taylor-swift-2048/style/png/9.png"
+      ]
+    },
+    {
+      "sha256": "16185d6e311b8c22ebb3ff7ca487d70f93e7182dfe43c81d1b3d076b21a66122",
+      "size_bytes": 78312,
+      "waste_bytes": 313248,
+      "paths": [
+        "es/hex-2048/upheaval.otf",
+        "fr/hex-2048/upheaval.otf",
+        "hex-2048/upheaval.otf",
+        "it/hex-2048/upheaval.otf",
+        "ja/hex-2048/upheaval.otf"
+      ]
+    },
+    {
+      "sha256": "9f4f127d46dd6a89518cbcb0f8282f960468929cbb8f5d079a5f8446fd6c60e9",
+      "size_bytes": 76347,
+      "waste_bytes": 305388,
+      "paths": [
+        "card-2048/media/1.mp3",
+        "es/card-2048/media/1.mp3",
+        "fr/card-2048/media/1.mp3",
+        "it/card-2048/media/1.mp3",
+        "ja/card-2048/media/1.mp3"
+      ]
+    },
+    {
+      "sha256": "b5047eea7764f0f955ac3ba58b8f74e78afbf7f1cb0c9be00d107b96fa834445",
+      "size_bytes": 76347,
+      "waste_bytes": 305388,
+      "paths": [
+        "card-2048/media/2.mp3",
+        "es/card-2048/media/2.mp3",
+        "fr/card-2048/media/2.mp3",
+        "it/card-2048/media/2.mp3",
+        "ja/card-2048/media/2.mp3"
+      ]
+    },
+    {
+      "sha256": "ee8ac7aa62bb7f3ea3508984c56394e45f524fa292d78fb390f80f9065fb5cbd",
+      "size_bytes": 76347,
+      "waste_bytes": 305388,
+      "paths": [
+        "card-2048/media/3.mp3",
+        "es/card-2048/media/3.mp3",
+        "fr/card-2048/media/3.mp3",
+        "it/card-2048/media/3.mp3",
+        "ja/card-2048/media/3.mp3"
+      ]
+    },
+    {
+      "sha256": "08e633c1276b753e401631ff723348b15df912fc272f74e62db94f8105bc74cf",
+      "size_bytes": 76347,
+      "waste_bytes": 305388,
+      "paths": [
+        "card-2048/media/4.mp3",
+        "es/card-2048/media/4.mp3",
+        "fr/card-2048/media/4.mp3",
+        "it/card-2048/media/4.mp3",
+        "ja/card-2048/media/4.mp3"
+      ]
+    },
+    {
+      "sha256": "264a9c62cc6fac5bc5b4b71d548dd9035cdbc323a2c59716fb617b7022cd614a",
+      "size_bytes": 76347,
+      "waste_bytes": 305388,
+      "paths": [
+        "card-2048/media/5.mp3",
+        "es/card-2048/media/5.mp3",
+        "fr/card-2048/media/5.mp3",
+        "it/card-2048/media/5.mp3",
+        "ja/card-2048/media/5.mp3"
+      ]
+    },
+    {
+      "sha256": "88e7fa247101650477d4a3a500c3cbbf04147f67ee3fde826844d1533f91e06e",
+      "size_bytes": 75314,
+      "waste_bytes": 301256,
+      "paths": [
+        "card-2048/images/card-sheet0.png",
+        "es/card-2048/images/card-sheet0.png",
+        "fr/card-2048/images/card-sheet0.png",
+        "it/card-2048/images/card-sheet0.png",
+        "ja/card-2048/images/card-sheet0.png"
+      ]
+    },
+    {
+      "sha256": "4d646f904a619b614a1e88428e72ae8cb972111764a42d0f1b847be956d85240",
+      "size_bytes": 97482,
+      "waste_bytes": 292446,
+      "paths": [
+        "2048-minecraft/2048_files/widgets.js",
+        "es/2048-minecraft/2048_files/widgets.js",
+        "fr/2048-minecraft/2048_files/widgets.js",
+        "it/2048-minecraft/2048_files/widgets.js"
+      ]
+    },
+    {
+      "sha256": "ad324e873f84fb96ca456851e29922670c7fb6cbd709140fbb0becf186ff658d",
+      "size_bytes": 71163,
+      "waste_bytes": 284652,
+      "paths": [
+        "doge-2048/img/144/doge-prizza-114.gif",
+        "es/doge-2048/img/144/doge-prizza-114.gif",
+        "fr/doge-2048/img/144/doge-prizza-114.gif",
+        "it/doge-2048/img/144/doge-prizza-114.gif",
+        "ja/doge-2048/img/144/doge-prizza-114.gif"
+      ]
+    },
+    {
+      "sha256": "464ac6de6587d4a3f4ed7fb93382b11e3652aa92992dfff7e31dab6436414aaa",
+      "size_bytes": 70913,
+      "waste_bytes": 283652,
+      "paths": [
+        "astro-math/assets/images/finished_level.svg",
+        "es/astro-math/assets/images/finished_level.svg",
+        "fr/astro-math/assets/images/finished_level.svg",
+        "it/astro-math/assets/images/finished_level.svg",
+        "ja/astro-math/assets/images/finished_level.svg"
+      ]
+    },
+    {
+      "sha256": "4029d5c3e026fd4f8d3f83c96981f2bd3ff6a0e389f94c2bcb3540d48f127d1f",
+      "size_bytes": 68729,
+      "waste_bytes": 274916,
+      "paths": [
+        "doge-2048/img/212/doge-fat-212.gif",
+        "es/doge-2048/img/212/doge-fat-212.gif",
+        "fr/doge-2048/img/212/doge-fat-212.gif",
+        "it/doge-2048/img/212/doge-fat-212.gif",
+        "ja/doge-2048/img/212/doge-fat-212.gif"
+      ]
+    },
+    {
+      "sha256": "41fdc87a9dc2d200fd4ccf6385b768a9664d6ee92f2e1080aaa2488595ebfb5f",
+      "size_bytes": 67401,
+      "waste_bytes": 269604,
+      "paths": [
+        "es/taylor-swift-2048/style/2.jpg",
+        "fr/taylor-swift-2048/style/2.jpg",
+        "it/taylor-swift-2048/style/2.jpg",
+        "ja/taylor-swift-2048/style/2.jpg",
+        "taylor-swift-2048/style/2.jpg"
+      ]
+    },
+    {
+      "sha256": "d531fa45c3ca264698affa917feba504c233821afbc1a0ed910138f0cbfefa35",
+      "size_bytes": 65069,
+      "waste_bytes": 260276,
+      "paths": [
+        "2048-remastered/icons/icon-512.png",
+        "es/2048-remastered/icons/icon-512.png",
+        "fr/2048-remastered/icons/icon-512.png",
+        "it/2048-remastered/icons/icon-512.png",
+        "ja/2048-remastered/icons/icon-512.png"
+      ]
+    },
+    {
+      "sha256": "255c59c4c1d23f7854c4c85dc622dee8c8582429d881eaacffc32237903b5cea",
+      "size_bytes": 63531,
+      "waste_bytes": 254124,
+      "paths": [
+        "2048-remastered/images/shared-0-sheet2.png",
+        "es/2048-remastered/images/shared-0-sheet2.png",
+        "fr/2048-remastered/images/shared-0-sheet2.png",
+        "it/2048-remastered/images/shared-0-sheet2.png",
+        "ja/2048-remastered/images/shared-0-sheet2.png"
+      ]
+    },
+    {
+      "sha256": "ad153de6733cc03e936b12a260dd09dc51507b451fbd56439afd84f64f2a3805",
+      "size_bytes": 61246,
+      "waste_bytes": 244984,
+      "paths": [
+        "2048-remastered/images/shared-0-sheet5.png",
+        "es/2048-remastered/images/shared-0-sheet5.png",
+        "fr/2048-remastered/images/shared-0-sheet5.png",
+        "it/2048-remastered/images/shared-0-sheet5.png",
+        "ja/2048-remastered/images/shared-0-sheet5.png"
+      ]
+    },
+    {
+      "sha256": "29431b9513cbee6312cbf355272d4ff9bfcadb717d5c5149ccc339672af6f672",
+      "size_bytes": 60332,
+      "waste_bytes": 241328,
+      "paths": [
+        "card-2048/icons/icon-512.png",
+        "es/card-2048/icons/icon-512.png",
+        "fr/card-2048/icons/icon-512.png",
+        "it/card-2048/icons/icon-512.png",
+        "ja/card-2048/icons/icon-512.png"
+      ]
+    },
+    {
+      "sha256": "cd25181e43c38322cb01b0a90ba98e7252538939a327c3f22e09f27f01a3a710",
+      "size_bytes": 16799,
+      "waste_bytes": 235186,
+      "paths": [
+        "2048-cats/images/sprite_download.png",
+        "2048-princess/images/sprite_download.png",
+        "es/2048-cats/images/sprite_download.png",
+        "es/2048-princess/images/sprite_download.png",
+        "es/taylor-swift-2048/images/sprite_download.png",
+        "fr/2048-cats/images/sprite_download.png",
+        "fr/2048-princess/images/sprite_download.png",
+        "fr/taylor-swift-2048/images/sprite_download.png",
+        "it/2048-cats/images/sprite_download.png",
+        "it/2048-princess/images/sprite_download.png",
+        "it/taylor-swift-2048/images/sprite_download.png",
+        "ja/2048-cats/images/sprite_download.png",
+        "ja/2048-princess/images/sprite_download.png",
+        "ja/taylor-swift-2048/images/sprite_download.png",
+        "taylor-swift-2048/images/sprite_download.png"
+      ]
+    },
+    {
+      "sha256": "81eb1fefe9c8bc3fea8d882de198e6bf956c034888c3d85d9607b223dc1ff087",
+      "size_bytes": 25148,
+      "waste_bytes": 226332,
+      "paths": [
+        "card-2048/icons/icon-128.png",
+        "card-2048/icons/icon-256.png",
+        "es/card-2048/icons/icon-128.png",
+        "es/card-2048/icons/icon-256.png",
+        "fr/card-2048/icons/icon-128.png",
+        "fr/card-2048/icons/icon-256.png",
+        "it/card-2048/icons/icon-128.png",
+        "it/card-2048/icons/icon-256.png",
+        "ja/card-2048/icons/icon-128.png",
+        "ja/card-2048/icons/icon-256.png"
+      ]
+    },
+    {
+      "sha256": "92f623d688378a4fda3c1c5caa430f1ee873e22de298d5af6b05028179145485",
+      "size_bytes": 55945,
+      "waste_bytes": 223780,
+      "paths": [
+        "astro-math/assets/images/nextLevel.svg",
+        "es/astro-math/assets/images/nextLevel.svg",
+        "fr/astro-math/assets/images/nextLevel.svg",
+        "it/astro-math/assets/images/nextLevel.svg",
+        "ja/astro-math/assets/images/nextLevel.svg"
+      ]
+    },
+    {
+      "sha256": "30acb1bf4e210de8a54fa06b728cfb0391740b1d544dde349b740ccd62a8d87d",
+      "size_bytes": 55604,
+      "waste_bytes": 222416,
+      "paths": [
+        "es/taylor-swift-2048/style/png/6.png",
+        "fr/taylor-swift-2048/style/png/6.png",
+        "it/taylor-swift-2048/style/png/6.png",
+        "ja/taylor-swift-2048/style/png/6.png",
+        "taylor-swift-2048/style/png/6.png"
+      ]
+    },
+    {
+      "sha256": "1a890651592f04214be422dcace45352b000ea71511386928707efdd86a57155",
+      "size_bytes": 55238,
+      "waste_bytes": 220952,
+      "paths": [
+        "es/taylor-swift-2048/style/png/7.png",
+        "fr/taylor-swift-2048/style/png/7.png",
+        "it/taylor-swift-2048/style/png/7.png",
+        "ja/taylor-swift-2048/style/png/7.png",
+        "taylor-swift-2048/style/png/7.png"
+      ]
+    },
+    {
+      "sha256": "ff5f8cca07e45571f5f99c3ac0946b31938cd9e17412bf1d5575fb05637a8e41",
+      "size_bytes": 22786,
+      "waste_bytes": 205074,
+      "paths": [
+        "2048cupcakes-christmas/style/img/2048.webp",
+        "2048cupcakes-christmas/style/img/bg.webp",
+        "es/2048cupcakes-christmas/style/img/2048.webp",
+        "es/2048cupcakes-christmas/style/img/bg.webp",
+        "fr/2048cupcakes-christmas/style/img/2048.webp",
+        "fr/2048cupcakes-christmas/style/img/bg.webp",
+        "it/2048cupcakes-christmas/style/img/2048.webp",
+        "it/2048cupcakes-christmas/style/img/bg.webp",
+        "ja/2048cupcakes-christmas/style/img/2048.webp",
+        "ja/2048cupcakes-christmas/style/img/bg.webp"
+      ]
+    },
+    {
+      "sha256": "9c7d3c8a5e8a064c6c7042061f00d902342dc96c5150e1eeb76ac9c5d04fe581",
+      "size_bytes": 50237,
+      "waste_bytes": 200948,
+      "paths": [
+        "es/taylor-swift-2048/style/9.jpg",
+        "fr/taylor-swift-2048/style/9.jpg",
+        "it/taylor-swift-2048/style/9.jpg",
+        "ja/taylor-swift-2048/style/9.jpg",
+        "taylor-swift-2048/style/9.jpg"
+      ]
+    },
+    {
+      "sha256": "0df61157a75369d573d6520f7ae46a1402b18c23af27e89a5b2c983729c46717",
+      "size_bytes": 49945,
+      "waste_bytes": 199780,
+      "paths": [
+        "2048-remastered/images/shared-0-sheet1.png",
+        "es/2048-remastered/images/shared-0-sheet1.png",
+        "fr/2048-remastered/images/shared-0-sheet1.png",
+        "it/2048-remastered/images/shared-0-sheet1.png",
+        "ja/2048-remastered/images/shared-0-sheet1.png"
+      ]
+    },
+    {
+      "sha256": "b60c2939f298141475a6609490668cb336c22b6f89d225b608e4343fc75b64b6",
+      "size_bytes": 46413,
+      "waste_bytes": 185652,
+      "paths": [
+        "2048-cupcakes/style/img/4096.jpg",
+        "es/2048-cupcakes/style/img/4096.jpg",
+        "fr/2048-cupcakes/style/img/4096.jpg",
+        "it/2048-cupcakes/style/img/4096.jpg",
+        "ja/2048-cupcakes/style/img/4096.jpg"
+      ]
+    },
+    {
+      "sha256": "9ffea076b4e61c3c706db26208a279b9180a3b3387c9ff5184299d7b34fe5b94",
+      "size_bytes": 45213,
+      "waste_bytes": 180852,
+      "paths": [
+        "2048-princess/style/5.png",
+        "es/2048-princess/style/5.png",
+        "fr/2048-princess/style/5.png",
+        "it/2048-princess/style/5.png",
+        "ja/2048-princess/style/5.png"
+      ]
+    },
+    {
+      "sha256": "fdfaf063460b9d57e70b27eb7c2a2528551692228ee978c0bbf3cbae32d4a893",
+      "size_bytes": 45105,
+      "waste_bytes": 180420,
+      "paths": [
+        "es/taylor-swift-2048/style/6.jpg",
+        "fr/taylor-swift-2048/style/6.jpg",
+        "it/taylor-swift-2048/style/6.jpg",
+        "ja/taylor-swift-2048/style/6.jpg",
+        "taylor-swift-2048/style/6.jpg"
+      ]
+    },
+    {
+      "sha256": "370e2526b15fa0d1fbe5b742bacf939ff62972b48b8d962fb1465c034dcd472a",
+      "size_bytes": 45081,
+      "waste_bytes": 180324,
+      "paths": [
+        "2048-princess/style/7.png",
+        "es/2048-princess/style/7.png",
+        "fr/2048-princess/style/7.png",
+        "it/2048-princess/style/7.png",
+        "ja/2048-princess/style/7.png"
+      ]
+    },
+    {
+      "sha256": "e6e25c7c92c1fe0877adf0e096099bd96d30f1c0c3bd54507df6c6a49bc16eea",
+      "size_bytes": 45036,
+      "waste_bytes": 180144,
+      "paths": [
+        "2048-cupcakes/style/img/1024.jpg",
+        "es/2048-cupcakes/style/img/1024.jpg",
+        "fr/2048-cupcakes/style/img/1024.jpg",
+        "it/2048-cupcakes/style/img/1024.jpg",
+        "ja/2048-cupcakes/style/img/1024.jpg"
+      ]
+    },
+    {
+      "sha256": "12f635ee4b90c138b1064f52b8e627c90c0d3f6a54d94084a74dd4e0c7e0d8d7",
+      "size_bytes": 44896,
+      "waste_bytes": 179584,
+      "paths": [
+        "doge-2048/img/144/doge-gradient-114.gif",
+        "es/doge-2048/img/144/doge-gradient-114.gif",
+        "fr/doge-2048/img/144/doge-gradient-114.gif",
+        "it/doge-2048/img/144/doge-gradient-114.gif",
+        "ja/doge-2048/img/144/doge-gradient-114.gif"
+      ]
+    },
+    {
+      "sha256": "49c111c24d566feb636819a0a62c0d9daf5dea33c2b898d1463cd756a68d5c19",
+      "size_bytes": 44370,
+      "waste_bytes": 177480,
+      "paths": [
+        "2048-cupcakes/style/img/8.jpg",
+        "es/2048-cupcakes/style/img/8.jpg",
+        "fr/2048-cupcakes/style/img/8.jpg",
+        "it/2048-cupcakes/style/img/8.jpg",
+        "ja/2048-cupcakes/style/img/8.jpg"
+      ]
+    },
+    {
+      "sha256": "2649144ce58bb90356f0d4debfbf69a168c81488bade19bdebe1b792c51e127c",
+      "size_bytes": 44332,
+      "waste_bytes": 177328,
+      "paths": [
+        "astro-math/assets/images/asteroid.png",
+        "es/astro-math/assets/images/asteroid.png",
+        "fr/astro-math/assets/images/asteroid.png",
+        "it/astro-math/assets/images/asteroid.png",
+        "ja/astro-math/assets/images/asteroid.png"
+      ]
+    },
+    {
+      "sha256": "2e7e5250fa93badc33a7dbb043967fa3e670a523e490d0a80f4d3fa8d503bc17",
+      "size_bytes": 44139,
+      "waste_bytes": 176556,
+      "paths": [
+        "es/taylor-swift-2048/style/3.jpg",
+        "fr/taylor-swift-2048/style/3.jpg",
+        "it/taylor-swift-2048/style/3.jpg",
+        "ja/taylor-swift-2048/style/3.jpg",
+        "taylor-swift-2048/style/3.jpg"
+      ]
+    }
+  ]
+}

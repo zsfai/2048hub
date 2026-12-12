@@ -1,0 +1,94 @@
+{
+  "ja": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "favicon.svg",
+      "js/animframe_polyfill.js",
+      "js/application.js",
+      "js/bind_polyfill.js",
+      "js/classlist_polyfill.js",
+      "js/game_manager.js",
+      "js/grid.js",
+      "js/keyboard_input_manager.js",
+      "js/sound_manager.js",
+      "js/tile.js"
+    ],
+    "keep_mismatch_or_root_only": [
+      "js/flower_config.js",
+      "js/html_actuator.js",
+      "js/local_storage_manager.js",
+      "style/main.css"
+    ]
+  },
+  "es": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "favicon.svg",
+      "js/animframe_polyfill.js",
+      "js/application.js",
+      "js/bind_polyfill.js",
+      "js/classlist_polyfill.js",
+      "js/flower_config.js",
+      "js/game_manager.js",
+      "js/html_actuator.js",
+      "js/keyboard_input_manager.js",
+      "js/local_storage_manager.js",
+      "js/sound_manager.js",
+      "js/tile.js",
+      "style/main.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "js/grid.js"
+    ]
+  },
+  "fr": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "favicon.svg",
+      "js/animframe_polyfill.js",
+      "js/application.js",
+      "js/bind_polyfill.js",
+      "js/classlist_polyfill.js",
+      "js/flower_config.js",
+      "js/game_manager.js",
+      "js/html_actuator.js",
+      "js/keyboard_input_manager.js",
+      "js/local_storage_manager.js",
+      "js/sound_manager.js",
+      "js/tile.js",
+      "style/main.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "js/grid.js"
+    ]
+  },
+  "it": {
+    "prune_assets_2a": [
+      "favicon.svg"
+    ],
+    "prune_all_identical": [
+      "favicon.svg",
+      "js/animframe_polyfill.js",
+      "js/application.js",
+      "js/bind_polyfill.js",
+      "js/classlist_polyfill.js",
+      "js/flower_config.js",
+      "js/game_manager.js",
+      "js/html_actuator.js",
+      "js/keyboard_input_manager.js",
+      "js/local_storage_manager.js",
+      "js/sound_manager.js",
+      "js/tile.js",
+      "style/main.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "js/grid.js"
+    ]
+  }
+}

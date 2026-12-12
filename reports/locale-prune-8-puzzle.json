@@ -1,0 +1,38 @@
+{
+  "ja": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [
+      "style.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "script.js"
+    ]
+  },
+  "es": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [
+      "style.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "script.js"
+    ]
+  },
+  "fr": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [
+      "style.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "script.js"
+    ]
+  },
+  "it": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [
+      "style.css"
+    ],
+    "keep_mismatch_or_root_only": [
+      "script.js"
+    ]
+  }
+}

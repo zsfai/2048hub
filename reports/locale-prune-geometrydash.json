@@ -1,0 +1,30 @@
+{
+  "ja": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [],
+    "keep_mismatch_or_root_only": [
+      "gdash.js"
+    ]
+  },
+  "es": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [],
+    "keep_mismatch_or_root_only": [
+      "gdash.js"
+    ]
+  },
+  "fr": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [],
+    "keep_mismatch_or_root_only": [
+      "gdash.js"
+    ]
+  },
+  "it": {
+    "prune_assets_2a": [],
+    "prune_all_identical": [],
+    "keep_mismatch_or_root_only": [
+      "gdash.js"
+    ]
+  }
+}
