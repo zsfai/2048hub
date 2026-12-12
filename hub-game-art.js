@@ -21,7 +21,7 @@
         'card-2048': '/card-2048/icons/icon-512.png',
         '2048-byd-cars': '/byd-cars/style/img/128.jpg',
         'flappy-2048': '/hub-icons/flappy.svg',
-        'doge-2048': '/doge-2048/favicon.png',
+        'doge-2048': '/doge-2048/img/144/doge-sunglasses-114.gif',
         '2048-remastered': '/2048-remastered/icons/icon-512.png',
         'hex-2048': '/hub-icons/hex.svg',
         'out-of-control-ark': '/hub-icons/ark.svg',

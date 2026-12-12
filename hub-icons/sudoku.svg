@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-
   <rect width="64" height="64" rx="10" fill="#f4f1ea"/>
-  <rect x="10" y="10" width="44" height="44" fill="none" stroke="#2c3e50" stroke-width="2"/>
-  <path d="M24.6 10 v44 M39.3 10 v44 M10 24.6 h44 M10 39.3 h44" stroke="#2c3e50" stroke-width="1.4"/>
-  <text x="32" y="37" text-anchor="middle" font-family="Georgia" font-size="14" font-weight="700" fill="#1a365d">5</text>
-
+  <rect x="8" y="8" width="48" height="48" fill="none" stroke="#1a365d" stroke-width="3"/>
+  <path d="M32 8 V56 M8 32 H56" stroke="#1a365d" stroke-width="3"/>
+  <text x="20" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1a365d">5</text>
+  <text x="44" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1a365d">9</text>
 </svg>
