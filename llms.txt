@@ -11,6 +11,8 @@
 
 ## About & guides
 - [About 2048 Hub](https://2048hub.com/about/): What the site is and how to start
+- [Guides](https://2048hub.com/guides/): Strategy index
+- [Privacy](https://2048hub.com/privacy/): Analytics and storage
 - [How to Beat 2048](https://2048hub.com/guides/how-to-beat-2048/): Corner strategy and tips
 - [10 Best 2048 Variants in 2026](https://2048hub.com/guides/10-2048-variants-2026/): Mechanics vs reskins
 
@@ -51,6 +53,23 @@
 - [Taylor Swift 2048](https://2048hub.com/taylor-swift-2048/): Taylor Swift 2048 merges era-themed tiles in a Classic 2048 layout. Free online puzzle.
 - [Volley Random Unblocked](https://2048hub.com/volley-random-unblocked/): Physics volleyball with random characters. Solo or local two-player, free in the browser.
 - [xx142-b2.exe](https://2048hub.com/xx142-b2exe/): xx142-b2.exe is a hacking puzzle: infiltrate as an AI virus and reach the memory core before time runs out.
+
+## More guides
+- [10-2048-variants-2026](https://2048hub.com/guides/10-2048-variants-2026/): Guide on 2048 Hub
+- [2048-vs-threes-history](https://2048hub.com/guides/2048-vs-threes-history/): Guide on 2048 Hub
+- [brain-training-number-puzzles](https://2048hub.com/guides/brain-training-number-puzzles/): Guide on 2048 Hub
+- [classroom-brain-breaks-2048](https://2048hub.com/guides/classroom-brain-breaks-2048/): Guide on 2048 Hub
+- [corner-vs-snake-2048](https://2048hub.com/guides/corner-vs-snake-2048/): Guide on 2048 Hub
+- [couch-2048-guide](https://2048hub.com/guides/couch-2048-guide/): Guide on 2048 Hub
+- [cupcakes-2048-guide](https://2048hub.com/guides/cupcakes-2048-guide/): Guide on 2048 Hub
+- [flappy-2048-guide](https://2048hub.com/guides/flappy-2048-guide/): Guide on 2048 Hub
+- [hex-2048-strategy-guide](https://2048hub.com/guides/hex-2048-strategy-guide/): Guide on 2048 Hub
+- [how-to-beat-2048](https://2048hub.com/guides/how-to-beat-2048/): Guide on 2048 Hub
+- [how-to-reach-4096-8192](https://2048hub.com/guides/how-to-reach-4096-8192/): Guide on 2048 Hub
+- [meme-theme-2048-variants](https://2048hub.com/guides/meme-theme-2048-variants/): Guide on 2048 Hub
+- [mobile-touch-2048-tips](https://2048hub.com/guides/mobile-touch-2048-tips/): Guide on 2048 Hub
+- [remastered-undo-practice](https://2048hub.com/guides/remastered-undo-practice/): Guide on 2048 Hub
+- [schulte-grid-focus-training](https://2048hub.com/guides/schulte-grid-focus-training/): Guide on 2048 Hub
 
 ## Optional
 - [Sitemap](https://2048hub.com/sitemap.xml)

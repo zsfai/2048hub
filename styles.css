@@ -684,9 +684,15 @@ body::before {
 
 .welcome-message p {
     font-size: 1.1rem;
-    margin-bottom: 40px;
+    margin-bottom: 20px;
     color: #7f8c8d;
 }
+
+
+.hub-cta-row { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-bottom:32px; max-width:520px; }
+.hub-cta-primary, .hub-cta-secondary { display:inline-flex; align-items:center; justify-content:center; padding:12px 20px; border-radius:10px; font-size:1rem; font-weight:600; text-decoration:none; }
+.hub-cta-primary { background:linear-gradient(135deg,#667eea 0%,#764ba2 100%); color:#fff; }
+.hub-cta-secondary { background:#fff; color:#5a67d8; border:2px solid rgba(102,126,234,.35); }
 
 .features {
     display: grid;

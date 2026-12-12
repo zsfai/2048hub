@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="twitter:image" content="https://2048hub.com/og-image.png">
-  <meta property="og:image" content="https://2048hub.com/og-image.png">
   <link rel="alternate" hreflang="en" href="https://2048hub.com/classic-2048/">
   <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/classic-2048/">
   <link rel="alternate" hreflang="es" href="https://2048hub.com/es/classic-2048/">
   <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/classic-2048/">
   <link rel="alternate" hreflang="it" href="https://2048hub.com/it/classic-2048/">
   <link rel="alternate" hreflang="x-default" href="https://2048hub.com/classic-2048/">
+  <meta name="twitter:image" content="https://2048hub.com/og/games/classic-2048.png">
+  <meta property="og:image" content="https://2048hub.com/og/games/classic-2048.png">
 
 
 
@@ -140,6 +140,7 @@
     </div>
 
     <div class="above-game">
+      <p class="daily-challenge-link"><a href="?mode=daily">Daily Challenge</a> · same puzzle for everyone today</p>
       <p class="game-intro">Join the numbers and get to the <strong>2048 tile!</strong></p>
       <a class="restart-button">New Game</a>
     </div>
@@ -198,7 +199,10 @@
     </section>
   </div>
 
-  <script src="js/bind_polyfill.js"></script>
+  <script src="../../hub-analytics-config.js"></script>
+  <script src="../../hub-analytics.js"></script>
+  <script src="../../hub-random.js"></script>
+  <script src="js/daily-challenge.js"></script>
   <script src="js/classlist_polyfill.js"></script>
   <script src="js/animframe_polyfill.js"></script>
   <script src="js/keyboard_input_manager.js"></script>
@@ -208,6 +212,7 @@
   <script src="js/local_storage_manager.js"></script>
   <script src="js/game_manager.js"></script>
   <script src="js/application.js"></script>
+  <script>if(window.hubTrack)window.hubTrack("game_start",{game_id:"classic-2048",page_path:location.pathname});</script>
 
 <section class="geo-seo" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
   <h2 style="font-size:1.15rem;margin:0 0 8px;">Classic 2048 on 2048 Hub</h2>
@@ -219,6 +224,8 @@
     <h4 style="font-size:0.95rem;margin:12px 0 4px;">Is Classic 2048 free on 2048 Hub?</h4>
     <p style="margin:0 0 8px;">Yes. It runs in the browser with no download, no account, and no ads.</p>
   </div>
+  <h3 style="font-size:1rem;margin:16px 0 8px;">Related on 2048 Hub</h3>
+  <p style="margin:0 0 8px;font-size:0.95rem;"><a href="https://2048hub.com/guides/how-to-beat-2048/">How to Beat 2048</a> · <a href="https://2048hub.com/2048-cupcakes/">2048 Cupcakes</a> · <a href="https://2048hub.com/hex-2048/">Hex 2048</a> · <a href="https://2048hub.com/guides/">All guides</a></p>
   <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/">← Home · 2048 Hub</a></p>
 </section>
 

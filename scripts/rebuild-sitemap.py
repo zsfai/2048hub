@@ -7,7 +7,7 @@ from pathlib import Path
 from hub_lang import SITE, game_hreflang_urls
 
 ROOT = Path(__file__).resolve().parents[1]
-LASTMOD = "2026-07-04T00:00:00+00:00"
+LASTMOD = "2026-12-12T00:00:00+00:00"
 
 # English-only pages (no ja/es/fr/it mirror yet)
 EXTRA_EN_PAGES = [
@@ -18,13 +18,30 @@ EXTRA_EN_PAGES = [
     "boxing-random-unblocked",
     "monkey-mart",
     "about",
+    "privacy",
 ]
 
-GUIDE_PAGES = [
-    "guides/how-to-beat-2048",
-    "guides/10-2048-variants-2026",
-]
 
+
+def guide_hreflang_urls(rel: str) -> dict[str, str]:
+    """rel e.g. guides or guides/how-to-beat-2048"""
+    return {
+        "en": f"{SITE}/{rel}/",
+        "ja": f"{SITE}/ja/{rel}/",
+        "es": f"{SITE}/es/{rel}/",
+        "fr": f"{SITE}/fr/{rel}/",
+        "it": f"{SITE}/it/{rel}/",
+    }
+
+
+def guide_paths() -> list[str]:
+    out = []
+    if (ROOT / "guides" / "index.html").is_file():
+        out.append("guides")
+    for d in sorted((ROOT / "guides").iterdir()):
+        if d.is_dir() and (d / "index.html").is_file():
+            out.append(f"guides/{d.name}")
+    return out
 
 def game_slugs() -> list[str]:
     ja = ROOT / "ja"
@@ -96,9 +113,11 @@ def main() -> None:
         if (ROOT / slug / "index.html").is_file():
             parts.append(en_only_entry(slug, "0.85", "monthly"))
 
-    for path in GUIDE_PAGES:
-        if (ROOT / path / "index.html").is_file():
-            parts.append(en_only_entry(path, "0.7", "monthly"))
+    for path in guide_paths():
+        urls = guide_hreflang_urls(path)
+        pri = "0.72" if path == "guides" else "0.7"
+        for loc in urls.values():
+            parts.append(entry(loc, urls, pri, "monthly"))
 
     parts.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(parts) + "\n", encoding="utf-8")

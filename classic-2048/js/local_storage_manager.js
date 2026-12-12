@@ -21,6 +21,12 @@ window.fakeStorage = {
 function LocalStorageManager() {
   this.bestScoreKey     = "bestScore";
   this.gameStateKey     = "gameState";
+  if (window.DAILY_CHALLENGE_DATE) {
+    var d = window.DAILY_CHALLENGE_DATE;
+    this.bestScoreKey = "bestScore-daily-" + d;
+    this.gameStateKey = "gameState-daily-" + d;
+  }
+
 
   var supported = this.localStorageSupported();
   this.storage = supported ? window.localStorage : window.fakeStorage;

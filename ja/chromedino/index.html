@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html dir="ltr" lang="ja" class="offline"><head>
-  <meta name="twitter:image" content="https://2048hub.com/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" hreflang="en" href="https://2048hub.com/chromedino/">
   <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/chromedino/">
   <link rel="alternate" hreflang="es" href="https://2048hub.com/es/chromedino/">
   <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/chromedino/">
   <link rel="alternate" hreflang="it" href="https://2048hub.com/it/chromedino/">
   <link rel="alternate" hreflang="x-default" href="https://2048hub.com/chromedino/">
+  <meta name="twitter:image" content="https://2048hub.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
 
 
 
@@ -2069,7 +2069,7 @@ function onResize() {
   const detailsHidden = helpOuterBox.classList.contains(HIDDEN_CLASS);
   const runnerContainer = document.querySelector('.runner-container');
 
-  // Check for change in nav status.
+  // チェック for change in nav status.
   if (mobileNav !== window.matchMedia(mediaQuery).matches) {
     mobileNav = !mobileNav;
 
@@ -2556,23 +2556,23 @@ Runner.prototype = {
     Runner.a11yStatusEl = this.a11yStatusEl;
 
     // Add checkbox to slow down the game.
-    this.slowSpeedCheckboxLabel = document.createElement('label');
-    this.slowSpeedCheckboxLabel.className = 'slow-speed-option hidden';
-    this.slowSpeedCheckboxLabel.textContent =
+    this.slowSpeedチェックboxLabel = document.createElement('label');
+    this.slowSpeedチェックboxLabel.className = 'slow-speed-option hidden';
+    this.slowSpeedチェックboxLabel.textContent =
         getA11yString(A11Y_STRINGS.speedLabel);
 
-    this.slowSpeedCheckbox = document.createElement('input');
-    this.slowSpeedCheckbox.setAttribute('type', 'checkbox');
-    this.slowSpeedCheckbox.setAttribute(
+    this.slowSpeedチェックbox = document.createElement('input');
+    this.slowSpeedチェックbox.setAttribute('type', 'checkbox');
+    this.slowSpeedチェックbox.setAttribute(
         'title', getA11yString(A11Y_STRINGS.speedLabel));
-    this.slowSpeedCheckbox.setAttribute('tabindex', '0');
-    this.slowSpeedCheckbox.setAttribute('checked', 'checked');
+    this.slowSpeedチェックbox.setAttribute('tabindex', '0');
+    this.slowSpeedチェックbox.setAttribute('checked', 'checked');
 
     this.slowSpeedToggleEl = document.createElement('span');
     this.slowSpeedToggleEl.className = 'slow-speed-toggle';
 
-    this.slowSpeedCheckboxLabel.appendChild(this.slowSpeedCheckbox);
-    this.slowSpeedCheckboxLabel.appendChild(this.slowSpeedToggleEl);
+    this.slowSpeedチェックboxLabel.appendChild(this.slowSpeedチェックbox);
+    this.slowSpeedチェックboxLabel.appendChild(this.slowSpeedToggleEl);
 
     if (IS_IOS) {
       this.outerContainerEl.appendChild(this.a11yStatusEl);
@@ -2602,7 +2602,7 @@ Runner.prototype = {
     this.tRex = new Trex(this.canvas, this.spriteDef.TREX);
 
     this.outerContainerEl.appendChild(this.containerEl);
-    this.outerContainerEl.appendChild(this.slowSpeedCheckboxLabel);
+    this.outerContainerEl.appendChild(this.slowSpeedチェックboxLabel);
 
     this.startListening();
     this.update();
@@ -2756,7 +2756,7 @@ Runner.prototype = {
   },
 
   /**
-   * Checks whether the canvas area is in the viewport of the browser
+   * チェックs whether the canvas area is in the viewport of the browser
    * through the current scroll position.
    * @return boolean.
    */
@@ -2840,7 +2840,7 @@ Runner.prototype = {
             deltaTime, this.currentSpeed, hasObstacles, showNightMode);
       }
 
-      // Check for collisions.
+      // チェック for collisions.
       let collision = hasObstacles &&
           checkForCollision(this.horizon.obstacles[0], this.tRex);
 
@@ -2980,10 +2980,10 @@ Runner.prototype = {
    */
   toggleSpeed() {
     if (Runner.audioCues) {
-      const speedChange = Runner.slowDown != this.slowSpeedCheckbox.checked;
+      const speedChange = Runner.slowDown != this.slowSpeedチェックbox.checked;
 
       if (speedChange) {
-        Runner.slowDown = this.slowSpeedCheckbox.checked;
+        Runner.slowDown = this.slowSpeedチェックbox.checked;
         const updatedConfig =
             Runner.slowDown ? Runner.slowConfig : Runner.normalConfig;
 
@@ -3004,7 +3004,7 @@ Runner.prototype = {
   showSpeedToggle(e) {
     const isFocusEvent = e && e.type == 'focus';
     if (Runner.audioCues || isFocusEvent) {
-      this.slowSpeedCheckboxLabel.classList.toggle(
+      this.slowSpeedチェックboxLabel.classList.toggle(
           HIDDEN_CLASS, isFocusEvent ? false : !this.crashed);
     }
   },
@@ -3015,9 +3015,9 @@ Runner.prototype = {
    */
   disableSpeedToggle(disable) {
     if (disable) {
-      this.slowSpeedCheckbox.setAttribute('disabled', 'disabled');
+      this.slowSpeedチェックbox.setAttribute('disabled', 'disabled');
     } else {
-      this.slowSpeedCheckbox.removeAttribute('disabled');
+      this.slowSpeedチェックbox.removeAttribute('disabled');
     }
   },
 
@@ -3086,7 +3086,7 @@ Runner.prototype = {
     if (this.isCanvasInView()) {
       // Allow toggling of speed toggle.
       if (Runner.keycodes.JUMP[e.keyCode] &&
-          e.target == this.slowSpeedCheckbox) {
+          e.target == this.slowSpeedチェックbox) {
         return;
       }
 
@@ -3160,7 +3160,7 @@ Runner.prototype = {
       this.tRex.speedDrop = false;
       this.tRex.setDuck(false);
     } else if (this.crashed) {
-      // Check that enough time has elapsed before allowing jump key to restart.
+      // チェック that enough time has elapsed before allowing jump key to restart.
       const deltaTime = getTimeStamp() - this.time;
 
       if (this.isCanvasInView() &&
@@ -3271,7 +3271,7 @@ Runner.prototype = {
    * @param {Event} e
    */
   handleGameOverClicks(e) {
-    if (e.target != this.slowSpeedCheckbox) {
+    if (e.target != this.slowSpeedチェックbox) {
       e.preventDefault();
       if (this.distanceMeter.hasClickedOnHighScore(e) && this.highestScore) {
         if (this.distanceMeter.isHighScoreFlashing()) {
@@ -4139,7 +4139,7 @@ GameOverPanel.prototype = {
 //******************************************************************************
 
 /**
- * Check for a collision.
+ * チェック for a collision.
  * @param {!Obstacle} obstacle
  * @param {!Trex} tRex T-rex object.
  * @param {CanvasRenderingContext2D=} opt_canvasCtx Optional canvas context for
@@ -4346,7 +4346,7 @@ Obstacle.prototype = {
 
     this.width = this.typeConfig.width * this.size;
 
-    // Check if obstacle can be positioned at various heights.
+    // チェック if obstacle can be positioned at various heights.
     if (Array.isArray(this.typeConfig.yPos)) {
       const yPosConfig =
           IS_MOBILE ? this.typeConfig.yPosMobile : this.typeConfig.yPos;
@@ -4458,7 +4458,7 @@ Obstacle.prototype = {
   },
 
   /**
-   * Check if obstacle is visible.
+   * チェック if obstacle is visible.
    * @return {boolean} Whether the obstacle is in the game area.
    */
   isVisible() {
@@ -5478,7 +5478,7 @@ Cloud.prototype = {
   },
 
   /**
-   * Check if the cloud is visible on the stage.
+   * チェック if the cloud is visible on the stage.
    * @return {boolean}
    */
   isVisible() {
@@ -5601,7 +5601,7 @@ BackgroundEl.prototype = {
   },
 
   /**
-   * Check if the element is visible on the stage.
+   * チェック if the element is visible on the stage.
    * @return {boolean}
    */
   isVisible() {
@@ -6076,7 +6076,7 @@ Horizon.prototype = {
 
       const lastEl = bgElArray[numElements - 1];
 
-      // Check for adding a new element.
+      // チェック for adding a new element.
       if (numElements < maxBgEl &&
           (this.dimensions.WIDTH - lastEl.xPos) > lastEl.gap &&
           frequency > Math.random()) {
@@ -6169,9 +6169,9 @@ Horizon.prototype = {
         obstacleCount > 0 ? getRandomNum(0, obstacleCount) : 0;
     const obstacleType = Obstacle.types[obstacleTypeIndex];
 
-    // Check for multiples of the same type of obstacle.
+    // チェック for multiples of the same type of obstacle.
     // Also check obstacle is available at current speed.
-    if ((obstacleCount > 0 && this.duplicateObstacleCheck(obstacleType.type)) ||
+    if ((obstacleCount > 0 && this.duplicateObstacleチェック(obstacleType.type)) ||
         currentSpeed < obstacleType.minSpeed) {
       this.addNewObstacle(currentSpeed);
     } else {
@@ -6195,7 +6195,7 @@ Horizon.prototype = {
    * Maximum duplication is set in config value MAX_OBSTACLE_DUPLICATION.
    * @return {boolean}
    */
-  duplicateObstacleCheck(nextObstacleType) {
+  duplicateObstacleチェック(nextObstacleType) {
     let duplicateCount = 0;
 
     for (let i = 0; i < this.obstacleHistory.length; i++) {
@@ -6679,7 +6679,7 @@ class LoadTimeData {
    * Returns a formatted localized string where $1 to $9 are replaced by the
    * second to the tenth argument.
    * @param {string} id The ID of the string we want.
-   * @param {読み込み中読み込み中読み込み中読み込み中読み込み中...(string|number)} var_args The extra values to include in the
+   * @param {読み込み中読み込み中読み込み中読み込み中読み込み中読み込み中読み込み中...(string|number)} var_args The extra values to include in the
    *     formatted output.
    * @return {string} The formatted string.
    */
@@ -6700,7 +6700,7 @@ class LoadTimeData {
    * $$.
    * @param {string} label The label to substitute through.
    *     This is not an resource ID.
-   * @param {読み込み中読み込み中読み込み中読み込み中読み込み中...(string|number)} var_args The extra values to include in the
+   * @param {読み込み中読み込み中読み込み中読み込み中読み込み中読み込み中読み込み中...(string|number)} var_args The extra values to include in the
    *     formatted output.
    * @return {string} The formatted string.
    */
@@ -6718,7 +6718,7 @@ class LoadTimeData {
    * substitution was performed. Any standalone $ signs must be escaped as $$.
    * @param {string} label A localized string to substitute through.
    *     This is not an resource ID.
-   * @param {読み込み中読み込み中読み込み中読み込み中読み込み中...(string|number)} var_args The extra values to include in the
+   * @param {読み込み中読み込み中読み込み中読み込み中読み込み中読み込み中読み込み中...(string|number)} var_args The extra values to include in the
    *     formatted output.
    * @return {!Array<!{value: string, arg: (null|string)}>} The formatted
    *     string pieces.
@@ -6799,7 +6799,7 @@ class LoadTimeData {
 }
 
   /**
-   * Checks condition, throws error message if expectation fails.
+   * チェックs condition, throws error message if expectation fails.
    * @param {*} condition The condition to check for truthiness.
    * @param {string} message The message to display if the check fails.
    */
@@ -6811,7 +6811,7 @@ class LoadTimeData {
   }
 
   /**
-   * Checks that the given value has the given type.
+   * チェックs that the given value has the given type.
    * @param {string} id The id of the value (only used for error message).
    * @param {*} value The value to check the type on.
    * @param {string} type The type we expect |value| to be.

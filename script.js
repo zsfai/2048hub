@@ -340,6 +340,7 @@ function showGame(game) {
         // Set iframe src after setting up event handlers
         // This ensures onload can fire properly
         iframe.onload = function() {
+            if (window.hubTrack) window.hubTrack("game_start", { game_id: game.id, transport_type: "iframe" });
             // onload fires when iframe document is loaded
             hideLoading();
         };
