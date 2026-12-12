@@ -1,8 +1,52 @@
-<!DOCTYPE html><html lang="en"><head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
   <link rel="alternate" hreflang="en" href="https://2048hub.com/guides/corner-vs-snake-2048/">
-  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/guides/corner-vs-snake-2048/">
-  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/guides/corner-vs-snake-2048/">
-  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/guides/corner-vs-snake-2048/">
-  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/guides/corner-vs-snake-2048/">
   <link rel="alternate" hreflang="x-default" href="https://2048hub.com/guides/corner-vs-snake-2048/">
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Corner vs Snake in 2048 | 2048 Hub</title><meta name="description" content="Two names for keeping your highest tile on one edge."><link rel="canonical" href="https://2048hub.com/guides/corner-vs-snake-2048/"><link rel="stylesheet" href="../../guides/_shared/article.css"><link rel="icon" href="../../favicon.svg"></head><body><nav class="site-nav"><a href="https://2048hub.com/">← 2048 Hub</a></nav><article><header class="article-header"><h1>Corner vs Snake in 2048</h1><p class="deck">Two names for keeping your highest tile on one edge.</p></header><section class="prose-section"><p>Anchor bottom-left or bottom-right and feed merges toward it.</p></section><section class="prose-section"><p>Build a monotonic snake along the edge.</p></section><section class="prose-section"><p>Before each swipe, ask if corner and snake survive the move.</p></section><footer class="article-footer"><p><a href="https://2048hub.com/guides/">All guides</a> · <a href="https://2048hub.com/classic-2048/">Classic 2048</a></p></footer></article></body></html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corner vs Snake in 2048 | 2048 Hub</title>
+<meta name="description" content="Corner and snake are one system: park the max tile, then keep values decreasing along the edge so merges have a home.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://2048hub.com/guides/corner-vs-snake-2048/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Corner vs Snake in 2048">
+<meta property="og:description" content="Corner and snake are one system: park the max tile, then keep values decreasing along the edge so merges have a home.">
+<meta property="og:url" content="https://2048hub.com/guides/corner-vs-snake-2048/">
+<meta property="og:image" content="https://2048hub.com/og-image.png">
+<link rel="stylesheet" href="../_shared/article.css">
+<link rel="icon" href="../../favicon.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Corner vs Snake in 2048",
+  "description": "Corner and snake are one system: park the max tile, then keep values decreasing along the edge so merges have a home.",
+  "url": "https://2048hub.com/guides/corner-vs-snake-2048/",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "2048 Hub"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://2048hub.com/guides/corner-vs-snake-2048/"
+  }
+}
+</script>
+</head>
+<body>
+<nav class="site-nav"><a href="https://2048hub.com/">← 2048 Hub</a></nav>
+<article>
+<header class="article-header"><h1>Corner vs Snake in 2048</h1>
+<p class="deck">Corner and snake are one system: park the max tile, then keep values decreasing along the edge so merges have a home.</p></header>
+<section class="prose-section"><h2>Goal</h2><p>Players argue about corner versus snake as if they were rival strategies. On a 4×4 Classic board they are the same plan seen from two angles. The corner is where the largest tile stays. The snake is the descending chain that feeds it.</p></section><section class="prose-section"><h2>Steps</h2><p>Pick the setup before the first swipe and keep it for the whole run.</p><ul><li><strong>Choose the corner.</strong> Bottom-right (Down + Right) or bottom-left (Down + Left). Do not switch mid-game.</li><li><strong>Build the snake on that edge.</strong> Example for bottom-right: largest tile in the corner, then the next values stepping left along the bottom row.</li><li><strong>Check the move, not the merge.</strong> If a swipe merges a 16 but breaks the edge order, skip it.</li><li>Hex boards do not have this corner. Use the <a href="https://2048hub.com/guides/hex-2048-strategy-guide/">Hex 2048 guide</a> instead.</li></ul></section><section class="prose-section"><h2>Mistakes</h2><p>The usual failure is treating the snake as optional decoration.</p><ul><li>A max tile in the corner with random large tiles in the center. That is a corner without a snake, and it stalls.</li><li>A neat edge row whose largest tile is not in the corner. The next merge has nowhere stable to land.</li><li>Practice both pieces together on <a href="https://2048hub.com/classic-2048/">Classic 2048</a>.</li></ul></section>
+<footer class="article-footer"><p><a href="https://2048hub.com/guides/">All guides</a> · <a href="https://2048hub.com/classic-2048/">Classic 2048</a></p></footer>
+</article>
+</body>
+</html>

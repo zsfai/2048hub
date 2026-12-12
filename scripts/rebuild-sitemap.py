@@ -9,17 +9,8 @@ from hub_lang import SITE, game_hreflang_urls
 ROOT = Path(__file__).resolve().parents[1]
 LASTMOD = "2026-12-12T00:00:00+00:00"
 
-# English-only pages (no ja/es/fr/it mirror yet)
-EXTRA_EN_PAGES = [
-    "out-of-control-ark",
-    "volley-random-unblocked",
-    "basket-random-unblocked",
-    "basketball-legends-unblocked",
-    "boxing-random-unblocked",
-    "monkey-mart",
-    "about",
-    "privacy",
-]
+# Trust pages: English only.
+EN_TRUST_PAGES = ["about", "privacy"]
 
 
 
@@ -45,10 +36,11 @@ def guide_paths() -> list[str]:
 
 def game_slugs() -> list[str]:
     ja = ROOT / "ja"
+    skip = {"guides"}
     return sorted(
         p.name
         for p in ja.iterdir()
-        if p.is_dir() and (ROOT / p.name).is_dir()
+        if p.is_dir() and p.name not in skip and (ROOT / p.name / "index.html").is_file()
     )
 
 
@@ -74,11 +66,41 @@ def entry(loc: str, urls: dict[str, str], priority: str, changefreq: str) -> str
 
 
 def en_only_entry(path: str, priority: str, changefreq: str) -> str:
-    loc = f"{SITE}/{path}/" if not path.endswith("/") else f"{SITE}/{path}"
-    if not loc.endswith("/"):
-        loc += "/"
-    urls = {lang: loc for lang in ("en", "ja", "es", "fr", "it")}
-    return entry(loc, urls, priority, changefreq)
+    loc = f"{SITE}/{path.strip('/')}/"
+    return f"""    <url>
+        <loc>{loc}</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="{loc}"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="{loc}"/>
+        <lastmod>{LASTMOD}</lastmod>
+        <changefreq>{changefreq}</changefreq>
+        <priority>{priority}</priority>
+    </url>"""
+
+
+def single_entry(loc: str, priority: str, changefreq: str) -> str:
+    return f"""    <url>
+        <loc>{loc}</loc>
+        <lastmod>{LASTMOD}</lastmod>
+        <changefreq>{changefreq}</changefreq>
+        <priority>{priority}</priority>
+    </url>"""
+
+
+# Locale HTML exists and is a real translation (not a noindex stub).
+LONGFORM_GUIDES = {
+    "how-to-beat-2048",
+    "10-2048-variants-2026",
+}
+
+# English-only games: do not invent ja/es/fr/it alternates.
+EN_ONLY_GAMES = [
+    "out-of-control-ark",
+    "volley-random-unblocked",
+    "basket-random-unblocked",
+    "basketball-legends-unblocked",
+    "boxing-random-unblocked",
+    "monkey-mart",
+]
 
 
 def main() -> None:
@@ -109,15 +131,28 @@ def main() -> None:
         for loc in urls.values():
             parts.append(entry(loc, urls, "0.9", "monthly"))
 
-    for slug in EXTRA_EN_PAGES:
+    for slug in EN_ONLY_GAMES:
         if (ROOT / slug / "index.html").is_file():
-            parts.append(en_only_entry(slug, "0.85", "monthly"))
+            parts.append(en_only_entry(slug, "0.45", "monthly"))
+
+    for slug in EN_TRUST_PAGES:
+        if (ROOT / slug / "index.html").is_file():
+            parts.append(en_only_entry(slug, "0.5", "yearly"))
 
     for path in guide_paths():
-        urls = guide_hreflang_urls(path)
-        pri = "0.72" if path == "guides" else "0.7"
-        for loc in urls.values():
-            parts.append(entry(loc, urls, pri, "monthly"))
+        if path == "guides":
+            parts.append(en_only_entry("guides", "0.8", "weekly"))
+            for loc in ("ja", "es", "fr", "it"):
+                if (ROOT / loc / "guides" / "index.html").is_file():
+                    parts.append(single_entry(f"{SITE}/{loc}/guides/", "0.72", "weekly"))
+            continue
+        slug = path.split("/", 1)[1]
+        if slug in LONGFORM_GUIDES:
+            urls = guide_hreflang_urls(path)
+            for loc in urls.values():
+                parts.append(entry(loc, urls, "0.78", "monthly"))
+        else:
+            parts.append(en_only_entry(path, "0.66", "monthly"))
 
     parts.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(parts) + "\n", encoding="utf-8")

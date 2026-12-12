@@ -9,67 +9,72 @@
 - [2048 Hub (FR)](https://2048hub.com/fr/): French hub home
 - [2048 Hub (IT)](https://2048hub.com/it/): Italian hub home
 
-## About & guides
+## About
 - [About 2048 Hub](https://2048hub.com/about/): What the site is and how to start
-- [Guides](https://2048hub.com/guides/): Strategy index
-- [Privacy](https://2048hub.com/privacy/): Analytics and storage
-- [How to Beat 2048](https://2048hub.com/guides/how-to-beat-2048/): Corner strategy and tips
-- [10 Best 2048 Variants in 2026](https://2048hub.com/guides/10-2048-variants-2026/): Mechanics vs reskins
+- [Privacy](https://2048hub.com/privacy/): Analytics and local storage. English only.
+- [Guides index](https://2048hub.com/guides/): English strategy index. Locale hubs: /ja/guides/, /es/guides/, /fr/guides/, /it/guides/ (two long guides translated; shorter guides stay in English).
 
-## Games
-- [2048 Cats](https://2048hub.com/2048-cats/): 2048 Cats is a free browser puzzle: merge cats by nobility from alley kitten up to the Royal Cat.
-- [2048 Cupcakes](https://2048hub.com/2048-cupcakes/): 2048 Cupcakes is an ad-free cupcake-themed 2048: merge sweets until you reach 2048.
-- [2048 Minecraft](https://2048hub.com/2048-minecraft/): 2048 Minecraft swaps numbers for Minecraft blocks on a Classic 2048 grid. Free in the browser.
-- [2048 Princess](https://2048hub.com/2048-princess/): 2048 Princess is a rose-pink themed 2048: merge tiles and unlock princess characters online for free.
-- [2048 Remastered](https://2048hub.com/2048-remastered/): 2048 Remastered is Classic 2048 with polish and undo-friendly practice. Free online, no download.
-- [2048 Cupcakes Christmas](https://2048hub.com/2048cupcakes-christmas/): Holiday cupcake 2048: merge festive sweets to 2048 free in your browser.
-- [8 Puzzle](https://2048hub.com/8-puzzle/): Classic 3×3 sliding puzzle: arrange tiles 1–8 in order with shuffle, reset, and a timer.
-- [Kakuro](https://2048hub.com/kakuro/): Cross-sum Kakuro puzzles with Easy, Medium, and Hard boards. Fill runs so sums match without repeating 1–9. Free on 2048 Hub.
-- [Nerdle](https://2048hub.com/nerdle/): Guess the hidden 8-character math equation in six tries. Free Wordle-style number puzzle on 2048 Hub.
-- [Sudoku](https://2048hub.com/sudoku/): Classic 9×9 Sudoku with Easy, Medium, and Hard puzzles, pencil notes, hints, and a timer. Free on 2048 Hub.
-- [Astro Math](https://2048hub.com/astro-math/): Astro Math is a free space-themed math game: practice arithmetic and mental math in the browser.
-- [Astro Math modes](https://2048hub.com/astro-math/howto.html): How to play, levels, survival, and bonus mode pages
-- [Basket Random Unblocked](https://2048hub.com/basket-random-unblocked/): Physics basketball with random characters. Solo or local two-player, free online.
-- [Basketball Legends Unblocked](https://2048hub.com/basketball-legends-unblocked/): Arcade basketball with roster legends: dunks, dashes, and matches free in the browser.
-- [Black Hole Square](https://2048hub.com/blackholesquare/): Black Hole Square is a free space puzzle: clear the board and clean the universe in your browser.
-- [Boxing Random Unblocked](https://2048hub.com/boxing-random-unblocked/): Physics boxing with random characters. Solo or local two-player, free online.
-- [Breakout](https://2048hub.com/breakout/): Classic Breakout brick breaker: bounce the ball, clear bricks, play free in the browser.
-- [2048 BYD Cars](https://2048hub.com/byd-cars/): 2048 BYD Cars merges BYD model tiles from Seagull toward Yangwang U9X. Free, ad-free puzzle inspired by the 503.17 km/h record run.
-- [Captain Callisto](https://2048hub.com/captaincallisto/): Captain Callisto is a free space arcade: dodge obstacles and survive as long as you can.
-- [Cards 2048](https://2048hub.com/card-2048/): Cards 2048 merges numbered cards to reach 2048. Free card-themed puzzle in the browser.
-- [Chrome Dino](https://2048hub.com/chromedino/): Chrome Dino endless runner: jump cacti in the classic offline dinosaur game, free online.
+## 2048 and number puzzles
+These are the core of the site. Theme 2048 games use Classic merge rules unless the note says otherwise.
 - [Classic 2048](https://2048hub.com/classic-2048/): Ad-free Classic 2048: swipe tiles, merge equal numbers, and reach the 2048 tile in your browser.
-- [Couch 2048](https://2048hub.com/couch-2048/): Couch 2048 is a relaxed numbered-piece puzzle: stack and merge toward 2048 free online.
-- [Doge 2048](https://2048hub.com/doge-2048/): Doge 2048 merges meme Doge tiles to 2048. Free browser puzzle with multiple Doge characters.
-- [Flappy 2048](https://2048hub.com/flappy-2048/): Flappy 2048 mixes Flappy Bird flight with 2048 merges. Free hybrid puzzle in the browser.
-- [2048 Flower Field](https://2048hub.com/flower-field/): 2048 Flower Field grows a calming garden: merge seeds into blooms and collect flower messages.
-- [Geometry Dash](https://2048hub.com/geometrydash/): Geometry Dash rhythm platformer: jump and fly through obstacle courses free in the browser.
-- [Hex 2048](https://2048hub.com/hex-2048/): Hex 2048 merges numbers on a hexagonal grid. Free strategy twist on Classic 2048.
-- [Monkey Mart Unblocked](https://2048hub.com/monkey-mart/): Monkey Mart supermarket tycoon: grow crops, stock shelves, serve customers free in the browser.
-- [2048 Out of Control Ark](https://2048hub.com/out-of-control-ark/): Out of Control Ark merges tiles while defusing bombs and surviving chapter missions. Free 2048 variant.
-- [Pacman 3D](https://2048hub.com/pacman-3d/): Pacman 3D: eat dots in a 3D maze, dodge ghosts, clear levels free in the browser.
-- [Parity](https://2048hub.com/parity/): Parity is a black-and-white number puzzle: flip tiles to hit each level target. Free online.
-- [Schulte Grid](https://2048hub.com/schulte-grid/): Schulte Grid trains focus: tap numbers in order on grids from 3×3 to 7×7. Free mental training.
-- [Taylor Swift 2048](https://2048hub.com/taylor-swift-2048/): Taylor Swift 2048 merges era-themed tiles in a Classic 2048 layout. Free online puzzle.
-- [Volley Random Unblocked](https://2048hub.com/volley-random-unblocked/): Physics volleyball with random characters. Solo or local two-player, free in the browser.
-- [xx142-b2.exe](https://2048hub.com/xx142-b2exe/): xx142-b2.exe is a hacking puzzle: infiltrate as an AI virus and reach the memory core before time runs out.
+- [2048 Cupcakes](https://2048hub.com/2048-cupcakes/): Cupcake-themed 2048 with the same 4×4 rules as Classic.
+- [2048 Cupcakes Christmas](https://2048hub.com/2048cupcakes-christmas/): Holiday cupcake 2048; same merge rules as Classic.
+- [2048 Cats](https://2048hub.com/2048-cats/): Merge cats by nobility. Same rules as Classic.
+- [2048 Minecraft](https://2048hub.com/2048-minecraft/): Minecraft blocks on a Classic 2048 grid.
+- [2048 Princess](https://2048hub.com/2048-princess/): Princess-themed tiles. Same rules as Classic.
+- [2048 Remastered](https://2048hub.com/2048-remastered/): Classic rules plus undo for practice.
+- [Doge 2048](https://2048hub.com/doge-2048/): Doge tiles. Same rules as Classic.
+- [Taylor Swift 2048](https://2048hub.com/taylor-swift-2048/): Era-themed tiles on a Classic layout.
+- [2048 BYD Cars](https://2048hub.com/byd-cars/): BYD model tiles from Seagull toward Yangwang U9X. Same rules as Classic.
+- [Cards 2048](https://2048hub.com/card-2048/): Merge card values to 2048. Same idea as Classic.
+- [2048 Flower Field](https://2048hub.com/flower-field/): Merge seeds into blooms; milestone notes the first time you reach a tier.
+- [Couch 2048](https://2048hub.com/couch-2048/): Drop and stack pieces. Not the four-direction Classic swipe.
+- [Hex 2048](https://2048hub.com/hex-2048/): Hex grid and six directions. Corner strategy does not transfer.
+- [Flappy 2048](https://2048hub.com/flappy-2048/): Fly through pipes while merging tiles.
+- [2048 Out of Control Ark](https://2048hub.com/out-of-control-ark/): Merge on 4×4 while defusing timed bombs. English only.
+- [8 Puzzle](https://2048hub.com/8-puzzle/): Classic 3×3 sliding puzzle: arrange tiles 1–8.
+- [Nerdle](https://2048hub.com/nerdle/): Guess an 8-character math equation in six tries.
+- [Sudoku](https://2048hub.com/sudoku/): 9×9 Sudoku with notes, hints, and a timer.
+- [Kakuro](https://2048hub.com/kakuro/): Cross-sum puzzles. Fill runs so sums match without repeating 1–9.
+- [Schulte Grid](https://2048hub.com/schulte-grid/): Tap numbers in order on grids from 3×3 to 7×7.
+- [Parity](https://2048hub.com/parity/): Flip black-and-white tiles to hit each level’s target.
+- [Astro Math](https://2048hub.com/astro-math/): Space-themed arithmetic practice in the browser.
+- [Astro Math modes](https://2048hub.com/astro-math/howto.html): How to play, levels, survival, and bonus mode pages.
 
-## More guides
-- [10-2048-variants-2026](https://2048hub.com/guides/10-2048-variants-2026/): Guide on 2048 Hub
-- [2048-vs-threes-history](https://2048hub.com/guides/2048-vs-threes-history/): Guide on 2048 Hub
-- [brain-training-number-puzzles](https://2048hub.com/guides/brain-training-number-puzzles/): Guide on 2048 Hub
-- [classroom-brain-breaks-2048](https://2048hub.com/guides/classroom-brain-breaks-2048/): Guide on 2048 Hub
-- [corner-vs-snake-2048](https://2048hub.com/guides/corner-vs-snake-2048/): Guide on 2048 Hub
-- [couch-2048-guide](https://2048hub.com/guides/couch-2048-guide/): Guide on 2048 Hub
-- [cupcakes-2048-guide](https://2048hub.com/guides/cupcakes-2048-guide/): Guide on 2048 Hub
-- [flappy-2048-guide](https://2048hub.com/guides/flappy-2048-guide/): Guide on 2048 Hub
-- [hex-2048-strategy-guide](https://2048hub.com/guides/hex-2048-strategy-guide/): Guide on 2048 Hub
-- [how-to-beat-2048](https://2048hub.com/guides/how-to-beat-2048/): Guide on 2048 Hub
-- [how-to-reach-4096-8192](https://2048hub.com/guides/how-to-reach-4096-8192/): Guide on 2048 Hub
-- [meme-theme-2048-variants](https://2048hub.com/guides/meme-theme-2048-variants/): Guide on 2048 Hub
-- [mobile-touch-2048-tips](https://2048hub.com/guides/mobile-touch-2048-tips/): Guide on 2048 Hub
-- [remastered-undo-practice](https://2048hub.com/guides/remastered-undo-practice/): Guide on 2048 Hub
-- [schulte-grid-focus-training](https://2048hub.com/guides/schulte-grid-focus-training/): Guide on 2048 Hub
+## Other arcade
+Separate from the 2048 hub. Do not treat these as 2048 variants.
+- [Breakout](https://2048hub.com/breakout/): Brick breaker in the browser.
+- [Chrome Dino](https://2048hub.com/chromedino/): Endless runner: jump cacti.
+- [Geometry Dash](https://2048hub.com/geometrydash/): Rhythm platformer.
+- [Pacman 3D](https://2048hub.com/pacman-3d/): 3D maze: eat dots and dodge ghosts.
+- [Captain Callisto](https://2048hub.com/captaincallisto/): Space arcade: dodge obstacles.
+- [Black Hole Square](https://2048hub.com/blackholesquare/): Clear the board in a space puzzle.
+- [xx142-b2.exe](https://2048hub.com/xx142-b2exe/): Timed hacking puzzle.
+- [Basket Random Unblocked](https://2048hub.com/basket-random-unblocked/): Physics basketball. English only.
+- [Basketball Legends Unblocked](https://2048hub.com/basketball-legends-unblocked/): Arcade basketball. English only.
+- [Boxing Random Unblocked](https://2048hub.com/boxing-random-unblocked/): Physics boxing. English only.
+- [Volley Random Unblocked](https://2048hub.com/volley-random-unblocked/): Physics volleyball. English only.
+- [Monkey Mart Unblocked](https://2048hub.com/monkey-mart/): Supermarket tycoon. English only.
+
+## Guides
+Long-form strategy (English, Japanese, Spanish, French, Italian):
+- [How to Beat 2048](https://2048hub.com/guides/how-to-beat-2048/): Corner anchor, two directions, monotonic snake. JA/ES/FR/IT: /ja/guides/how-to-beat-2048/, /es/guides/how-to-beat-2048/, /fr/guides/how-to-beat-2048/, /it/guides/how-to-beat-2048/
+- [10 Best 2048 Variants in 2026](https://2048hub.com/guides/10-2048-variants-2026/): Separates rule changes, board changes, and theme reskins. Same locale paths under /ja/, /es/, /fr/, /it/.
+
+English-only shorter guides (do not treat locale stub URLs as translations):
+- [How to Reach 4096 and 8192](https://2048hub.com/guides/how-to-reach-4096-8192/): Keep the corner after 2048 and build the next pair on the edge.
+- [2048 vs Threes! and History](https://2048hub.com/guides/2048-vs-threes-history/): 2014 release, open source, and how the merge rules differ from Threes!.
+- [Corner vs Snake in 2048](https://2048hub.com/guides/corner-vs-snake-2048/): The corner holds the max tile; the snake is the descending edge that feeds it.
+- [Hex 2048 Strategy](https://2048hub.com/guides/hex-2048-strategy-guide/): Six directions, two spawns per move, rim instead of a corner.
+- [Couch 2048 Tips](https://2048hub.com/guides/couch-2048-guide/): Drop pieces toward one home column.
+- [Flappy 2048 Tips](https://2048hub.com/guides/flappy-2048-guide/): Hold altitude first, then merge so the grid does not fill.
+- [2048 Cupcakes Guide](https://2048hub.com/guides/cupcakes-2048-guide/): Classic rules with cupcake tiers; the corner strategy still applies.
+- [2048, Sudoku, and Kakuro](https://2048hub.com/guides/brain-training-number-puzzles/): One merge run plus one logic grid.
+- [2048 for Classroom Brain Breaks](https://2048hub.com/guides/classroom-brain-breaks-2048/): A timed 3–8 minute round with one corner rule.
+- [Mobile 2048 Touch Tips](https://2048hub.com/guides/mobile-touch-2048-tips/): Full-page grid, bottom anchor, swipe from the center.
+- [2048 Remastered and Undo](https://2048hub.com/guides/remastered-undo-practice/): Use limited undo to study a bad swipe, then play Classic without it.
+- [Meme and Theme 2048 Variants](https://2048hub.com/guides/meme-theme-2048-variants/): Doge, Taylor Swift, Cats, and Minecraft keep Classic rules.
+- [Schulte Grid and 2048 Warmup](https://2048hub.com/guides/schulte-grid-focus-training/): One ordered scan, then one corner-locked 2048 run.
 
 ## Optional
 - [Sitemap](https://2048hub.com/sitemap.xml)
