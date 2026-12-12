@@ -9,13 +9,20 @@ const games = [
         iframe: true
     },
     {
-        id: 'flower-field',
-        title: '2048 Flower Field',
-        description: 'Merge seeds into blooms and collect gentle flower messages',
-        mark: 'F',
-        url: 'https://2048hub.com/flower-field/',
-        iframe: true,
-        isNew: true
+        id: '2048-cupcakes',
+        title: '2048 Cupcakes',
+        description: 'Classic 2048 game with adorable cupcake theme, perfect for all ages',
+        mark: 'C',
+        url: 'https://2048hub.com/2048-cupcakes/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: '2048-minecraft',
+        title: '2048 Minecraft',
+        description: 'Combine Minecraft blocks in this themed 2048 game to reach 2048',
+        mark: 'M',
+        url: 'https://2048hub.com/2048-minecraft/',
+        iframe: true
     },
     {
         id: 'taylor-swift-2048',
@@ -26,29 +33,12 @@ const games = [
         iframe: true
     },
     {
-        id: '2048-cupcakes',
-        title: '2048 Cupcakes',
-        description: 'Classic 2048 game with adorable cupcake theme, perfect for all ages',
-        mark: 'C',
-        url: 'https://2048hub.com/2048-cupcakes/', // Replace with actual game URL
+        id: 'doge-2048',
+        title: 'Doge 2048',
+        description: 'Doge 2048 game with Doge meme tiles, perfect for all ages',
+        mark: 'D',
+        url: 'https://2048hub.com/doge-2048/', // Replace with actual game URL
         iframe: true
-    },
-    {
-        id: '2048-cupcakes-christmas',
-        title: '2048 Cupcakes Christmas',
-        description: '2048 Cupcakes Christmas game with Christmas theme, perfect for all ages',
-        mark: 'X',
-        url: 'https://2048hub.com/2048cupcakes-christmas/', // Replace with actual game URL
-        iframe: true
-    },
-    {
-        id: '2048-princess',
-        title: '2048 Princess',
-        description: 'Merge tiles to reveal Disney princesses in a rose pink theme',
-        mark: 'P',
-        url: 'https://2048hub.com/2048-princess/',
-        iframe: true,
-        isNew: true
     },
     {
         id: '2048-cats',
@@ -56,40 +46,6 @@ const games = [
         description: 'Merge cats by nobility from alley kitten to Royal Cat',
         mark: 'A',
         url: 'https://2048hub.com/2048-cats/',
-        iframe: true,
-        isNew: true
-    },
-    {
-        id: '2048-minecraft',
-        title: '2048 Minecraft',
-        description: 'Combine Minecraft blocks in this themed 2048 game to reach 2048',
-        mark: 'M',
-        url: 'https://2048hub.com/2048-minecraft/',
-        iframe: true,
-        isNew: true
-    },
-    {
-        id: 'couch-2048',
-        title: 'Couch 2048',
-        description: 'Couch 2048 game with couch theme, perfect for all ages',
-        mark: 'U',
-        url: 'https://2048hub.com/couch-2048/', // Replace with actual game URL
-        iframe: true
-    },
-    {
-        id: 'card-2048',
-        title: 'Card 2048',
-        description: 'Card 2048 game with card numbers, perfect for all ages',
-        mark: 'K',
-        url: 'https://2048hub.com/card-2048/', // Replace with actual game URL
-        iframe: true
-    },
-    {
-        id: '2048-byd-cars',
-        title: '2048 BYD Cars',
-        description: 'Merge BYD cars to Yangwang U9X — the 503 km/h record hypercar tile',
-        mark: 'B',
-        url: 'https://2048hub.com/byd-cars/', // Replace with actual game URL
         iframe: true
     },
     {
@@ -98,15 +54,22 @@ const games = [
         description: 'Flappy Bird meets 2048—fly through pipes while merging numbered tiles',
         mark: 'Y',
         url: 'https://2048hub.com/flappy-2048/',
-        iframe: true,
-        isNew: true
+        iframe: true
     },
     {
-        id: 'doge-2048',
-        title: 'Doge 2048',
-        description: 'Doge 2048 game with Doge meme tiles, perfect for all ages',
-        mark: 'D',
-        url: 'https://2048hub.com/doge-2048/', // Replace with actual game URL
+        id: '2048-princess',
+        title: '2048 Princess',
+        description: 'Merge tiles to reveal Disney princesses in a rose pink theme',
+        mark: 'P',
+        url: 'https://2048hub.com/2048-princess/',
+        iframe: true
+    },
+    {
+        id: 'hex-2048',
+        title: 'Hex 2048',
+        description: 'Hexagonal grid 2048 variant with more strategic gameplay',
+        mark: 'H',
+        url: 'https://2048hub.com/hex-2048/', // Replace with actual game URL
         iframe: true
     },
     {
@@ -118,11 +81,43 @@ const games = [
         iframe: true
     },
     {
-        id: 'hex-2048',
-        title: 'Hex 2048',
-        description: 'Hexagonal grid 2048 variant with more strategic gameplay',
-        mark: 'H',
-        url: 'https://2048hub.com/hex-2048/', // Replace with actual game URL
+        id: 'card-2048',
+        title: 'Card 2048',
+        description: 'Card 2048 game with card numbers, perfect for all ages',
+        mark: 'K',
+        url: 'https://2048hub.com/card-2048/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: 'couch-2048',
+        title: 'Couch 2048',
+        description: 'Couch 2048 game with couch theme, perfect for all ages',
+        mark: 'U',
+        url: 'https://2048hub.com/couch-2048/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: '2048-byd-cars',
+        title: '2048 BYD Cars',
+        description: 'Merge BYD cars to Yangwang U9X — the 503 km/h record hypercar tile',
+        mark: 'B',
+        url: 'https://2048hub.com/byd-cars/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: 'flower-field',
+        title: '2048 Flower Field',
+        description: 'Merge seeds into blooms and collect gentle flower messages',
+        mark: 'F',
+        url: 'https://2048hub.com/flower-field/',
+        iframe: true
+    },
+    {
+        id: '2048-cupcakes-christmas',
+        title: '2048 Cupcakes Christmas',
+        description: '2048 Cupcakes Christmas game with Christmas theme, perfect for all ages',
+        mark: 'X',
+        url: 'https://2048hub.com/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     }
 ];
@@ -167,10 +162,7 @@ function renderGameList() {
         const gameItem = document.createElement('li');
         gameItem.className = 'game-item';
         gameItem.dataset.gameId = game.id;
-        
-        const newBadge = game.isNew ? '<span class="new-badge">NEW</span>' : '';
         gameItem.innerHTML = `
-            ${newBadge}
             <span class="game-icon" aria-hidden="true">${game.mark || "·"}</span>
             <div class="game-info">
                 <div class="game-title">${game.title}</div>

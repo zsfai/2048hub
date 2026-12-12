@@ -9,13 +9,20 @@ const games = [
         iframe: true
     },
     {
-        id: 'flower-field',
-        title: '2048 Flower Field',
-        description: '씨앗을 꽃으로 합치고 짧은 메시지를 모으세요',
-        mark: 'F',
-        url: 'https://2048hub.com/ko/flower-field/',
-        iframe: true,
-        isNew: true
+        id: '2048-cupcakes',
+        title: '2048 Cupcakes',
+        description: '귀여운 컵케이크 테마 2048',
+        mark: 'C',
+        url: 'https://2048hub.com/ko/2048-cupcakes/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: '2048-minecraft',
+        title: '2048 Minecraft',
+        description: '마인크래프트 블록으로 2048까지',
+        mark: 'M',
+        url: 'https://2048hub.com/ko/2048-minecraft/',
+        iframe: true
     },
     {
         id: 'taylor-swift-2048',
@@ -26,29 +33,12 @@ const games = [
         iframe: true
     },
     {
-        id: '2048-cupcakes',
-        title: '2048 Cupcakes',
-        description: '귀여운 컵케이크 테마 2048',
-        mark: 'C',
-        url: 'https://2048hub.com/ko/2048-cupcakes/', // Replace with actual game URL
+        id: 'doge-2048',
+        title: 'Doge 2048',
+        description: '도지 밈 2048',
+        mark: 'D',
+        url: 'https://2048hub.com/ko/doge-2048/', // Replace with actual game URL
         iframe: true
-    },
-    {
-        id: '2048-cupcakes-christmas',
-        title: '2048 컵케이크 크리스마스',
-        description: '크리스마스 컵케이크 2048',
-        mark: 'X',
-        url: 'https://2048hub.com/ko/2048cupcakes-christmas/', // Replace with actual game URL
-        iframe: true
-    },
-    {
-        id: '2048-princess',
-        title: '2048 Princess',
-        description: '타일을 합쳐 디즈니 공주를 공개',
-        mark: 'P',
-        url: 'https://2048hub.com/ko/2048-princess/',
-        iframe: true,
-        isNew: true
     },
     {
         id: '2048-cats',
@@ -56,40 +46,6 @@ const games = [
         description: '골목 고양이에서 왕실 고양이까지',
         mark: 'A',
         url: 'https://2048hub.com/ko/2048-cats/',
-        iframe: true,
-        isNew: true
-    },
-    {
-        id: '2048-minecraft',
-        title: '2048 Minecraft',
-        description: '마인크래프트 블록으로 2048까지',
-        mark: 'M',
-        url: 'https://2048hub.com/ko/2048-minecraft/',
-        iframe: true,
-        isNew: true
-    },
-    {
-        id: 'couch-2048',
-        title: 'Couch 2048',
-        description: '조각을 끌어 합치는 느긋한 2048',
-        mark: 'U',
-        url: 'https://2048hub.com/ko/couch-2048/', // Replace with actual game URL
-        iframe: true
-    },
-    {
-        id: 'card-2048',
-        title: 'Card 2048',
-        description: '카드 숫자 2048',
-        mark: 'K',
-        url: 'https://2048hub.com/ko/card-2048/', // Replace with actual game URL
-        iframe: true
-    },
-    {
-        id: '2048-byd-cars',
-        title: '2048 BYD Cars',
-        description: 'BYD 차를 503 km/h 기록의 Yangwang U9X 타일까지 합치세요',
-        mark: 'B',
-        url: 'https://2048hub.com/ko/byd-cars/', // Replace with actual game URL
         iframe: true
     },
     {
@@ -98,15 +54,22 @@ const games = [
         description: '플래피 버드와 2048의 만남',
         mark: 'Y',
         url: 'https://2048hub.com/ko/flappy-2048/',
-        iframe: true,
-        isNew: true
+        iframe: true
     },
     {
-        id: 'doge-2048',
-        title: 'Doge 2048',
-        description: '도지 밈 2048',
-        mark: 'D',
-        url: 'https://2048hub.com/ko/doge-2048/', // Replace with actual game URL
+        id: '2048-princess',
+        title: '2048 Princess',
+        description: '타일을 합쳐 디즈니 공주를 공개',
+        mark: 'P',
+        url: 'https://2048hub.com/ko/2048-princess/',
+        iframe: true
+    },
+    {
+        id: 'hex-2048',
+        title: 'Hex 2048',
+        description: '육각 보드 2048',
+        mark: 'H',
+        url: 'https://2048hub.com/ko/hex-2048/', // Replace with actual game URL
         iframe: true
     },
     {
@@ -118,11 +81,43 @@ const games = [
         iframe: true
     },
     {
-        id: 'hex-2048',
-        title: 'Hex 2048',
-        description: '육각 보드 2048',
-        mark: 'H',
-        url: 'https://2048hub.com/ko/hex-2048/', // Replace with actual game URL
+        id: 'card-2048',
+        title: 'Card 2048',
+        description: '카드 숫자 2048',
+        mark: 'K',
+        url: 'https://2048hub.com/ko/card-2048/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: 'couch-2048',
+        title: 'Couch 2048',
+        description: '조각을 끌어 합치는 느긋한 2048',
+        mark: 'U',
+        url: 'https://2048hub.com/ko/couch-2048/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: '2048-byd-cars',
+        title: '2048 BYD Cars',
+        description: 'BYD 차를 503 km/h 기록의 Yangwang U9X 타일까지 합치세요',
+        mark: 'B',
+        url: 'https://2048hub.com/ko/byd-cars/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: 'flower-field',
+        title: '2048 Flower Field',
+        description: '씨앗을 꽃으로 합치고 짧은 메시지를 모으세요',
+        mark: 'F',
+        url: 'https://2048hub.com/ko/flower-field/',
+        iframe: true
+    },
+    {
+        id: '2048-cupcakes-christmas',
+        title: '2048 컵케이크 크리스마스',
+        description: '크리스마스 컵케이크 2048',
+        mark: 'X',
+        url: 'https://2048hub.com/ko/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     }
 ];
@@ -167,10 +162,7 @@ function renderGameList() {
         const gameItem = document.createElement('li');
         gameItem.className = 'game-item';
         gameItem.dataset.gameId = game.id;
-        
-        const newBadge = game.isNew ? '<span class="new-badge">신규</span>' : '';
         gameItem.innerHTML = `
-            ${newBadge}
             <span class="game-icon" aria-hidden="true">${game.mark || "·"}</span>
             <div class="game-info">
                 <div class="game-title">${game.title}</div>

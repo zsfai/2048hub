@@ -9,13 +9,20 @@ const games = [
         iframe: true
     },
     {
-        id: 'flower-field',
-        title: '2048 Flower Field',
-        description: 'Samen zu Blüten verbinden und sanfte Nachrichten sammeln',
-        mark: 'F',
-        url: 'https://2048hub.com/de/flower-field/',
-        iframe: true,
-        isNew: true
+        id: '2048-cupcakes',
+        title: '2048 Cupcakes',
+        description: '2048 mit niedlichen Cupcakes',
+        mark: 'C',
+        url: 'https://2048hub.com/de/2048-cupcakes/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: '2048-minecraft',
+        title: '2048 Minecraft',
+        description: 'Minecraft-Blöcke bis 2048',
+        mark: 'M',
+        url: 'https://2048hub.com/de/2048-minecraft/',
+        iframe: true
     },
     {
         id: 'taylor-swift-2048',
@@ -26,29 +33,12 @@ const games = [
         iframe: true
     },
     {
-        id: '2048-cupcakes',
-        title: '2048 Cupcakes',
-        description: '2048 mit niedlichen Cupcakes',
-        mark: 'C',
-        url: 'https://2048hub.com/de/2048-cupcakes/', // Replace with actual game URL
+        id: 'doge-2048',
+        title: 'Doge 2048',
+        description: 'Doge-Memes im 2048',
+        mark: 'D',
+        url: 'https://2048hub.com/de/doge-2048/', // Replace with actual game URL
         iframe: true
-    },
-    {
-        id: '2048-cupcakes-christmas',
-        title: '2048 Cupcakes Weihnachten',
-        description: 'Weihnachtliche Cupcakes im 2048',
-        mark: 'X',
-        url: 'https://2048hub.com/de/2048cupcakes-christmas/', // Replace with actual game URL
-        iframe: true
-    },
-    {
-        id: '2048-princess',
-        title: '2048 Princess',
-        description: 'Steine verschmelzen und Disney-Prinzessinnen freilegen',
-        mark: 'P',
-        url: 'https://2048hub.com/de/2048-princess/',
-        iframe: true,
-        isNew: true
     },
     {
         id: '2048-cats',
@@ -56,40 +46,6 @@ const games = [
         description: 'Katzen nach Rang bis zur Königskatze',
         mark: 'A',
         url: 'https://2048hub.com/de/2048-cats/',
-        iframe: true,
-        isNew: true
-    },
-    {
-        id: '2048-minecraft',
-        title: '2048 Minecraft',
-        description: 'Minecraft-Blöcke bis 2048',
-        mark: 'M',
-        url: 'https://2048hub.com/de/2048-minecraft/',
-        iframe: true,
-        isNew: true
-    },
-    {
-        id: 'couch-2048',
-        title: 'Couch 2048',
-        description: 'Entspanntes 2048 mit Ziehen',
-        mark: 'U',
-        url: 'https://2048hub.com/de/couch-2048/', // Replace with actual game URL
-        iframe: true
-    },
-    {
-        id: 'card-2048',
-        title: 'Card 2048',
-        description: '2048 mit Spielkarten',
-        mark: 'K',
-        url: 'https://2048hub.com/de/card-2048/', // Replace with actual game URL
-        iframe: true
-    },
-    {
-        id: '2048-byd-cars',
-        title: '2048 BYD Cars',
-        description: 'BYD-Autos bis Yangwang U9X — Stein des 503-km/h-Rekord-Hypercars',
-        mark: 'B',
-        url: 'https://2048hub.com/de/byd-cars/', // Replace with actual game URL
         iframe: true
     },
     {
@@ -98,15 +54,22 @@ const games = [
         description: 'Flappy Bird trifft 2048',
         mark: 'Y',
         url: 'https://2048hub.com/de/flappy-2048/',
-        iframe: true,
-        isNew: true
+        iframe: true
     },
     {
-        id: 'doge-2048',
-        title: 'Doge 2048',
-        description: 'Doge-Memes im 2048',
-        mark: 'D',
-        url: 'https://2048hub.com/de/doge-2048/', // Replace with actual game URL
+        id: '2048-princess',
+        title: '2048 Princess',
+        description: 'Steine verschmelzen und Disney-Prinzessinnen freilegen',
+        mark: 'P',
+        url: 'https://2048hub.com/de/2048-princess/',
+        iframe: true
+    },
+    {
+        id: 'hex-2048',
+        title: 'Hex 2048',
+        description: '2048 auf sechseckigem Feld',
+        mark: 'H',
+        url: 'https://2048hub.com/de/hex-2048/', // Replace with actual game URL
         iframe: true
     },
     {
@@ -118,11 +81,43 @@ const games = [
         iframe: true
     },
     {
-        id: 'hex-2048',
-        title: 'Hex 2048',
-        description: '2048 auf sechseckigem Feld',
-        mark: 'H',
-        url: 'https://2048hub.com/de/hex-2048/', // Replace with actual game URL
+        id: 'card-2048',
+        title: 'Card 2048',
+        description: '2048 mit Spielkarten',
+        mark: 'K',
+        url: 'https://2048hub.com/de/card-2048/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: 'couch-2048',
+        title: 'Couch 2048',
+        description: 'Entspanntes 2048 mit Ziehen',
+        mark: 'U',
+        url: 'https://2048hub.com/de/couch-2048/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: '2048-byd-cars',
+        title: '2048 BYD Cars',
+        description: 'BYD-Autos bis Yangwang U9X — Stein des 503-km/h-Rekord-Hypercars',
+        mark: 'B',
+        url: 'https://2048hub.com/de/byd-cars/', // Replace with actual game URL
+        iframe: true
+    },
+    {
+        id: 'flower-field',
+        title: '2048 Flower Field',
+        description: 'Samen zu Blüten verbinden und sanfte Nachrichten sammeln',
+        mark: 'F',
+        url: 'https://2048hub.com/de/flower-field/',
+        iframe: true
+    },
+    {
+        id: '2048-cupcakes-christmas',
+        title: '2048 Cupcakes Weihnachten',
+        description: 'Weihnachtliche Cupcakes im 2048',
+        mark: 'X',
+        url: 'https://2048hub.com/de/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     }
 ];
@@ -167,10 +162,7 @@ function renderGameList() {
         const gameItem = document.createElement('li');
         gameItem.className = 'game-item';
         gameItem.dataset.gameId = game.id;
-        
-        const newBadge = game.isNew ? '<span class="new-badge">NEU</span>' : '';
         gameItem.innerHTML = `
-            ${newBadge}
             <span class="game-icon" aria-hidden="true">${game.mark || "·"}</span>
             <div class="game-info">
                 <div class="game-title">${game.title}</div>
