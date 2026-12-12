@@ -6,7 +6,7 @@ body {
         font: 12pt Arial, Helvetica, sans-serif;
      padding: 0;
       margin: 0;
-  background: url(images/paving.jpg);
+  background: url(/breakout/images/paving.jpg);
 }
 
 /**************************/

@@ -84,7 +84,7 @@ a:hover {
 
 /* The Tutorial overlay that shows on Level 1 of the game */
 #introtutorial {
-  background-image:url('../images/introtutorial.png');
+  background-image:url('/parity/images/introtutorial.png');
   width:66vh;
   height:59vh;
   background-position: center center;

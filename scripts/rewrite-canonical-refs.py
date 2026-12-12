@@ -25,17 +25,33 @@ CSS_URL = re.compile(
 )
 
 
-def rewrite_text(text: str, slug: str, rel_paths: set[str]) -> tuple[str, int]:
+def normalize_relpath(file_dir: str, raw: str) -> str:
+    p = raw.replace("\\", "/").split("#", 1)[0].split("?", 1)[0]
+    while p.startswith("./"):
+        p = p[2:]
+    parts: list[str] = []
+    if file_dir and file_dir != ".":
+        parts = [x for x in file_dir.split("/") if x]
+    for seg in p.split("/"):
+        if seg == "..":
+            if parts:
+                parts.pop()
+        elif seg and seg != ".":
+            parts.append(seg)
+    return "/".join(parts)
+
+
+def rewrite_text(
+    text: str, slug: str, rel_paths: set[str], file_dir: str
+) -> tuple[str, int]:
     changes = 0
 
     def fix_path(raw: str) -> str:
         nonlocal changes
-        p = raw.replace("\\", "/")
-        while p.startswith("./"):
-            p = p[2:]
-        if p in rel_paths:
+        rel = normalize_relpath(file_dir, raw)
+        if rel in rel_paths:
             changes += 1
-            return f"/{slug}/{p}"
+            return f"/{slug}/{rel}"
         return raw
 
     def href_src_repl(m: re.Match) -> str:
@@ -84,8 +100,12 @@ def main() -> None:
                 continue
             if path.suffix.lower() not in {".html", ".css"} and path.name != "index.html":
                 continue
+            rel_file = path.relative_to(ldir).as_posix()
+            file_dir = str(Path(rel_file).parent.as_posix())
+            if file_dir == ".":
+                file_dir = ""
             text = path.read_text(encoding="utf-8", errors="replace")
-            new_text, n = rewrite_text(text, slug, rel_paths)
+            new_text, n = rewrite_text(text, slug, rel_paths, file_dir)
             if n:
                 total_changes += n
                 from _dedupe_lib import ROOT

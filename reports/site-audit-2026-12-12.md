@@ -6,13 +6,13 @@
 |----------|-------|
 | P0 | 0 |
 | P1 | 0 |
-| P2 | 0 |
+| P2 | 1 |
 | P3 | 0 |
-| **Total** | **0** |
+| **Total** | **1** |
 
 ### Stats
 
-- `asset_missing`: 0
+- `asset_missing`: 1
 - `internal_page_404`: 0
 - `sitemap_404`: 0
 - `sitemap_locs`: 186
@@ -25,10 +25,10 @@
 - `fr_exists`: True
 - `it_exists`: True
 
-### Resolution
+### Fix options
 
-- Applied **option A**: synced `es/` / `fr/` / `it/` game pages, localized FAQ / about copy, added hub Quick Access + ItemList entries, rebuilt `sitemap.xml`.
-- Post-fix audit: **P0–P3 = 0**.
+- **A (recommended):** Sync es/fr/it game pages via `sync-locales` + FAQ localization, rebuild sitemap.
+- **B:** Narrow hreflang/sitemap to en+ja; point ES/FR/IT guide links at EN (or JA).
 
 ## P0 (0)
 
@@ -38,9 +38,11 @@ _None._
 
 _None._
 
-## P2 (0)
+## P2 (1)
 
-_None._
+### asset-missing (1)
+
+- Missing asset https://2048hub.com/ja/parity/images/screenshot.png (`ja/parity/index.html`)
 
 ## P3 (0)
 

@@ -27,6 +27,16 @@ CSS_URL = re.compile(r"""url\(\s*(?P<q>["']?)(?P<path>[^"')]+)(?P=q)\s*\)""", re
 SKIP_SCHEMES = ("http://", "https://", "//", "mailto:", "javascript:", "data:", "#")
 
 
+def page_url_for(prefix: str, relpath: str) -> str:
+    """Directory URL used to resolve relative src/href/url() in this file."""
+    parts = relpath.replace("\\", "/").split("/")
+    if parts and "." in parts[-1]:
+        parts = parts[:-1]
+    tail = "/".join(p for p in parts if p)
+    base = prefix.rstrip("/")
+    return f"{base}/{tail}/" if tail else f"{base}/"
+
+
 def iter_scan_files(
     slugs: list[str] | None,
     locales: bool,
@@ -41,11 +51,11 @@ def iter_scan_files(
         for p in (ROOT / slug).rglob("*.html"):
             if p.is_file():
                 rel = p.relative_to(ROOT / slug).as_posix()
-                out.append((p, f"/{slug}/{rel}"))
+                out.append((p, page_url_for(f"/{slug}", rel)))
         for p in (ROOT / slug).rglob("*.css"):
             if p.is_file():
                 rel = p.relative_to(ROOT / slug).as_posix()
-                out.append((p, f"/{slug}/"))
+                out.append((p, page_url_for(f"/{slug}", rel)))
         if locales:
             for loc in LOCALES:
                 ldir = locale_game_path(loc, slug)
@@ -57,7 +67,11 @@ def iter_scan_files(
                 for p in ldir.rglob("*.html"):
                     if p.is_file() and p != idx:
                         rel = p.relative_to(ldir).as_posix()
-                        out.append((p, f"/{loc}/{slug}/{rel}"))
+                        out.append((p, page_url_for(f"/{loc}/{slug}", rel)))
+                for p in ldir.rglob("*.css"):
+                    if p.is_file():
+                        rel = p.relative_to(ldir).as_posix()
+                        out.append((p, page_url_for(f"/{loc}/{slug}", rel)))
     # Hub + guides
     for extra in (ROOT / "index.html", ROOT / "guides" / "index.html"):
         if extra.is_file():
@@ -131,7 +145,7 @@ def main() -> None:
         except OSError:
             continue
         for raw in extract_urls(text, page_path):
-            path = raw.split("?", 1)[0]
+            path = raw.split("?", 1)[0].split("#", 1)[0]
             if not path or path in seen:
                 continue
             seen.add(path)

@@ -1,4 +1,4 @@
-@import url(fonts/clear-sans.css);
+@import url(/2048-cupcakes/style/fonts/clear-sans.css);
 /* $tile-gold-glow-color: lighten($tile-gold-color, 15%); */
 html, body {
   margin: 0;
