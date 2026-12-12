@@ -33,6 +33,35 @@
         return node.innerHTML;
     }
 
+    /* Construct appends canvas after .game-about; keep the game above the FAQ. */
+    function keepCanvasBeforeAbout() {
+        var about = document.querySelector('.game-about');
+        if (!about || !about.parentNode) return;
+
+        function relocate(node) {
+            if (!node || node.tagName !== 'CANVAS') return;
+            if (node.parentNode !== about.parentNode) return;
+            if (about.compareDocumentPosition(node) & Node.DOCUMENT_POSITION_FOLLOWING) {
+                about.parentNode.insertBefore(node, about);
+            }
+        }
+
+        var kids = about.parentNode.childNodes;
+        for (var i = 0; i < kids.length; i++) {
+            relocate(kids[i]);
+        }
+
+        var observer = new MutationObserver(function (mutations) {
+            for (var m = 0; m < mutations.length; m++) {
+                var added = mutations[m].addedNodes;
+                for (var n = 0; n < added.length; n++) {
+                    relocate(added[n]);
+                }
+            }
+        });
+        observer.observe(about.parentNode, { childList: true });
+    }
+
     function init() {
         if (document.getElementById('hub-bar')) return;
 
@@ -41,6 +70,8 @@
         if (layout !== 'fixed') {
             document.documentElement.classList.add('hub-bar-active');
         }
+
+        keepCanvasBeforeAbout();
 
         var bar = document.createElement('header');
         bar.id = 'hub-bar';
