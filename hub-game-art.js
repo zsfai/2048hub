@@ -33,7 +33,7 @@
         'captaincallisto': '/hub-icons/callisto.svg',
         'chromedino': '/hub-icons/dino.svg',
         'geometrydash': '/hub-icons/geometry.svg',
-        'pacman-3d': '/pacman-3d/pacman.png',
+        'pacman-3d': '/hub-icons/pacman.svg',
         'volley-random-unblocked': '/hub-icons/volley.svg',
         'basket-random-unblocked': '/hub-icons/basket.svg',
         'basketball-legends-unblocked': '/hub-icons/legends.svg',
