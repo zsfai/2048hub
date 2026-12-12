@@ -2,122 +2,122 @@
 const games = [
     {
         id: 'classic-2048',
-        title: 'Classic 2048',
-        description: 'Original 2048 game, simple and easy to learn for beginners',
+        title: 'クラシック 2048',
+        description: '初心者にもやさしい、オリジナルの2048パズル',
         mark: '2',
-        url: 'https://2048hub.com/classic-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/classic-2048/',
         iframe: true
     },
     {
         id: '2048-cupcakes',
-        title: '2048 Cupcakes',
-        description: 'Classic 2048 game with adorable cupcake theme, perfect for all ages',
+        title: '2048 カップケーキ',
+        description: 'かわいいカップケーキテーマの2048',
         mark: 'C',
-        url: 'https://2048hub.com/2048-cupcakes/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/2048-cupcakes/',
         iframe: true
     },
     {
         id: '2048-cupcakes-christmas',
-        title: '2048 Cupcakes Christmas',
-        description: '2048 Cupcakes Christmas game with Christmas theme, perfect for all ages',
+        title: '2048 クリスマスカップケーキ',
+        description: 'クリスマステーマのカップケーキ2048',
         mark: 'X',
-        url: 'https://2048hub.com/2048cupcakes-christmas/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/2048cupcakes-christmas/',
         iframe: true
     },
     {
         id: '2048-minecraft',
-        title: '2048 Minecraft',
-        description: 'Combine Minecraft blocks in this themed 2048 game to reach 2048',
+        title: '2048 マインクラフト',
+        description: 'マインクラフトブロックを合体させて2048を目指す',
         mark: 'M',
-        url: 'https://2048hub.com/2048-minecraft/',
+        url: 'https://2048hub.com/ja/2048-minecraft/',
         iframe: true
     },
     {
         id: 'taylor-swift-2048',
         title: 'Taylor Swift 2048',
-        description: 'Taylor Swift 2048 game with Taylor Swift theme, perfect for all ages',
+        description: 'Taylor Swiftテーマの2048',
         mark: 'T',
-        url: 'https://2048hub.com/taylor-swift-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/taylor-swift-2048/',
         iframe: true
     },
     {
         id: 'doge-2048',
         title: 'Doge 2048',
-        description: 'Doge 2048 game with Doge meme tiles, perfect for all ages',
+        description: 'ドージミームタイルの2048',
         mark: 'D',
-        url: 'https://2048hub.com/doge-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/doge-2048/',
         iframe: true
     },
     {
         id: '2048-cats',
-        title: '2048 Cats',
-        description: 'Merge cats by nobility from alley kitten to Royal Cat',
+        title: '2048 キャッツ',
+        description: '尊い猫を合体させて王室の猫を目指す2048',
         mark: 'A',
-        url: 'https://2048hub.com/2048-cats/',
+        url: 'https://2048hub.com/ja/2048-cats/',
         iframe: true
     },
     {
         id: 'flappy-2048',
         title: 'Flappy 2048',
-        description: 'Flappy Bird meets 2048—fly through pipes while merging numbered tiles',
+        description: 'Flappy Bird × 2048。パイプをくぐりながらタイルを合体',
         mark: 'Y',
-        url: 'https://2048hub.com/flappy-2048/',
+        url: 'https://2048hub.com/ja/flappy-2048/',
         iframe: true
     },
     {
         id: '2048-princess',
-        title: '2048 Princess',
-        description: 'Merge tiles to reveal Disney princesses in a rose pink theme',
+        title: '2048 プリンセス',
+        description: 'ローズピンクテーマでプリンセスを集める2048',
         mark: 'P',
-        url: 'https://2048hub.com/2048-princess/',
+        url: 'https://2048hub.com/ja/2048-princess/',
         iframe: true
     },
     {
         id: 'hex-2048',
-        title: 'Hex 2048',
-        description: 'Hexagonal grid 2048 variant with more strategic gameplay',
+        title: 'ヘックス 2048',
+        description: '六角形グリッドの戦略的2048',
         mark: 'H',
-        url: 'https://2048hub.com/hex-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/hex-2048/',
         iframe: true
     },
     {
         id: '2048-remastered',
-        title: '2048 Remastered',
-        description: '2048 Remastered game with 2048 theme, perfect for all ages',
+        title: '2048 リマスター',
+        description: '高品質グラフィックの2048',
         mark: 'R',
-        url: 'https://2048hub.com/2048-remastered/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/2048-remastered/',
         iframe: true
     },
     {
         id: 'card-2048',
-        title: 'Card 2048',
-        description: 'Card 2048 game with card numbers, perfect for all ages',
+        title: 'カード 2048',
+        description: 'トランプの数字で遊ぶ2048',
         mark: 'K',
-        url: 'https://2048hub.com/card-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/card-2048/',
         iframe: true
     },
     {
         id: 'couch-2048',
-        title: 'Couch 2048',
-        description: 'Couch 2048 game with couch theme, perfect for all ages',
+        title: 'カウチ 2048',
+        description: 'リラックスできる2048',
         mark: 'U',
-        url: 'https://2048hub.com/couch-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/couch-2048/',
         iframe: true
     },
     {
         id: '2048-byd-cars',
-        title: '2048 BYD Cars',
-        description: 'Merge BYD cars to Yangwang U9X — the 503 km/h record hypercar tile',
+        title: '2048 BYD カーズ',
+        description: 'BYD車を合体させて仰望U9Xを目指す',
         mark: 'B',
-        url: 'https://2048hub.com/byd-cars/', // Replace with actual game URL
+        url: 'https://2048hub.com/ja/byd-cars/',
         iframe: true
     },
     {
         id: 'flower-field',
-        title: '2048 Flower Field',
-        description: 'Merge seeds into blooms and collect gentle flower messages',
+        title: '2048 花野',
+        description: 'タネを合体させ、花言葉を集めながら癒しの庭を育てる',
         mark: 'F',
-        url: 'https://2048hub.com/flower-field/',
+        url: 'https://2048hub.com/ja/flower-field/',
         iframe: true
     }
 ];

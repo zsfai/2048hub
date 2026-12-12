@@ -1,0 +1,44 @@
+{
+  "name": "2048 Hub - 無料オンライン2048ゲーム",
+  "short_name": "2048 Hub",
+  "description": "2048ゲームを無料でオンラインプレイ。カップケーキ版、ヘックス版など人気バリアントをブラウザですぐに遊べます。",
+  "start_url": "/ja/",
+  "display": "standalone",
+  "background_color": "#faf8ef",
+  "theme_color": "#8b5cf6",
+  "orientation": "portrait-primary",
+  "scope": "/ja/",
+  "lang": "ja",
+  "categories": ["games", "entertainment", "puzzle"],
+  "icons": [
+    {
+      "src": "/meta/apple-touch-icon.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/meta/apple-touch-icon.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "2048 Hub スクリーンショット"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "2048 Hub で遊ぶ",
+      "short_name": "プレイ",
+      "description": "2048 Hub のゲームを始める",
+      "url": "/ja/",
+      "icons": [
+        {
+          "src": "/meta/apple-touch-icon.png",
+          "sizes": "200x200"
+        }
+      ]
+    }
+  ]
+}

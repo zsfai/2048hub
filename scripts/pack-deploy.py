@@ -17,12 +17,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUT = ROOT.parent / "2048hub-deploy.zip"
 
-# Top-level / any-depth directory names to skip entirely
+# Top-level / any-depth directory names to skip entirely.
+# Do NOT put "scripts" here — Construct games ship runtime under */scripts/
+# (main.js, c3runtime.js, …). Only the repo tooling folder is skipped below.
 SKIP_DIRS = {
     ".git",
     ".cursor",
     "node_modules",
-    "scripts",
     "__pycache__",
     ".vscode",
     ".idea",
@@ -79,6 +80,9 @@ LOCALE_SECTIONS = frozenset({"guides", "parity"})
 
 def should_skip(rel: Path) -> bool:
     parts = rel.parts
+    # Repo packaging / i18n tooling only (never Construct game */scripts/)
+    if parts and parts[0] == "scripts":
+        return True
     if any(p in SKIP_DIRS for p in parts):
         return True
     posix = rel.as_posix()
