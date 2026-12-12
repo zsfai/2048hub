@@ -187,7 +187,7 @@ GameManager.prototype.move = function (direction) {
     this.addRandomTile();
 
     if (!this.movesAvailable()) {
-      this.over = true; // Runde vorbei!
+      this.over = true; // Spiel vorbei!
     }
 
     this.actuate();

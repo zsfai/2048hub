@@ -130,7 +130,7 @@ HTMLActuator.prototype.updateBestScore = function (bestScore) {
 
 HTMLActuator.prototype.message = function (won) {
   var type    = won ? "game-won" : "game-over";
-  var message = won ? "승리!" : "게임 오버!";
+  var message = won ? "승리!" : "게임 종료!";
 
   if (typeof ga !== "undefined") {
     ga("send", "event", "game", "end", type, this.score);

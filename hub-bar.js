@@ -27,6 +27,9 @@
         title = document.title.replace(/\s*\|\s*2048\s*Hub\s*$/i, '').trim();
     }
 
+    var hubHome = script.getAttribute('data-hub-home') || 'https://2048hub.com/';
+    var backAria = script.getAttribute('data-hub-back-aria') || 'Back to 2048 Hub';
+
     function escapeHtml(text) {
         var node = document.createElement('span');
         node.textContent = text;
@@ -78,7 +81,7 @@
         bar.className = 'hub-bar';
         bar.innerHTML =
             '<div class="hub-bar-inner">' +
-                '<a href="https://2048hub.com/" class="hub-bar-logo" aria-label="Back to 2048 Hub">' +
+                '<a href="' + hubHome + '" class="hub-bar-logo" aria-label="' + escapeHtml(backAria) + '">' +
                     '<span class="hub-bar-logo-num">2048</span><span class="hub-bar-logo-text">Hub</span>' +
                 '</a>' +
                 (title ? '<span class="hub-bar-divider"></span><span class="hub-bar-title">' + escapeHtml(title) + '</span>' : '') +

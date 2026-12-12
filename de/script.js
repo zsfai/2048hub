@@ -11,7 +11,7 @@ const games = [
     {
         id: 'flower-field',
         title: '2048 Flower Field',
-        description: 'Merge seeds into blooms and collect gentle flower messages',
+        description: 'Samen zu Blüten verbinden und sanfte Nachrichten sammeln',
         mark: 'F',
         url: 'https://2048hub.com/de/flower-field/',
         iframe: true,
@@ -87,7 +87,7 @@ const games = [
     {
         id: '2048-byd-cars',
         title: '2048 BYD Cars',
-        description: 'Merge BYD cars to Yangwang U9X — the 503 km/h record hypercar tile',
+        description: 'BYD-Autos bis Yangwang U9X — Stein des 503-km/h-Rekord-Hypercars',
         mark: 'B',
         url: 'https://2048hub.com/de/byd-cars/', // Replace with actual game URL
         iframe: true
@@ -144,7 +144,9 @@ document.addEventListener('DOMContentLoaded', function() {
     guideContent = document.getElementById('guideContent');
     
     renderGameList();
-    renderHubGuides(document.getElementById('guideArticlesList'));
+    if (typeof renderHubGuides === 'function') {
+        renderHubGuides(document.getElementById('guideArticlesList'));
+    }
     setupEventListeners();
     setupSidebarCollapse();
     setupKeyboardNavigation();
@@ -259,11 +261,14 @@ function setupQuickGameLinks() {
     const gameLinkItems = document.querySelectorAll('.game-link-item');
     gameLinkItems.forEach(link => {
         link.addEventListener('click', function(e) {
-            e.preventDefault();
             const gameId = this.dataset.gameId;
-            if (gameId) {
+            if (gameId && games.some(function (g) { return g.id === gameId; })) {
+                e.preventDefault();
                 selectGame(gameId);
-            } else {
+                return;
+            }
+            if (this.href) {
+                e.preventDefault();
                 location.href = this.href;
             }
         });
@@ -548,7 +553,7 @@ function addGame(gameData) {
     // Add default values
     const newGame = {
         mark: gameData.mark || gameData.icon || '·',
-        description: gameData.description || 'An interesting 2048 game',
+        description: gameData.description || 'Ein interessantes 2048-Spiel',
         iframe: gameData.iframe !== false, // Default to true
         ...gameData
     };

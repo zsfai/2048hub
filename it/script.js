@@ -144,7 +144,9 @@ document.addEventListener('DOMContentLoaded', function() {
     guideContent = document.getElementById('guideContent');
     
     renderGameList();
-    renderHubGuides(document.getElementById('guideArticlesList'));
+    if (typeof renderHubGuides === 'function') {
+        renderHubGuides(document.getElementById('guideArticlesList'));
+    }
     setupEventListeners();
     setupSidebarCollapse();
     setupKeyboardNavigation();
@@ -259,11 +261,14 @@ function setupQuickGameLinks() {
     const gameLinkItems = document.querySelectorAll('.game-link-item');
     gameLinkItems.forEach(link => {
         link.addEventListener('click', function(e) {
-            e.preventDefault();
             const gameId = this.dataset.gameId;
-            if (gameId) {
+            if (gameId && games.some(function (g) { return g.id === gameId; })) {
+                e.preventDefault();
                 selectGame(gameId);
-            } else {
+                return;
+            }
+            if (this.href) {
+                e.preventDefault();
                 location.href = this.href;
             }
         });

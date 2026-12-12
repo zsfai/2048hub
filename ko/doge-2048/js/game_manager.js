@@ -167,7 +167,7 @@ GameManager.prototype.move = function (direction) {
     this.addRandomTile();
 
     if (!this.movesAvailable()) {
-      this.over = true; // 게임 오버!
+      this.over = true; // 게임 종료!
     }
 
     this.actuate();

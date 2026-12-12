@@ -276,6 +276,13 @@ def build_index(locale: str) -> None:
     html = html.replace('href="https://2048hub.com/" class="mobile-logo-link"', f'href="{SITE}{m["path"]}" class="mobile-logo-link"')
     html = html.replace('href="https://2048hub.com/" class="sidebar-header"', f'href="{SITE}{m["path"]}" class="sidebar-header"')
     html = inject_lang_nav(html, locale, m["aria"])
+    for shared in (
+        "hub-analytics-config.js",
+        "hub-analytics.js",
+        "guides-config.js",
+        "hub-game-art.js",
+    ):
+        html = html.replace(f'src="{shared}"', f'src="../{shared}"')
     html = html.replace("<p class=\"tagline\">Play 2048 Games Online</p>", f"<p class=\"tagline\">{m['tagline']}</p>")
     html = html.replace("<h3 class=\"menu-title\">Choose Game</h3>", f"<h3 class=\"menu-title\">{m['menu']}</h3>")
     html = html.replace('id="backBtn">Home</button>', f'id="backBtn">{m["home"]}</button>')
@@ -355,6 +362,15 @@ def build_index(locale: str) -> None:
     if m.get("list_puzzles"):
         html = html.replace("2048 and number puzzles on 2048 Hub", m["list_puzzles"])
         html = html.replace("Other arcade games on 2048 Hub", m["list_arcade"])
+    if m.get("guides_label"):
+        html = html.replace('<span class="hub-guides-label">Guides:</span>', f'<span class="hub-guides-label">{m["guides_label"]}</span>')
+        html = html.replace('aria-label="Guides"', f'aria-label="{m["guides_aria"]}"')
+    if m.get("new_badge"):
+        html = html.replace('<span class="new-badge">NEW</span>', f'<span class="new-badge">{m["new_badge"]}</span>')
+    if m.get("group_puzzles"):
+        html = html.replace('<h4 class="game-group-label">Puzzles</h4>', f'<h4 class="game-group-label">{m["group_puzzles"]}</h4>')
+        html = html.replace('<h4 class="game-group-label">Arcade</h4>', f'<h4 class="game-group-label">{m["group_arcade"]}</h4>')
+        html = html.replace('<h4 class="game-group-label">Education</h4>', f'<h4 class="game-group-label">{m["group_education"]}</h4>')
     html = apply_hub_guide(html, locale)
     html = keep_english_game_urls(html, locale)
     (ROOT / locale / "index.html").write_text(html, encoding="utf-8")

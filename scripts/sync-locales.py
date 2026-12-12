@@ -1144,11 +1144,30 @@ def patch_index_meta(html: str, slug: str, locale: str) -> str:
     return html
 
 
-def inject_hub_bar(html: str, title: str) -> str:
+def inject_hub_bar(html: str, title: str, locale: str = "en") -> str:
+    hub_home = f"{SITE}/"
+    hub_aria = "Back to 2048 Hub"
+    try:
+        from locale_wave2 import HUB_META, LOCALES
+
+        if locale in LOCALES:
+            m = HUB_META[locale]
+            hub_home = f"{SITE}/{locale}/"
+            hub_aria = m.get("hub_bar_aria", hub_aria)
+    except ImportError:
+        pass
+    extra = f' data-hub-home="{hub_home}" data-hub-back-aria="{hub_aria}"'
     if "hub-bar.js" in html:
         html = html.replace("../../../hub-bar.js", "../../hub-bar.js")
+        if "data-hub-home=" not in html:
+            html = re.sub(
+                r'(<script[^>]*src="[^"]*hub-bar\.js"[^>]*)>',
+                rf"\1{extra}>",
+                html,
+                count=1,
+            )
         return html
-    tag = f'<script src="../../hub-bar.js" data-hub-title="{title}" defer></script>\n'
+    tag = f'<script src="../../hub-bar.js" data-hub-title="{title}"{extra} defer></script>\n'
     if "</body>" in html:
         return html.replace("</body>", tag + "</body>", 1)
     return html
@@ -1282,7 +1301,7 @@ _RELATED = {
 
 
 def _short_faq_question(locale: str, question: str) -> str | None:
-    if re.match(r"^Is\b", question) or re.search(r"\bfree\b", question, re.I):
+    if re.match(r"^Is\b", question) or re.search(r"\b(free|download)\b", question, re.I):
         return _FAQ_FREE_Q[locale]
     if re.match(r"^(How|What|Does|Can)\b", question):
         return _FAQ_PLAY[locale]
@@ -1349,6 +1368,8 @@ def process_slug(slug: str, locale: str) -> None:
             continue
         if skip_js_rewrite and path.name == "game.js":
             continue
+        if path.name == "phaser.js":
+            continue
         try:
             text = path.read_text(encoding="utf-8")
         except (UnicodeDecodeError, OSError):
@@ -1361,9 +1382,15 @@ def process_slug(slug: str, locale: str) -> None:
         )
         if path.name == "index.html":
             text = patch_game_html(text, locale, slug)
+            try:
+                from locale_wave2_shells import apply_wave2_game_shell
+
+                text = apply_wave2_game_shell(text, locale, slug)
+            except ImportError:
+                pass
             text = patch_index_meta(text, slug, locale)
             text = localize_short_faq(text, locale)
-            text = inject_hub_bar(text, title)
+            text = inject_hub_bar(text, title, locale)
             path.write_text(text, encoding="utf-8")
             continue
         if path.name == "localization.js":

@@ -87,7 +87,7 @@ String.toLocaleString({
     "%keep-playing-button"  : "계속하기",
     "%retry-button"         : "다시 시도",
     "%game-won"             : "승리!",
-    "%game-over"            : "게임 오버!",
+    "%game-over"            : "게임 종료!",
     "%game-explanation"     : "<strong class=\"important\">플레이 방법:</strong> <strong>방향키</strong>로 타일을 움직이세요. 같은 타일 둘이 닿으면 <strong>하나로 합쳐집니다!</strong>",
     "%disclaimer"           : "<strong class=\"important\">Note:</strong> This site <a href=\"http://git.io/cupcakes\">git.io/cupcakes</a> is a spin-off of the official version of <a href=\"http://git.io/2048\">2048</a> created by <a href=\"http://gabrielecirulli.com\" target=\"_blank\">Gabriele Cirulli</a>.",
     "%credits"              : "Cupcakes images by <a href=\"http://www.georgetowncupcake.com/\" title=\"Georgetown Cupcake | DC Cupcakes | About\">Georgetown Cupcake</a>.",

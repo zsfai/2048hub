@@ -87,7 +87,7 @@ String.toLocaleString({
     "%keep-playing-button"  : "Weiter",
     "%retry-button"         : "Nochmal",
     "%game-won"             : "Gewonnen!",
-    "%game-over"            : "Runde vorbei!",
+    "%game-over"            : "Spiel vorbei!",
     "%game-explanation"     : "<strong class=\"important\">Anleitung:</strong> Bewege die Steine mit den <strong>Pfeiltasten</strong>. Zwei gleiche Steine <strong>verschmelzen</strong> bei Kontakt!",
     "%disclaimer"           : "<strong class=\"important\">Note:</strong> This site <a href=\"http://git.io/cupcakes\">git.io/cupcakes</a> is a spin-off of the official version of <a href=\"http://git.io/2048\">2048</a> created by <a href=\"http://gabrielecirulli.com\" target=\"_blank\">Gabriele Cirulli</a>.",
     "%credits"              : "Cupcakes images by <a href=\"http://www.georgetowncupcake.com/\" title=\"Georgetown Cupcake | DC Cupcakes | About\">Georgetown Cupcake</a>.",

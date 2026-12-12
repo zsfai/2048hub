@@ -11,7 +11,7 @@ const games = [
     {
         id: 'flower-field',
         title: '2048 Flower Field',
-        description: 'Merge seeds into blooms and collect gentle flower messages',
+        description: 'Tohumları çiçeğe birleştir, kısa notlar topla',
         mark: 'F',
         url: 'https://2048hub.com/tr/flower-field/',
         iframe: true,
@@ -35,8 +35,8 @@ const games = [
     },
     {
         id: '2048-cupcakes-christmas',
-        title: '2048 Cupcakes Yılbaşı',
-        description: 'Yılbaşı cupcake temalı 2048',
+        title: '2048 Cupcakes Noel',
+        description: 'Noel cupcake temalı 2048',
         mark: 'X',
         url: 'https://2048hub.com/tr/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
@@ -87,7 +87,7 @@ const games = [
     {
         id: '2048-byd-cars',
         title: '2048 BYD Cars',
-        description: 'Merge BYD cars to Yangwang U9X — the 503 km/h record hypercar tile',
+        description: 'BYD arabalarını 503 km/s rekorlu U9X taşına birleştir',
         mark: 'B',
         url: 'https://2048hub.com/tr/byd-cars/', // Replace with actual game URL
         iframe: true
@@ -144,7 +144,9 @@ document.addEventListener('DOMContentLoaded', function() {
     guideContent = document.getElementById('guideContent');
     
     renderGameList();
-    renderHubGuides(document.getElementById('guideArticlesList'));
+    if (typeof renderHubGuides === 'function') {
+        renderHubGuides(document.getElementById('guideArticlesList'));
+    }
     setupEventListeners();
     setupSidebarCollapse();
     setupKeyboardNavigation();
@@ -259,11 +261,14 @@ function setupQuickGameLinks() {
     const gameLinkItems = document.querySelectorAll('.game-link-item');
     gameLinkItems.forEach(link => {
         link.addEventListener('click', function(e) {
-            e.preventDefault();
             const gameId = this.dataset.gameId;
-            if (gameId) {
+            if (gameId && games.some(function (g) { return g.id === gameId; })) {
+                e.preventDefault();
                 selectGame(gameId);
-            } else {
+                return;
+            }
+            if (this.href) {
+                e.preventDefault();
                 location.href = this.href;
             }
         });
@@ -548,7 +553,7 @@ function addGame(gameData) {
     // Add default values
     const newGame = {
         mark: gameData.mark || gameData.icon || '·',
-        description: gameData.description || 'An interesting 2048 game',
+        description: gameData.description || 'İlginç bir 2048 oyunu',
         iframe: gameData.iframe !== false, // Default to true
         ...gameData
     };

@@ -82,7 +82,7 @@ String.toLocaleString({
     '%p8192'                : 'Rainbow'
   },
 "tr": {
-    "%game-intro"           : "<strong>Cupcake</strong>leri birleştir!",
+    "%game-intro"           : "<strong>Cupcake'leri</strong> birleştir!",
     "%restart-button"       : "Yeni oyun",
     "%keep-playing-button"  : "Devam et",
     "%retry-button"         : "Yeniden dene",

@@ -4,7 +4,7 @@
 * {
   color:#ccc;
   font-family:Arial;
-  font-size:3vh;
+  font-size:clamp(13px, 1.65vh, 16px);
 }
 
 html {
@@ -45,7 +45,7 @@ a:hover {
 /* Begin IDs */
 
 #title {
-  font-size:6vh;
+  font-size:clamp(26px, 3.2vh, 36px);
   margin-top:-1vh;
 }
 
@@ -61,7 +61,7 @@ a:hover {
 }
 
 #level {
-  font-size:3.5vh;
+  font-size:clamp(15px, 2vh, 20px);
 }
 
 #loader {
@@ -114,7 +114,7 @@ a:hover {
 
 #overlay {
   position:relative;
-  min-height:65vh;
+  min-height:30vh;
 /*  width:351px;
   padding:15px; */
   margin:0 auto;
@@ -125,9 +125,9 @@ a:hover {
 
 #overlay h1 {
   color:#bbb;
-  padding:3vh;
+  padding:1.2vh 2vh 0.4vh;
   font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
-  font-size:5vh;
+  font-size:clamp(20px, 2.5vh, 28px);
 }
 
 #overlay #holder {
@@ -139,6 +139,7 @@ a:hover {
 
 #overlay p {
   padding:10px;
+  font-size:clamp(16px, 2vh, 18px);
   color:#ddd;
   font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
 }
@@ -165,12 +166,12 @@ a:hover {
 	display:inline-block;
 	color:#ffffff;
 	font-family:Arial;
-	font-size:3vh;
+	font-size:clamp(14px, 1.6vh, 16px);
 	font-weight:bold;
 	font-style:normal;
-	height:10vh;
+	height:clamp(40px, 5.5vh, 48px);
   min-width:26vh;
-	line-height:2.4vh;
+	line-height:clamp(40px, 5.5vh, 48px);
 	text-decoration:none;
 	text-align:center;
 	text-shadow:1px 1px 0px #2e4d6b;
@@ -187,7 +188,7 @@ a:hover {
 
 #overlay #content {
   color:#ddd;
-  font-size:4vh;
+  font-size:clamp(15px, 1.9vh, 18px);
   font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
 }
 /* End IDs */
@@ -195,7 +196,7 @@ a:hover {
 /* Begin Classes */
 .cell {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  font-size:6.6vh;
+  font-size:clamp(20px, 4.2vh, 32px);
   color:#555;
   width:20vh; /* Not 120px because otherwise cells are different widths */
   height:20vh;
@@ -208,7 +209,7 @@ a:hover {
 .selected {
   /*background-color:#444;*/
   box-sizing:border-box;
-  font-size:6.8vh;
+  font-size:clamp(22px, 4.4vh, 34px);
   font-weight:bold;
   color:#fff;
 }
@@ -267,4 +268,12 @@ a:hover {
   -webkit-box-shadow: inset 0 0 10px #227687;
   box-shadow: inset 0 0 10px #227687;
   display:none;
+}
+
+.game-about,
+.game-about * {
+  color:#333;
+}
+.game-about p {
+  font-size:0.95rem;
 }
