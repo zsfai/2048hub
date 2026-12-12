@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""Build a production zip with only site-essential files for 2048hub."""
+"""Build a production zip with only site-essential files for 2048hub.
+
+Prefer the fixed entry point (manual releases):
+
+  python scripts/pack-release.py
+  pack.bat
+
+Low-level flags: --slim (default), --full, --fast, [output.zip]
+"""
 from __future__ import annotations
 
 import fnmatch
@@ -64,6 +72,10 @@ SKIP_GLOBS = (
 # Never bundle previous deploy archives (zip-in-zip balloons to tens of GB).
 SKIP_DEPLOY_ZIP_NAMES = frozenset({"2048hub-deploy.zip"})
 
+# Folder locales: keep hub HTML + per-locale game index.html only (assets at site root).
+FOLDER_LOCALES = frozenset({"ja", "es", "fr", "it", "pt", "de", "tr", "ko"})
+LOCALE_SECTIONS = frozenset({"guides", "parity"})
+
 
 def should_skip(rel: Path) -> bool:
     parts = rel.parts
@@ -75,7 +87,9 @@ def should_skip(rel: Path) -> bool:
     name = rel.name
     if name in SKIP_NAMES:
         return True
-    if name in SKIP_DEPLOY_ZIP_NAMES or name.endswith("-deploy.zip"):
+    if name in SKIP_DEPLOY_ZIP_NAMES or name.startswith("2048hub-deploy") and name.endswith(
+        ".zip"
+    ):
         return True
     # keep game manifests; only skip root-level noise already covered
     lower = name.lower()
@@ -87,17 +101,31 @@ def should_skip(rel: Path) -> bool:
     return False
 
 
-def iter_files():
+def slim_skip_locale_blob(rel: Path) -> bool:
+    """Omit duplicate game assets under /{locale}/{slug}/ (typical ~90MB deploy)."""
+    parts = rel.parts
+    if not parts or parts[0] not in FOLDER_LOCALES:
+        return False
+    if parts[1] in LOCALE_SECTIONS:
+        return False
+    if len(parts) >= 3 and rel.name != "index.html":
+        return True
+    return False
+
+
+def iter_files(*, slim: bool = False):
     for path in ROOT.rglob("*"):
         if not path.is_file():
             continue
         rel = path.relative_to(ROOT)
         if should_skip(rel):
             continue
+        if slim and slim_skip_locale_blob(rel):
+            continue
         yield path, rel
 
 
-def pack(out: Path, *, fast: bool = False) -> tuple[int, int]:
+def pack(out: Path, *, fast: bool = False, slim: bool = False) -> tuple[int, int]:
     out = out.resolve()
     try:
         skip_out = out.relative_to(ROOT.resolve()).as_posix()
@@ -113,7 +141,7 @@ def pack(out: Path, *, fast: bool = False) -> tuple[int, int]:
         comp = zipfile.ZIP_DEFLATED
         kw = {"compresslevel": 6}
     with zipfile.ZipFile(out, "w", compression=comp, **kw) as zf:
-        for path, rel in sorted(iter_files(), key=lambda x: x[1].as_posix()):
+        for path, rel in sorted(iter_files(slim=slim), key=lambda x: x[1].as_posix()):
             if skip_out and rel.as_posix() == skip_out:
                 continue
             zf.write(path, rel.as_posix())
@@ -155,9 +183,17 @@ def main() -> None:
     argv = sys.argv[1:]
     check_dup = False
     fast = False
+    slim = False
+    if "--full" in argv:
+        argv = [a for a in argv if a != "--full"]
+    else:
+        slim = True
     if "--fast" in argv:
         fast = True
         argv = [a for a in argv if a != "--fast"]
+    if "--slim" in argv:
+        slim = True
+        argv = [a for a in argv if a != "--slim"]
     if "--check-duplicates" in argv:
         check_dup = True
         argv = [a for a in argv if a != "--check-duplicates"]
@@ -180,11 +216,16 @@ def main() -> None:
             )
         return
 
-    n, size = pack(out, fast=fast)
+    n, size = pack(out, fast=fast, slim=slim)
     mb = size / (1024 * 1024)
     print(f"Wrote {out}")
+    print(f"Mode: {'slim' if slim else 'full'}{' + fast (no compression)' if fast else ''}")
     print(f"Files: {n}")
     print(f"Size: {mb:.2f} MB")
+    if slim:
+        print(
+            "Slim: locale game folders include index.html only; JS/CSS/images ship once at site root."
+        )
 
 
 if __name__ == "__main__":
