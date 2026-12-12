@@ -38,22 +38,24 @@ These are the core of the site. Theme 2048 games use Classic merge rules unless 
 - [Kakuro](https://2048hub.com/kakuro/): Cross-sum puzzles. Fill runs so sums match without repeating 1–9.
 - [Schulte Grid](https://2048hub.com/schulte-grid/): Tap numbers in order on grids from 3×3 to 7×7.
 - [Parity](https://2048hub.com/parity/): Flip black-and-white tiles to hit each level’s target.
+- [Black Hole Square](https://2048hub.com/blackholesquare/): Clear the board in a space puzzle.
+
+## Education
 - [Astro Math](https://2048hub.com/astro-math/): Space-themed arithmetic practice in the browser.
 - [Astro Math modes](https://2048hub.com/astro-math/howto.html): How to play, levels, survival, and bonus mode pages.
 
 ## Other arcade
 Separate from the 2048 hub. Do not treat these as 2048 variants.
+- [xx142-b2.exe](https://2048hub.com/xx142-b2exe/): Timed hacking puzzle.
 - [Breakout](https://2048hub.com/breakout/): Brick breaker in the browser.
+- [Captain Callisto](https://2048hub.com/captaincallisto/): Space arcade: dodge obstacles.
 - [Chrome Dino](https://2048hub.com/chromedino/): Endless runner: jump cacti.
 - [Geometry Dash](https://2048hub.com/geometrydash/): Rhythm platformer.
 - [Pacman 3D](https://2048hub.com/pacman-3d/): 3D maze: eat dots and dodge ghosts.
-- [Captain Callisto](https://2048hub.com/captaincallisto/): Space arcade: dodge obstacles.
-- [Black Hole Square](https://2048hub.com/blackholesquare/): Clear the board in a space puzzle.
-- [xx142-b2.exe](https://2048hub.com/xx142-b2exe/): Timed hacking puzzle.
+- [Volley Random Unblocked](https://2048hub.com/volley-random-unblocked/): Physics volleyball. English only.
 - [Basket Random Unblocked](https://2048hub.com/basket-random-unblocked/): Physics basketball. English only.
 - [Basketball Legends Unblocked](https://2048hub.com/basketball-legends-unblocked/): Arcade basketball. English only.
 - [Boxing Random Unblocked](https://2048hub.com/boxing-random-unblocked/): Physics boxing. English only.
-- [Volley Random Unblocked](https://2048hub.com/volley-random-unblocked/): Physics volleyball. English only.
 - [Monkey Mart Unblocked](https://2048hub.com/monkey-mart/): Supermarket tycoon. English only.
 
 ## Guides
