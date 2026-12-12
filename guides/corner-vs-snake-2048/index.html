@@ -6,12 +6,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Corner vs Snake in 2048 | 2048 Hub</title>
-<meta name="description" content="Corner and snake are one system: park the max tile, then keep values decreasing along the edge so merges have a home.">
+<meta name="description" content="Corner keeps the max tile still. The snake is the descending edge that feeds it. Here is a bottom-right board and when each piece fails.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://2048hub.com/guides/corner-vs-snake-2048/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Corner vs Snake in 2048">
-<meta property="og:description" content="Corner and snake are one system: park the max tile, then keep values decreasing along the edge so merges have a home.">
+<meta property="og:description" content="Corner keeps the max tile still. The snake is the descending edge that feeds it. Here is a bottom-right board and when each piece fails.">
 <meta property="og:url" content="https://2048hub.com/guides/corner-vs-snake-2048/">
 <meta property="og:image" content="https://2048hub.com/og-image.png">
 <link rel="stylesheet" href="../_shared/article.css">
@@ -21,7 +21,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Corner vs Snake in 2048",
-  "description": "Corner and snake are one system: park the max tile, then keep values decreasing along the edge so merges have a home.",
+  "description": "Corner keeps the max tile still. The snake is the descending edge that feeds it. Here is a bottom-right board and when each piece fails.",
   "url": "https://2048hub.com/guides/corner-vs-snake-2048/",
   "inLanguage": "en",
   "author": {
@@ -44,8 +44,11 @@
 <nav class="site-nav"><a href="https://2048hub.com/">← 2048 Hub</a></nav>
 <article>
 <header class="article-header"><h1>Corner vs Snake in 2048</h1>
-<p class="deck">Corner and snake are one system: park the max tile, then keep values decreasing along the edge so merges have a home.</p></header>
-<section class="prose-section"><h2>Goal</h2><p>Players argue about corner versus snake as if they were rival strategies. On a 4×4 Classic board they are the same plan seen from two angles. The corner is where the largest tile stays. The snake is the descending chain that feeds it.</p></section><section class="prose-section"><h2>Steps</h2><p>Pick the setup before the first swipe and keep it for the whole run.</p><ul><li><strong>Choose the corner.</strong> Bottom-right (Down + Right) or bottom-left (Down + Left). Do not switch mid-game.</li><li><strong>Build the snake on that edge.</strong> Example for bottom-right: largest tile in the corner, then the next values stepping left along the bottom row.</li><li><strong>Check the move, not the merge.</strong> If a swipe merges a 16 but breaks the edge order, skip it.</li><li>Hex boards do not have this corner. Use the <a href="https://2048hub.com/guides/hex-2048-strategy-guide/">Hex 2048 guide</a> instead.</li></ul></section><section class="prose-section"><h2>Mistakes</h2><p>The usual failure is treating the snake as optional decoration.</p><ul><li>A max tile in the corner with random large tiles in the center. That is a corner without a snake, and it stalls.</li><li>A neat edge row whose largest tile is not in the corner. The next merge has nowhere stable to land.</li><li>Practice both pieces together on <a href="https://2048hub.com/classic-2048/">Classic 2048</a>.</li></ul></section>
+<p class="deck">Corner keeps the largest tile still. The snake is the descending edge that feeds it. They fail in different ways, and you need both.</p></header>
+<section class="prose-section"><h2>What each piece does</h2><p>On a 4×4 board these are not rival strategies. The corner is the cell you refuse to empty. The snake is the order of the row (or column) that touches that cell. The full walkthrough is in <a href="https://2048hub.com/guides/how-to-beat-2048/">How to Beat 2048</a>. This page is only the difference between the two pieces.</p><p>A corner without a snake looks safe until a 256 is stuck in the middle and cannot slide home. A neat row whose biggest tile is not in the corner looks organized until the next merge has nowhere stable to land.</p></section>
+<section class="prose-section"><h2>A bottom-right board</h2><p>Use Down and Right only. Read the bottom row from the right:</p><ul><li>Rightmost cell: the largest tile, for example 1024. It does not leave this cell.</li><li>Next cell to the left: about half, for example 512.</li><li>Then 256, then 128 or whatever you are still building.</li></ul><p>The row above can hold smaller working tiles. It should not reverse the order. A 512 sitting directly above the 1024, with nothing beside the corner to merge into, is the usual stall.</p><p>Bottom-left is the mirror: Down and Left, largest tile in the left corner, values stepping right along the bottom.</p></section>
+<section class="prose-section"><h2>Which move to refuse</h2><ul><li><strong>Refuse the merge that breaks the edge.</strong> Combining two 16s is not a win if it pulls the 512 off the bottom row.</li><li><strong>Refuse Up</strong> (or whichever direction pulls the anchor out) unless the board is one move from locking and that swipe is the only legal one.</li><li><strong>Do not switch corners</strong> after the largest tile is 128 or higher. Rebuilding the edge costs more space than the bad spawn you were trying to dodge.</li></ul><p>After the 2048 tile exists, keep this same edge and rebuild the partner beside it. That continuation is <a href="https://2048hub.com/guides/how-to-reach-4096-8192/">How to Reach 4096 and 8192</a>.</p></section>
+<section class="prose-section"><h2>When this layout does not apply</h2><p>Hex 2048 has no 4×4 corner. Couch 2048 is drag-and-stack, not four swipes. Use the <a href="https://2048hub.com/guides/hex-2048-strategy-guide/">Hex 2048 guide</a> or the <a href="https://2048hub.com/guides/couch-2048-guide/">Couch 2048 guide</a> instead. Practice the 4×4 layout on <a href="https://2048hub.com/classic-2048/">Classic 2048</a>.</p></section>
 <footer class="article-footer"><p><a href="https://2048hub.com/guides/">All guides</a> · <a href="https://2048hub.com/classic-2048/">Classic 2048</a></p></footer>
 </article>
 </body>
