@@ -19,7 +19,7 @@
         '2048-minecraft': '/2048-minecraft/2048_files/images/128.gif',
         'couch-2048': '/couch-2048/favicon.svg',
         'card-2048': '/card-2048/icons/icon-512.png',
-        '2048-byd-cars': '/byd-cars/style/img/128.jpg',
+        '2048-byd-cars': '/byd-cars/style/img/8192.jpg',
         'flappy-2048': '/hub-icons/flappy.svg',
         'doge-2048': '/doge-2048/img/144/doge-sunglasses-114.gif',
         '2048-remastered': '/2048-remastered/icons/icon-512.png',

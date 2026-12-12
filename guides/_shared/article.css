@@ -1,5 +1,5 @@
 /* Shared styles for 2048 Hub guides */
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+@import url("/fonts/hub.css");
 
 :root {
   --bg: #eef1f4;
