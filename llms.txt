@@ -8,11 +8,15 @@
 - [2048 Hub (ES)](https://2048hub.com/es/): Spanish hub home
 - [2048 Hub (FR)](https://2048hub.com/fr/): French hub home
 - [2048 Hub (IT)](https://2048hub.com/it/): Italian hub home
+- [2048 Hub (PT)](https://2048hub.com/pt/): Brazilian Portuguese hub home
+- [2048 Hub (DE)](https://2048hub.com/de/): German hub home
+- [2048 Hub (TR)](https://2048hub.com/tr/): Turkish hub home
+- [2048 Hub (KO)](https://2048hub.com/ko/): Korean hub home
 
 ## About
 - [About 2048 Hub](https://2048hub.com/about/): What the site is and how to start
 - [Privacy](https://2048hub.com/privacy/): Analytics and local storage. English only.
-- [Guides index](https://2048hub.com/guides/): English strategy index. Locale hubs: /ja/guides/, /es/guides/, /fr/guides/, /it/guides/ (two long guides translated; shorter guides stay in English).
+- [Guides index](https://2048hub.com/guides/): English strategy index. Locale hubs: /ja/guides/, /es/guides/, /fr/guides/, /it/guides/, /pt/guides/, /de/guides/, /tr/guides/, /ko/guides/ (two long guides translated; shorter guides stay in English).
 
 ## 2048 and number puzzles
 These are the core of the site. Theme 2048 games use Classic merge rules unless the note says otherwise.
@@ -38,6 +42,7 @@ These are the core of the site. Theme 2048 games use Classic merge rules unless 
 - [Kakuro](https://2048hub.com/kakuro/): Cross-sum puzzles. Fill runs so sums match without repeating 1–9.
 - [Schulte Grid](https://2048hub.com/schulte-grid/): Tap numbers in order on grids from 3×3 to 7×7.
 - [Parity](https://2048hub.com/parity/): Flip black-and-white tiles to hit each level’s target.
+- [Parity level generator](https://2048hub.com/parity/generator/): Build a custom Parity level (grid size, moves, start pattern). Locale copies: /ja/parity/generator/, /es/parity/generator/, /fr/parity/generator/, /it/parity/generator/, /pt/parity/generator/, /de/parity/generator/, /tr/parity/generator/, /ko/parity/generator/.
 - [Black Hole Square](https://2048hub.com/blackholesquare/): Clear the board in a space puzzle.
 
 ## Education
@@ -59,9 +64,9 @@ Separate from the 2048 hub. Do not treat these as 2048 variants.
 - [Monkey Mart Unblocked](https://2048hub.com/monkey-mart/): Supermarket tycoon. English only.
 
 ## Guides
-Long-form strategy (English, Japanese, Spanish, French, Italian):
-- [How to Beat 2048](https://2048hub.com/guides/how-to-beat-2048/): Corner anchor, two directions, monotonic snake. JA/ES/FR/IT: /ja/guides/how-to-beat-2048/, /es/guides/how-to-beat-2048/, /fr/guides/how-to-beat-2048/, /it/guides/how-to-beat-2048/
-- [10 Best 2048 Variants in 2026](https://2048hub.com/guides/10-2048-variants-2026/): Separates rule changes, board changes, and theme reskins. Same locale paths under /ja/, /es/, /fr/, /it/.
+Long-form strategy (English, Japanese, Spanish, French, Italian, Brazilian Portuguese, German, Turkish, Korean):
+- [How to Beat 2048](https://2048hub.com/guides/how-to-beat-2048/): Corner anchor, two directions, monotonic snake. Same path under /ja/, /es/, /fr/, /it/, /pt/, /de/, /tr/, /ko/.
+- [10 Best 2048 Variants in 2026](https://2048hub.com/guides/10-2048-variants-2026/): Separates rule changes, board changes, and theme reskins. Same locale paths under /ja/, /es/, /fr/, /it/, /pt/, /de/, /tr/, /ko/.
 
 English-only shorter guides (do not treat locale stub URLs as translations):
 - [How to Reach 4096 and 8192](https://2048hub.com/guides/how-to-reach-4096-8192/): Keep the corner after 2048 and build the next pair on the edge.

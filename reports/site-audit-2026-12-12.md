@@ -15,7 +15,7 @@
 - `asset_missing`: 0
 - `internal_page_404`: 0
 - `sitemap_404`: 0
-- `sitemap_locs`: 318
+- `sitemap_locs`: 327
 
 ## Flower Field
 

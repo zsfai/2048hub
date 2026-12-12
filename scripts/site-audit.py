@@ -174,6 +174,14 @@ def collect_hub_html_files() -> list[Path]:
         p = ROOT / trust / "index.html"
         if p.is_file():
             files.append(p)
+    for folder in ("en", *LOCALES):
+        p = (
+            ROOT / "parity" / "generator" / "index.html"
+            if folder == "en"
+            else ROOT / folder / "parity" / "generator" / "index.html"
+        )
+        if p.is_file():
+            files.append(p)
     # dedupe
     seen: set[Path] = set()
     out: list[Path] = []
@@ -388,6 +396,35 @@ def run_audit() -> dict:
                     )
                 )
 
+    # --- Parity level generator (nested, not a top-level game slug) ---
+    gen_folder_urls = {
+        "en": f"{SITE}/parity/generator/",
+        **{loc: f"{SITE}/{loc}/parity/generator/" for loc in LOCALES},
+    }
+    gen_exp = hreflang_attr_urls(gen_folder_urls)
+    for folder in ("en", *LOCALES):
+        p = (
+            ROOT / "parity" / "generator" / "index.html"
+            if folder == "en"
+            else ROOT / folder / "parity" / "generator" / "index.html"
+        )
+        if not p.is_file():
+            issues.append(
+                issue("P1", "generator", f"Missing Parity generator page ({folder})")
+            )
+            continue
+        got = actual_hreflang(p)
+        for lang, url in gen_exp.items():
+            if got.get(lang) != url:
+                issues.append(
+                    issue(
+                        "P1",
+                        "hreflang-generator",
+                        f"generator hreflang {lang!r}: expected {url!r} got {got.get(lang)!r}",
+                        p.relative_to(ROOT).as_posix(),
+                    )
+                )
+
     # --- Hub home hreflang ---
     hub_exp = hreflang_attr_urls(HUB_HREFLANG_URLS)
     for path, _code in [
@@ -515,6 +552,12 @@ def run_audit() -> dict:
     for slug in EN_ONLY_GAMES:
         if (ROOT / slug / "index.html").is_file():
             expected_urls.add(f"{SITE}/{slug}/")
+    gen_urls = {
+        "en": f"{SITE}/parity/generator/",
+        **{loc: f"{SITE}/{loc}/parity/generator/" for loc in LOCALES},
+    }
+    if all(path_exists_for_url(url) for url in gen_urls.values()):
+        expected_urls.update(gen_urls.values())
     for trust in ("about", "privacy"):
         if (ROOT / trust / "index.html").is_file():
             expected_urls.add(f"{SITE}/{trust}/")

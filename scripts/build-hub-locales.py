@@ -378,14 +378,14 @@ def build_index(locale: str) -> None:
 
 def inject_lang_nav(html: str, active: str, aria: str) -> str:
     html = re.sub(
-        r'<nav class="lang-switch lang-switch--header[^"]*"[^>]*>.*?</nav>',
+        r'<nav class="lang-(?:switch lang-switch--header[^"]*|menu lang-menu--header)"[^>]*>.*?</nav>',
         lang_nav(active, aria=aria),
         html,
         count=1,
         flags=re.DOTALL,
     )
     html = re.sub(
-        r'<nav class="lang-switch lang-switch--sidebar[^"]*"[^>]*>.*?</nav>',
+        r'<nav class="lang-(?:switch lang-switch--sidebar[^"]*|menu)"[^>]*>.*?</nav>',
         lang_nav(active, sidebar=True, aria=aria),
         html,
         count=1,

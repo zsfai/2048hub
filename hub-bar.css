@@ -1,3 +1,7 @@
+:root {
+    --hub-bar-safe: 52px;
+}
+
 html.hub-bar-active {
     overflow-x: hidden;
     overflow-y: auto;
@@ -10,21 +14,22 @@ html.hub-bar-active body {
     overflow-y: auto;
     height: auto;
     min-height: 100vh;
+    min-height: 100dvh;
     max-height: none;
 }
 
 .hub-bar {
     position: fixed;
-    top: 10px;
+    top: max(10px, env(safe-area-inset-top, 0px));
     left: 10px;
     z-index: 100000;
     max-width: calc(100vw - 20px);
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.88);
+    background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(102, 126, 234, 0.18);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(23, 26, 31, 0.14);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     pointer-events: none;
 }
@@ -62,36 +67,81 @@ html.hub-bar-active body {
 }
 
 .hub-bar-logo-text {
-    color: #2c3e50;
+    color: #171a1f;
 }
 
 .hub-bar-divider {
     width: 1px;
     height: 14px;
-    background: rgba(0, 0, 0, 0.1);
+    background: rgba(0, 0, 0, 0.14);
     margin: 0 8px;
     flex-shrink: 0;
 }
 
 .hub-bar-title {
     font-size: 0.75rem;
-    font-weight: 500;
-    color: #7f8c8d;
+    font-weight: 600;
+    color: #3a414c;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
     max-width: 140px;
 }
 
-@media (max-width: 480px) {
+/* Before Construct canvas exists: keep FAQ in DOM for crawlers but out of first paint. */
+html.hub-bar-active:not(.hub-game-ready) .game-about {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+    pointer-events: none;
+}
+
+/* Construct: reserve a full-viewport play area above FAQ. */
+html.hub-bar-active.hub-construct body > canvas {
+    display: block;
+    box-sizing: border-box;
+    min-height: calc(100vh - var(--hub-bar-safe) - env(safe-area-inset-bottom, 0px));
+    min-height: calc(100dvh - var(--hub-bar-safe) - env(safe-area-inset-bottom, 0px));
+}
+
+@media (max-width: 768px) {
     .hub-bar {
-        top: 8px;
+        top: max(8px, env(safe-area-inset-top, 0px));
         left: 8px;
         max-width: calc(100vw - 16px);
     }
 
     .hub-bar-title {
+        max-width: 120px;
+    }
+
+    html.hub-bar-active.hub-game-ready .game-about {
+        margin: 16px 12px 24px;
+        max-width: calc(100% - 24px);
+        padding: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hub-bar-title {
         max-width: 100px;
+    }
+
+    html.hub-bar-active.hub-game-ready .game-about {
+        margin: 12px 10px 20px;
+        max-width: calc(100% - 20px);
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+
+    html.hub-bar-active.hub-game-ready .game-about h2 {
+        font-size: 1.05rem;
     }
 }
 
@@ -104,11 +154,12 @@ html.hub-bar-active body {
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     font-size: 1rem;
     line-height: 1.5;
-    color: #333 !important;
-    background: #f7f5f0;
+    color: #171a1f !important;
+    background: #ffffff;
+    border: 1px solid rgba(23, 26, 31, 0.12);
     border-radius: 8px;
     text-shadow: none;
-    -webkit-text-fill-color: #333;
+    -webkit-text-fill-color: #171a1f;
 }
 
 .game-about h2,
@@ -118,24 +169,29 @@ html.hub-bar-active body {
 .game-about li,
 .game-about div {
     font-size: inherit;
-    color: inherit;
+    color: inherit !important;
     text-shadow: none;
     -webkit-text-fill-color: inherit;
 }
 
 .game-about h2 {
     font-size: 1.15rem;
+    font-weight: 700;
 }
 
 .game-about h3 {
     font-size: 1rem;
+    font-weight: 600;
 }
 
 .game-about h4 {
     font-size: 0.95rem;
+    font-weight: 600;
 }
 
 .game-about a {
-    color: #1a5fb4;
-    -webkit-text-fill-color: #1a5fb4;
+    color: #0b57d0 !important;
+    -webkit-text-fill-color: #0b57d0;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
 }

@@ -61,6 +61,9 @@ SKIP_GLOBS = (
     "*.example",
 )
 
+# Never bundle previous deploy archives (zip-in-zip balloons to tens of GB).
+SKIP_DEPLOY_ZIP_NAMES = frozenset({"2048hub-deploy.zip"})
+
 
 def should_skip(rel: Path) -> bool:
     parts = rel.parts
@@ -71,6 +74,8 @@ def should_skip(rel: Path) -> bool:
         return True
     name = rel.name
     if name in SKIP_NAMES:
+        return True
+    if name in SKIP_DEPLOY_ZIP_NAMES or name.endswith("-deploy.zip"):
         return True
     # keep game manifests; only skip root-level noise already covered
     lower = name.lower()
@@ -92,12 +97,25 @@ def iter_files():
         yield path, rel
 
 
-def pack(out: Path) -> tuple[int, int]:
+def pack(out: Path, *, fast: bool = False) -> tuple[int, int]:
+    out = out.resolve()
+    try:
+        skip_out = out.relative_to(ROOT.resolve()).as_posix()
+    except ValueError:
+        skip_out = None
     if out.exists():
         out.unlink()
     count = 0
-    with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
+    if fast:
+        comp = zipfile.ZIP_STORED
+        kw: dict = {}
+    else:
+        comp = zipfile.ZIP_DEFLATED
+        kw = {"compresslevel": 6}
+    with zipfile.ZipFile(out, "w", compression=comp, **kw) as zf:
         for path, rel in sorted(iter_files(), key=lambda x: x[1].as_posix()):
+            if skip_out and rel.as_posix() == skip_out:
+                continue
             zf.write(path, rel.as_posix())
             count += 1
     return count, out.stat().st_size
@@ -136,6 +154,10 @@ def main() -> None:
 
     argv = sys.argv[1:]
     check_dup = False
+    fast = False
+    if "--fast" in argv:
+        fast = True
+        argv = [a for a in argv if a != "--fast"]
     if "--check-duplicates" in argv:
         check_dup = True
         argv = [a for a in argv if a != "--check-duplicates"]
@@ -158,7 +180,7 @@ def main() -> None:
             )
         return
 
-    n, size = pack(out)
+    n, size = pack(out, fast=fast)
     mb = size / (1024 * 1024)
     print(f"Wrote {out}")
     print(f"Files: {n}")

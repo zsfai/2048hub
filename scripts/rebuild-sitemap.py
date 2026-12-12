@@ -110,6 +110,21 @@ def main() -> None:
         for loc in urls.values():
             parts.append(entry(loc, urls, "0.9", "monthly"))
 
+    gen_urls = {
+        "en": f"{SITE}/parity/generator/",
+        **{loc: f"{SITE}/{loc}/parity/generator/" for loc in FOLDER_LOCALES},
+    }
+    if all(
+        (
+            ROOT / "parity" / "generator" / "index.html"
+            if folder == "en"
+            else ROOT / folder / "parity" / "generator" / "index.html"
+        ).is_file()
+        for folder in ("en", *FOLDER_LOCALES)
+    ):
+        for loc in gen_urls.values():
+            parts.append(entry(loc, gen_urls, "0.4", "yearly"))
+
     for slug in EN_ONLY_GAMES:
         if (ROOT / slug / "index.html").is_file():
             parts.append(en_only_entry(slug, "0.45", "monthly"))
@@ -120,10 +135,17 @@ def main() -> None:
 
     for path in guide_paths():
         if path == "guides":
-            parts.append(en_only_entry("guides", "0.8", "weekly"))
-            for loc in FOLDER_LOCALES:
-                if (ROOT / loc / "guides" / "index.html").is_file():
-                    parts.append(single_entry(f"{SITE}/{loc}/guides/", "0.72", "weekly"))
+            urls = {
+                "en": f"{SITE}/guides/",
+                **{
+                    loc: f"{SITE}/{loc}/guides/"
+                    for loc in FOLDER_LOCALES
+                    if (ROOT / loc / "guides" / "index.html").is_file()
+                },
+            }
+            for folder, loc in urls.items():
+                pri = "0.8" if folder == "en" else "0.72"
+                parts.append(entry(loc, urls, pri, "weekly"))
             continue
         slug = path.split("/", 1)[1]
         if slug in LONGFORM_GUIDES:

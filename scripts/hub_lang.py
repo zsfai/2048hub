@@ -76,19 +76,49 @@ def hreflang_xml(folder_urls: dict[str, str]) -> str:
     return "\n".join(lines)
 
 
+# Native names for the sidebar menu. Header and footer keep the short codes.
+LANG_NAMES = {
+    "en": "English",
+    "ja": "日本語",
+    "es": "Español",
+    "fr": "Français",
+    "it": "Italiano",
+    "pt": "Português",
+    "de": "Deutsch",
+    "tr": "Türkçe",
+    "ko": "한국어",
+}
+
+
 def lang_nav(active: str, *, sidebar: bool = False, aria: str = "Language") -> str:
-    kind = "sidebar" if sidebar else "header"
+    kind = "lang-menu" if sidebar else "lang-menu lang-menu--header"
+    return _lang_menu(active, aria, kind)
+
+
+def _lang_menu(active: str, aria: str, kind: str) -> str:
+    current = LANG_NAMES[active]
     lines = [
-        f'            <nav class="lang-switch lang-switch--{kind} lang-switch--multi" aria-label="{aria}">'
+        f'            <nav class="{kind}" aria-label="{aria}">',
+        '                <details class="lang-menu__details">',
+        '                    <summary class="lang-menu__summary">',
+        f'                        <span class="lang-menu__current">{current}</span>',
+        '                        <span class="lang-menu__chevron" aria-hidden="true"></span>',
+        "                    </summary>",
+        '                    <div class="lang-menu__list">',
     ]
-    for folder, hreflang, lang, flag, label, path in HUB_LANGS:
-        cls = "lang-switch__option is-active" if folder == active else "lang-switch__option"
+    for folder, hreflang, lang, _flag, _label, path in HUB_LANGS:
+        cls = "lang-menu__option is-active" if folder == active else "lang-menu__option"
         cur = ' aria-current="page"' if folder == active else ""
         lines.append(
-            f'                <a href="{SITE}{path}" class="{cls}" hreflang="{hreflang}" lang="{lang}"{cur}>'
-            f'<span class="lang-switch__flag" aria-hidden="true">{flag}</span><span>{label}</span></a>'
+            f'                        <a href="{SITE}{path}" class="{cls}" hreflang="{hreflang}" lang="{lang}"{cur}>{LANG_NAMES[folder]}</a>'
         )
-    lines.append("            </nav>")
+    lines.extend(
+        [
+            "                    </div>",
+            "                </details>",
+            "            </nav>",
+        ]
+    )
     return "\n".join(lines)
 
 
