@@ -211,20 +211,35 @@ function setupEventListeners() {
     setupQuickGameLinks();
 }
 
+function isMobileHub() {
+    return window.matchMedia('(max-width: 768px)').matches;
+}
+
 function setupSidebarCollapse() {
     var btn = document.getElementById('sidebarCollapseBtn');
     var app = document.querySelector('.app-container');
     if (!btn || !app) return;
 
-    if (localStorage.getItem('hubSidebarCollapsed') === '1') {
+    if (isMobileHub()) {
+        var mobileOpen = localStorage.getItem('hubSidebarCollapsedMobile') === '0';
+        app.classList.toggle('sidebar-open', mobileOpen);
+        app.classList.toggle('sidebar-collapsed', !mobileOpen);
+    } else if (localStorage.getItem('hubSidebarCollapsed') === '1') {
         app.classList.add('sidebar-collapsed');
     }
     syncSidebarCollapseUI(btn, app);
 
     btn.addEventListener('click', function(e) {
         e.preventDefault();
-        app.classList.toggle('sidebar-collapsed');
-        localStorage.setItem('hubSidebarCollapsed', app.classList.contains('sidebar-collapsed') ? '1' : '0');
+        if (isMobileHub()) {
+            var open = !app.classList.contains('sidebar-open');
+            app.classList.toggle('sidebar-open', open);
+            app.classList.toggle('sidebar-collapsed', !open);
+            localStorage.setItem('hubSidebarCollapsedMobile', open ? '0' : '1');
+        } else {
+            app.classList.toggle('sidebar-collapsed');
+            localStorage.setItem('hubSidebarCollapsed', app.classList.contains('sidebar-collapsed') ? '1' : '0');
+        }
         syncSidebarCollapseUI(btn, app);
     });
 }
