@@ -1,9 +1,6 @@
 ﻿@font-face {
     font-family:"Impact2";
-    src:    url("../fonts/Impact2/impact.eot?")                format("eot"),
-            url("../fonts/Impact2/impact.woff")                format("woff"),
-            url("../fonts/Impact2/impact.ttf")                 format("truetype"),
-            url("../fonts/Impact2/impact.svg#impact")    format("svg");
+    src: url("../fonts/Impact2/impact.woff") format("woff");
     font-weight:normal;
     font-style:normal;
 }

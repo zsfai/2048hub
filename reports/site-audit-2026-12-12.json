@@ -4,7 +4,7 @@
     "sitemap_locs": 186,
     "sitemap_404": 0,
     "internal_page_404": 0,
-    "asset_missing": 1
+    "asset_missing": 0
   },
   "flower_field": {
     "en_exists": true,
@@ -13,22 +13,13 @@
     "fr_exists": true,
     "it_exists": true
   },
-  "issues": [
-    {
-      "priority": "P2",
-      "category": "asset-missing",
-      "message": "Missing asset https://2048hub.com/ja/parity/images/screenshot.png",
-      "path": "ja/parity/index.html"
-    }
-  ],
-  "by_priority": {
-    "P2": 1
-  },
+  "issues": [],
+  "by_priority": {},
   "counts": {
     "P0": 0,
     "P1": 0,
-    "P2": 1,
+    "P2": 0,
     "P3": 0,
-    "total": 1
+    "total": 0
   }
 }

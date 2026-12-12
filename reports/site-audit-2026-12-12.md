@@ -6,13 +6,13 @@
 |----------|-------|
 | P0 | 0 |
 | P1 | 0 |
-| P2 | 1 |
+| P2 | 0 |
 | P3 | 0 |
-| **Total** | **1** |
+| **Total** | **0** |
 
 ### Stats
 
-- `asset_missing`: 1
+- `asset_missing`: 0
 - `internal_page_404`: 0
 - `sitemap_404`: 0
 - `sitemap_locs`: 186
@@ -38,11 +38,9 @@ _None._
 
 _None._
 
-## P2 (1)
+## P2 (0)
 
-### asset-missing (1)
-
-- Missing asset https://2048hub.com/ja/parity/images/screenshot.png (`ja/parity/index.html`)
+_None._
 
 ## P3 (0)
 
