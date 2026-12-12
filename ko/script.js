@@ -17,6 +17,14 @@ const games = [
         iframe: true
     },
     {
+        id: '2048-cupcakes-christmas',
+        title: '2048 컵케이크 크리스마스',
+        description: '크리스마스 컵케이크 2048',
+        mark: 'X',
+        url: 'https://2048hub.com/ko/2048cupcakes-christmas/', // Replace with actual game URL
+        iframe: true
+    },
+    {
         id: '2048-minecraft',
         title: '2048 Minecraft',
         description: '마인크래프트 블록으로 2048까지',
@@ -110,14 +118,6 @@ const games = [
         description: '씨앗을 꽃으로 합치고 짧은 메시지를 모으세요',
         mark: 'F',
         url: 'https://2048hub.com/ko/flower-field/',
-        iframe: true
-    },
-    {
-        id: '2048-cupcakes-christmas',
-        title: '2048 컵케이크 크리스마스',
-        description: '크리스마스 컵케이크 2048',
-        mark: 'X',
-        url: 'https://2048hub.com/ko/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     }
 ];

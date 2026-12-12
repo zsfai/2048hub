@@ -17,6 +17,14 @@ const games = [
         iframe: true
     },
     {
+        id: '2048-cupcakes-christmas',
+        title: '2048 Cupcakes Christmas',
+        description: '2048 Cupcakes Christmas game with Christmas theme, perfect for all ages',
+        mark: 'X',
+        url: 'https://2048hub.com/2048cupcakes-christmas/', // Replace with actual game URL
+        iframe: true
+    },
+    {
         id: '2048-minecraft',
         title: '2048 Minecraft',
         description: 'Combine Minecraft blocks in this themed 2048 game to reach 2048',
@@ -110,14 +118,6 @@ const games = [
         description: 'Merge seeds into blooms and collect gentle flower messages',
         mark: 'F',
         url: 'https://2048hub.com/flower-field/',
-        iframe: true
-    },
-    {
-        id: '2048-cupcakes-christmas',
-        title: '2048 Cupcakes Christmas',
-        description: '2048 Cupcakes Christmas game with Christmas theme, perfect for all ages',
-        mark: 'X',
-        url: 'https://2048hub.com/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     }
 ];

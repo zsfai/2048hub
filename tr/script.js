@@ -17,6 +17,14 @@ const games = [
         iframe: true
     },
     {
+        id: '2048-cupcakes-christmas',
+        title: '2048 Cupcakes Noel',
+        description: 'Noel cupcake temalı 2048',
+        mark: 'X',
+        url: 'https://2048hub.com/tr/2048cupcakes-christmas/', // Replace with actual game URL
+        iframe: true
+    },
+    {
         id: '2048-minecraft',
         title: '2048 Minecraft',
         description: 'Minecraft tarzı bloklarla 2048',
@@ -110,14 +118,6 @@ const games = [
         description: 'Tohumları çiçeğe birleştir, kısa notlar topla',
         mark: 'F',
         url: 'https://2048hub.com/tr/flower-field/',
-        iframe: true
-    },
-    {
-        id: '2048-cupcakes-christmas',
-        title: '2048 Cupcakes Noel',
-        description: 'Noel cupcake temalı 2048',
-        mark: 'X',
-        url: 'https://2048hub.com/tr/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     }
 ];

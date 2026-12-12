@@ -12,6 +12,7 @@ SITE = "https://2048hub.com"
 POPULARITY_ORDER = [
     "classic-2048",
     "2048-cupcakes",
+    "2048-cupcakes-christmas",
     "2048-minecraft",
     "taylor-swift-2048",
     "doge-2048",
@@ -24,7 +25,6 @@ POPULARITY_ORDER = [
     "couch-2048",
     "2048-byd-cars",
     "flower-field",
-    "2048-cupcakes-christmas",
 ]
 
 EN_ONLY_SLUGS = frozenset(

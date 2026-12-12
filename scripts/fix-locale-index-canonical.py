@@ -10,7 +10,9 @@ from hub_lang import FOLDER_LOCALES, SITE
 ROOT = Path(__file__).resolve().parents[1]
 WAVE2 = frozenset({"pt", "de", "tr", "ko"})
 # Base breaks ?mode=daily on locale classic-2048 (resolves against /classic-2048/).
-BASE_SKIP_SLUGS = frozenset({"classic-2048"})
+# Construct 3 ignores <base> and uses location.pathname — needs a full local tree.
+BASE_SKIP_SLUGS = frozenset({"classic-2048", "card-2048", "2048-remastered"})
+CONSTRUCT_SLUGS = frozenset({"card-2048", "2048-remastered"})
 
 HREF_SRC = re.compile(
     r"""(?P<attr>(?:src|href))\s*=\s*(?P<q>["'])(?P<path>(?!https?://|/|#|data:|mailto:|javascript:)[^"']+)(?P=q)""",
@@ -106,7 +108,8 @@ def main() -> None:
             text = idx.read_text(encoding="utf-8", errors="replace")
             new = text
             n = 0
-            if loc in WAVE2:
+            # Construct games must keep relative scripts + local assets.
+            if loc in WAVE2 and slug not in CONSTRUCT_SLUGS:
                 new, n = fix_index(new, slug)
             new, bn = inject_base(new, slug)
             new, dn = fix_daily_challenge(new, loc, slug)
