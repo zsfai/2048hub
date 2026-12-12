@@ -42,7 +42,7 @@
 }
 
 html {
-  background: url("../assets/images/earth-space-scene/bg-compressed.jpg") center;
+  background: url("/astro-math/assets/images/earth-space-scene/bg-compressed.jpg") center;
   background-size: cover;
   background-repeat: no-repeat;
   font-family: var(--poppins);

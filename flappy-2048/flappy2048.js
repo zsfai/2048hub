@@ -1,6 +1,21 @@
 document.body.style.margin = '0px';
 document.body.style.overflow = 'hidden';
 
+/* Resolve sprites/audio from the script URL (/flappy-2048/), not the locale page path. */
+var FLAPPY2048_ASSET_ROOT = (function () {
+  var scripts = document.getElementsByTagName('script');
+  for (var i = scripts.length - 1; i >= 0; i--) {
+    var src = scripts[i].src || '';
+    var m = src.match(/^(.*\/)flappy2048\.js(?:\?.*)?$/i);
+    if (m) return m[1];
+  }
+  return '';
+})();
+
+function flappy2048Asset(path) {
+  return FLAPPY2048_ASSET_ROOT + path;
+}
+
 var raf = function (x) { window.setTimeout(x, 1000 / 60); }
 if (window.requestAnimationFrame) raf = window.requestAnimationFrame;
 else if (window.mozRequestAnimationFrame) raf = window.mozRequestAnimationFrame;
@@ -87,7 +102,7 @@ var loadGameImage = function (n) {
    gameLoaded();
   }
  }
- o.src = n;
+ o.src = flappy2048Asset(n);
  return o;
 }
 
@@ -127,7 +142,7 @@ var loadGameSound = function (n, chc) {
   sch.sound = ao;
   sch.can_play = true;
   o.channels.push(sch);
-  ao.src = n;
+  ao.src = flappy2048Asset(n);
   ao.type = "audio/wav";
   document.body.appendChild(ao);
  }
@@ -348,7 +363,7 @@ if (localStorage.sound === undefined) {
 }
 sndo.has_sound = localStorage.sound === 'true';
 sndo.div = document.createElement('div');
-sndo.div.style.backgroundImage = 'url("soundoff.png")';
+sndo.div.style.backgroundImage = 'url("' + flappy2048Asset('soundoff.png') + '")';
 sndo.div.style.position = 'absolute';
 sndo.div.style.width = '64px';
 sndo.div.style.height = '64px';

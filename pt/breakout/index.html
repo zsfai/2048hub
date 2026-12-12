@@ -1,6 +1,7 @@
 <!DOCTYPE html> 
 <html lang="pt-BR">
 <head>
+  <base href="/breakout/">
   <link rel="alternate" hreflang="en" href="https://2048hub.com/breakout/">
   <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/breakout/">
   <link rel="alternate" hreflang="es" href="https://2048hub.com/es/breakout/">
@@ -34,14 +35,14 @@
   <meta name="description" content="Breakout grátis: quebre os tijolos com a bola.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://2048hub.com/pt/breakout/">
-<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://2048hub.com/pt/breakout/">
   <meta property="og:title" content="Breakout - Arcade clássico | 2048 Hub">
   <meta property="og:description" content="Breakout grátis: quebre os tijolos com a bola.">
   <meta property="og:site_name" content="2048 Hub">
   <meta property="og:image" content="https://2048hub.com/og-image.png">
-  <link href="breakout.css" media="screen, print" rel="stylesheet" type="text/css" /> 
+  <link href="/breakout/breakout.css" media="screen, print" rel="stylesheet" type="text/css" /> 
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -123,8 +124,8 @@
       </div>
     </canvas>
     <div id="levels">
-      <img id="next" class="disabled" src="images/up.png"   title="next level">
-      <img id="prev" class="disabled" src="images/down.png" title="previous level">
+      <img id="next" class="disabled" src="/breakout/images/up.png"   title="next level">
+      <img id="prev" class="disabled" src="/breakout/images/down.png" title="previous level">
       <span id="label">level:</span><span id="level"></span>
     </div>
     <div id="controls">
@@ -144,15 +145,15 @@
     </div>
   </div>
 
-  <script src="game.js"></script>
-  <script src="breakout.js"></script>
-  <script src="levels.js"></script>
+  <script src="/breakout/game.js"></script>
+  <script src="/breakout/breakout.js"></script>
+  <script src="/breakout/levels.js"></script>
   <script>
   Game.ready(function() {
     var game = Game.start('canvas', Breakout);
   });
   </script>
-  <script src="../hub-bar.js" defer data-hub-home="https://2048hub.com/pt/" data-hub-back-aria="Voltar ao 2048 Hub"></script>
+  <script src="/hub-bar.js" defer data-hub-home="https://2048hub.com/pt/" data-hub-back-aria="Voltar ao 2048 Hub"></script>
 
 <section class="game-about" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
   <h2 style="font-size:1.15rem;margin:0 0 8px;">Breakout on 2048 Hub</h2>

@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://2048hub.com/sitemap.xml

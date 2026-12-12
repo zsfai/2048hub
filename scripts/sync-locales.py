@@ -1167,7 +1167,7 @@ def inject_hub_bar(html: str, title: str, locale: str = "en") -> str:
                 count=1,
             )
         return html
-    tag = f'<script src="../../hub-bar.js" data-hub-title="{title}"{extra} defer></script>\n'
+    tag = f'<script src="/hub-bar.js" data-hub-title="{title}"{extra} defer></script>\n'
     if "</body>" in html:
         return html.replace("</body>", tag + "</body>", 1)
     return html
