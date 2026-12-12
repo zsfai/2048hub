@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/pacman-3d/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/pacman-3d/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/pacman-3d/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/pacman-3d/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/pacman-3d/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/pacman-3d/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/pacman-3d/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/pacman-3d/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/pacman-3d/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/pacman-3d/">
+  <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+        <title>Pac-Man 3D - Arcade grátis | 2048 Hub</title>
+        <meta name="description" content="Pac-Man em 3D no navegador, sem download.">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="https://2048hub.com/pt/pacman-3d/">
+
+
+
+
+
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+        <meta property="og:locale" content="pt_BR">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://2048hub.com/pt/pacman-3d/">
+        <meta property="og:title" content="Pac-Man 3D - Arcade grátis | 2048 Hub">
+        <meta property="og:description" content="Pac-Man em 3D no navegador, sem download.">
+        <meta property="og:site_name" content="2048 Hub">
+        <meta property="og:image" content="https://2048hub.com/pacman-3d/pacman.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Pac-Man 3D - Arcade grátis | 2048 Hub">
+        <meta name="twitter:description" content="Pac-Man em 3D no navegador, sem download.">
+        <meta name="twitter:image" content="https://2048hub.com/pacman-3d/pacman.png">
+        <link rel="stylesheet" href="style.css" />
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Pacman 3D",
+  "description": "Pacman 3D: eat dots in a 3D maze, dodge ghosts, clear levels free in the browser.",
+  "url": "https://2048hub.com/pt/pacman-3d/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como se joga?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WASD or arrow keys move through the 3D maze."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "É grátis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. No navegador, sem download, sem conta e sem anúncios."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Início",
+      "item": "https://2048hub.com/pt/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pacman 3D",
+      "item": "https://2048hub.com/pt/pacman-3d/"
+    }
+  ]
+}
+  </script>
+</head>
+    <body>
+        <div id="lives"></div>
+
+        <button id="help-button" onclick="var dialog = document.getElementById('help-dialog'); dialog.style.display = 'block';">HELP</button>
+
+        <div id="help-dialog" class="dialog">
+            <h2>CONTROLS</h2>
+
+            <p>WASD or Arrow keys: W/↑ and S/↓ to move forward/backward; A/← and D/→ to turn left/right.</p>
+
+            <p>After you collect all of the dots, the game will start over but pacman and the ghosts will get a little bit faster!</p>
+
+            <button onclick="var dialog = document.getElementById('help-dialog'); dialog.style.display = 'none';">Close</button>
+        </div>
+
+        <script src="three.js"></script>
+        <script src="helvetiker_regular.typeface.js"></script>
+        <script src="game.js"></script>
+        <script src="../hub-bar.js" defer></script>
+    
+<section class="game-about" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+  <h2 style="font-size:1.15rem;margin:0 0 8px;">Pacman 3D on 2048 Hub</h2>
+  <p>Pacman 3D: eat dots in a 3D maze, dodge ghosts, clear levels free in the browser.</p>
+  <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+  <div>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">Como se joga?</h4>
+    <p style="margin:0 0 8px;">WASD or arrow keys move through the 3D maze.</p>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">É grátis?</h4>
+    <p style="margin:0 0 8px;">Sim. No navegador, sem download, sem conta e sem anúncios.</p>
+  </div>
+  <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/pt/">← Início · 2048 Hub</a></p>
+</section>
+
+</body>
+</html>

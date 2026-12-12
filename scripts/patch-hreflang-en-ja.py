@@ -6,7 +6,7 @@ import re
 import sys
 from pathlib import Path
 
-from hub_lang import HREFLANG_GAME, game_hreflang_urls
+from hub_lang import FOLDER_LOCALES, game_hreflang_urls, render_hreflang
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -23,11 +23,11 @@ def game_slugs() -> list[str]:
 def patch_file(path: Path, slug: str) -> bool:
     text = path.read_text(encoding="utf-8")
     urls = game_hreflang_urls(slug)
-    links = HREFLANG_GAME.format(**urls)
+    links = render_hreflang(urls, "  ")
     stripped = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*"[^>]*>\s*', "\n", text)
     if "<head>" not in stripped:
         return False
-    if links.strip() in stripped and 'hreflang="it"' in stripped:
+    if links.strip() in stripped and 'hreflang="pt-BR"' in stripped:
         return False
     stripped = stripped.replace("<head>", f"<head>\n{links}", 1)
     path.write_text(stripped, encoding="utf-8")
@@ -35,7 +35,7 @@ def patch_file(path: Path, slug: str) -> bool:
 
 
 def main() -> None:
-    bases = [ROOT, ROOT / "ja", ROOT / "es", ROOT / "fr", ROOT / "it"]
+    bases = [ROOT, *(ROOT / loc for loc in FOLDER_LOCALES)]
     n = 0
     for slug in game_slugs():
         for base in bases:

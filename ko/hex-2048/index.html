@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/hex-2048/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/hex-2048/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/hex-2048/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/hex-2048/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/hex-2048/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/hex-2048/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/hex-2048/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/hex-2048/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/hex-2048/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/hex-2048/">
+  <meta name="twitter:image" content="https://2048hub.com/og/games/hex-2048.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://2048hub.com/og/games/hex-2048.png">
+  <link rel="canonical" href="https://2048hub.com/ko/hex-2048/">
+
+
+
+
+
+<meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>헥스 2048 - 무료 | 2048 Hub</title>
+        <link rel="shortcut icon" href="hex-2048.svg">
+        <meta name="description" content="육각 보드 2048. 전략이 더 중요합니다.">
+        <meta name="keywords" content="2048, hex 2048, hexagonal 2048, number puzzle, puzzle game, merge game, strategy game, free game, online game, hexagonal puzzle, number sliding, brain game, logic game">
+        <meta name="robots" content="index, follow">
+        <meta name="language" content="en">
+        
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="헥스 2048 - 무료 | 2048 Hub">
+        <meta property="og:description" content="육각 보드 2048. 전략이 더 중요합니다.">
+        <meta property="og:url" content="https://2048hub.com/ko/hex-2048/">
+        <meta property="og:site_name" content="2048 Hub">
+        <meta property="og:locale" content="ko_KR">
+        
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="헥스 2048 - 무료 | 2048 Hub">
+        <meta name="twitter:description" content="육각 보드 2048. 전략이 더 중요합니다.">
+        
+        <!-- Game specific meta tags -->
+        <meta name="game:type" content="puzzle">
+        <meta name="game:genre" content="strategy, puzzle, brain training">
+        <meta name="game:platform" content="web">
+        <meta name="game:difficulty" content="medium">
+        <meta name="game:age_rating" content="all">
+        
+        <!-- Structured data -->
+        
+        <link type="text/css" href="style.css" rel="stylesheet">
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Hex 2048",
+  "description": "Hex 2048 merges numbers on a hexagonal grid. Free strategy twist on Classic 2048.",
+  "url": "https://2048hub.com/ko/hex-2048/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "육각 격자에서의 수입니다. 유효한 수마다 타일이 하나가 아니라 두 개 생기고, 안정된 모서리가 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "무료인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 2048 Hub에서 브라우저로 플레이하세요."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://2048hub.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Hex 2048",
+      "item": "https://2048hub.com/ko/hex-2048/"
+    }
+  ]
+}
+  </script>
+</head>
+    <body>
+      <div class="game-container">
+        <h1 class="game-title">Hex 2048</h1>
+        <div class="game-title" style="font-size: 16px; margin-bottom: 10px; color: #b5b5a1">
+          숫자를 합쳐 도달 <span style="color: #f1a510">&nbsp;2048&nbsp;</span> 또는 <span style="color: #6b7fef">&nbsp;32768</span>!
+        </div>
+        <div class="game-wrapper">
+          <div id="game-canvas" style="align-items: center"></div>
+          <button id="new-game-btn" class="new-game-button">새 게임</button>
+        </div>
+        <div class="game-credit">
+          <p>Made by Jeff Hou</p>
+          <p style="font-size: 18px; color: #337744">jeffhou <span style="color: black">[at]</span> jeffhou <span style="color: black">[dot]</span> com</p>
+        </div>
+      </div>
+      <script src="phaser.js"></script>
+      <script src="game.js"></script>
+    
+<section class="game-about" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+  <h2 style="font-size:1.15rem;margin:0 0 8px;">헥스 2048</h2>
+  <p>타일은 4×4가 아니라 육각 격자에서 움직입니다. 클래식의 모서리 전략은 그대로 옮길 수 없습니다.</p>
+  <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+  <div>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">어떻게 하나요?</h4>
+    <p style="margin:0 0 8px;">육각 격자에서의 수입니다. 유효한 수마다 타일이 하나가 아니라 두 개 생기고, 안정된 모서리가 없습니다.</p>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">무료인가요?</h4>
+    <p style="margin:0 0 8px;">네. 2048 Hub에서 브라우저로 플레이하세요.</p>
+  </div>
+  <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/ko/guides/10-2048-variants-2026/">변형 가이드</a> · <a href="https://2048hub.com/guides/hex-2048-strategy-guide/">Hex 2048 strategy</a> · <a href="https://2048hub.com/ko/">← 홈 · 2048 Hub</a></p>
+</section>
+
+<script src="../../hub-bar.js" data-hub-title="헥스 2048 - 무료" defer></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/parity/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/parity/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/parity/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/parity/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/parity/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/parity/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/parity/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/parity/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/parity/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/parity/">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:image" content="https://2048hub.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://2048hub.com/og-image.png">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta property="og:description" content="Quebra-cabeça em preto e branco: inverta números para resolver.">
+  <meta property="og:title" content="Parity - Números | 2048 Hub">
+  <meta property="og:url" content="https://2048hub.com/pt/parity/">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://2048hub.com/pt/parity/">
+  <meta name="description" content="Quebra-cabeça em preto e branco: inverta números para resolver.">
+    <title>Parity - Números | 2048 Hub</title>
+    <script>
+var doThing = function() {
+  // Get the parameters
+  var n = parseInt(document.getElementById("n").value);
+  var minEnd = parseInt(document.getElementById("minEnd").value);
+  var maxEnd = parseInt(document.getElementById("maxEnd").value);
+  var minMoves = parseInt(document.getElementById("minMoves").value);
+  var maxMoves = parseInt(document.getElementById("maxMoves").value);
+  var start = parseInt(document.getElementById("start").value);
+  var mode = document.getElementById("mode").value;
+
+  generate(n,minEnd,maxEnd,minMoves,maxMoves,start, mode);
+}
+
+var randRange = function(min, max) {
+  return Math.floor(Math.random() * (max - min) + min);
+}
+
+var generate = function(n,minEnd,maxEnd,minMoves,maxMoves,start, mode) {
+
+  var outputString = "[\n";
+  for (var i = 0; i < n; i++) {
+    // Figure out a number to end on
+    var end = randRange(minEnd, maxEnd);
+
+    // Create the end of the level
+    var data = [];
+    var colors = [];
+    for (var j = 0; j < 9; j++) {
+      data.push(end);
+    }
+
+    //generate random colors
+    if(mode == "b&w") {
+      for (var a = 0; a < 9; ++a) {
+        var color = randRange(0,2);
+        colors.push((color < 1) ? "b" : "w");
+      }
+    }
+
+    var selected = randRange(0,9);
+    var solution = [];
+
+    if(colors[selected] == "b")
+      data[selected] += 1;
+    else
+      data[selected] -= 1;
+
+    // Figure out the number of moves
+    var moves = randRange(minMoves, maxMoves);
+
+    for (var j = 0; j < moves; j++) {
+      // Decide which "direction" I'm going to move by rolling a dice
+      var roll = -1;
+      do {
+        roll = randRange(0,4);
+      } while(!possible(data, selected, roll))
+
+      switch(roll) {
+        case 0: // Up
+          selected -= 3;
+          solution.push("\"d\"");
+          if(j+1 != moves) {
+            if(mode == "b&w" && colors[selected] == "b")
+              data[selected] += 1;
+            else
+              data[selected] -= 1;
+          }
+          break;
+        case 1: // Down
+          selected += 3;
+          solution.push("\"u\"");
+          if(j+1 != moves) {
+            if(mode == "b&w" && colors[selected] == "b")
+              data[selected] += 1;
+            else
+              data[selected] -= 1;
+          }
+          break;
+        case 2: // Left
+          selected -= 1;
+          solution.push("\"r\"");
+          if(j+1 != moves) {
+            if(mode == "b&w" && colors[selected] == "b")
+              data[selected] += 1;
+            else
+              data[selected] -= 1;
+          }
+          break;
+        case 3: // Right
+          selected += 1;
+          solution.push("\"l\"");
+          if(j+1 != moves) {
+            if(mode == "b&w" && colors[selected] == "b")
+              data[selected] += 1;
+            else
+              data[selected] -= 1;
+          }
+          break;
+      }
+    }
+
+    // Record the ending location
+    var x = selected % 3;
+    var y = Math.floor(selected / 3);
+
+    // Get the solution
+    solution = solution.reverse();
+
+    // Add quotes around each color
+    for (var a = 0; a < colors.length; a++) {
+      colors[a] = '\"' + colors[a] + '\"'
+    }
+
+    // Add the level to the list
+    outputString += '  {\n    ';
+    outputString += '"type": "level",\n    "number": ' + start++ + ',\n    ';
+    outputString += '"mode": ' + (mode == "b&w" ? '"b&w"' : '"vanilla"') + ',\n    ';
+    outputString += '"contents": [' + data + '],\n';
+    outputString += (mode == "b&w" ? '    "colors": [' + colors + '],\n' : '') + '    "initialSelected": ';
+    outputString += '{ "x": ' + x + ', "y": ' + y + ' },\n    "solution": ';
+    outputString += '[ ' + solution + ' ]\n';
+    outputString += '  }'
+    if(i + 1 != n)
+      outputString+=',';
+    outputString += '\n';
+  }
+  outputString += ']';
+  // Show the output string
+  document.getElementById("output").value = outputString;
+}
+
+var possible = function(data, selected, roll) {
+  if(roll == -1)
+    return false;
+
+  if(roll == 0) {
+    if(Math.floor(selected / 3) == 0)
+      return false
+  }
+  if(roll == 1) {
+    if(Math.floor(selected / 3) == 2)
+      return false;
+  }
+  if(roll == 2) {
+    if(selected % 3 == 0)
+      return false;
+  }
+  if(roll == 3) {
+    if(selected % 3 == 2)
+      return false;
+  }
+  return true;
+}
+
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Parity",
+  "description": "Parity is a black-and-white number puzzle: flip tiles to hit each level target. Free online.",
+  "url": "https://2048hub.com/parity/generator/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como se joga?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A numbers puzzle where you flip tiles black and white to match the target."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "É grátis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. No navegador, sem download, sem conta e sem anúncios."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Início",
+      "item": "https://2048hub.com/pt/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Parity",
+      "item": "https://2048hub.com/parity/generator/"
+    }
+  ]
+}
+  </script>
+</head>
+  <body>
+    <h1>Parity Level Generator</h1>
+    <h2>Parameters</h2>
+    Number of levels to generate: <input id="n" type="text" value="5" /><br />
+    Min end of level value: <input id="minEnd" type="text" value="-10" /><br />
+    Max end of level value: <input id="maxEnd" type="text" value="20" /><br />
+    Min # of moves: <input id="minMoves" type="text" value="14" /><br />
+    Max # of moves: <input id="maxMoves" type="text" value="32" /><br />
+    Starting level number <input id="start" type="text" value="1" /><br />
+    Level mode: <select id="mode">
+      <option value="vanilla">Vanilla</option>
+      <option value="b&w">B&amp;W</option>
+    </select>
+    <button onclick="doThing()">Generate</button><br />
+    <h2>Output</h2>
+    <textarea id="output" style="width:400px;height:300px;"></textarea>
+  
+<section class="game-about" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+  <h2 style="font-size:1.15rem;margin:0 0 8px;">Parity on 2048 Hub</h2>
+  <p>Parity is a black-and-white number puzzle: flip tiles to hit each level target. Free online.</p>
+  <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+  <div>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">Como se joga?</h4>
+    <p style="margin:0 0 8px;">A numbers puzzle where you flip tiles black and white to match the target.</p>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">É grátis?</h4>
+    <p style="margin:0 0 8px;">Sim. No navegador, sem download, sem conta e sem anúncios.</p>
+  </div>
+  <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/pt/">← Início · 2048 Hub</a></p>
+</section>
+
+<script src="../../hub-bar.js" data-hub-title="Parity - Números" defer></script>
+</body>
+</html>

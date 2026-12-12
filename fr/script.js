@@ -2,10 +2,10 @@
 const games = [
     {
         id: 'classic-2048',
-        title: 'Classic 2048',
-        description: 'Original 2048 game, simple and easy to learn for beginners',
+        title: '2048 Classique',
+        description: 'Le 2048 original, facile pour débutants',
         mark: '2',
-        url: 'https://2048hub.com/classic-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/classic-2048/', // Replace with actual game URL
         iframe: true
     },
     {
@@ -13,75 +13,75 @@ const games = [
         title: '2048 Flower Field',
         description: 'Merge seeds into blooms and collect gentle flower messages',
         mark: 'F',
-        url: 'https://2048hub.com/flower-field/',
+        url: 'https://2048hub.com/fr/flower-field/',
         iframe: true,
         isNew: true
     },
     {
         id: 'taylor-swift-2048',
         title: 'Taylor Swift 2048',
-        description: 'Taylor Swift 2048 game with Taylor Swift theme, perfect for all ages',
+        description: '2048 thème Taylor Swift, pour tous les âges',
         mark: 'T',
-        url: 'https://2048hub.com/taylor-swift-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/taylor-swift-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-cupcakes',
         title: '2048 Cupcakes',
-        description: 'Classic 2048 game with adorable cupcake theme, perfect for all ages',
+        description: '2048 cupcakes adorables',
         mark: 'C',
-        url: 'https://2048hub.com/2048-cupcakes/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/2048-cupcakes/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-cupcakes-christmas',
-        title: '2048 Cupcakes Christmas',
-        description: '2048 Cupcakes Christmas game with Christmas theme, perfect for all ages',
+        title: '2048 Cupcakes Noël',
+        description: 'Cupcakes de Noël en 2048',
         mark: 'X',
-        url: 'https://2048hub.com/2048cupcakes-christmas/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/2048cupcakes-christmas/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-princess',
         title: '2048 Princess',
-        description: 'Merge tiles to reveal Disney princesses in a rose pink theme',
+        description: 'Fusionnez pour révéler les princesses Disney',
         mark: 'P',
-        url: 'https://2048hub.com/2048-princess/',
+        url: 'https://2048hub.com/fr/2048-princess/',
         iframe: true,
         isNew: true
     },
     {
         id: '2048-cats',
         title: '2048 Cats',
-        description: 'Merge cats by nobility from alley kitten to Royal Cat',
+        description: 'Chats par noblesse jusqu\'au Chat Royal',
         mark: 'A',
-        url: 'https://2048hub.com/2048-cats/',
+        url: 'https://2048hub.com/fr/2048-cats/',
         iframe: true,
         isNew: true
     },
     {
         id: '2048-minecraft',
         title: '2048 Minecraft',
-        description: 'Combine Minecraft blocks in this themed 2048 game to reach 2048',
+        description: 'Blocs Minecraft jusqu a 2048',
         mark: 'M',
-        url: 'https://2048hub.com/2048-minecraft/',
+        url: 'https://2048hub.com/fr/2048-minecraft/',
         iframe: true,
         isNew: true
     },
     {
         id: 'couch-2048',
         title: 'Couch 2048',
-        description: 'Couch 2048 game with couch theme, perfect for all ages',
+        description: '2048 relaxant par glisser-déposer',
         mark: 'U',
-        url: 'https://2048hub.com/couch-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/couch-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'card-2048',
         title: 'Card 2048',
-        description: 'Card 2048 game with card numbers, perfect for all ages',
+        description: '2048 avec cartes à jouer',
         mark: 'K',
-        url: 'https://2048hub.com/card-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/card-2048/', // Replace with actual game URL
         iframe: true
     },
     {
@@ -89,40 +89,40 @@ const games = [
         title: '2048 BYD Cars',
         description: 'Merge BYD cars to Yangwang U9X — the 503 km/h record hypercar tile',
         mark: 'B',
-        url: 'https://2048hub.com/byd-cars/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/byd-cars/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'flappy-2048',
         title: 'Flappy 2048',
-        description: 'Flappy Bird meets 2048—fly through pipes while merging numbered tiles',
+        description: 'Flappy Bird rencontre 2048',
         mark: 'Y',
-        url: 'https://2048hub.com/flappy-2048/',
+        url: 'https://2048hub.com/fr/flappy-2048/',
         iframe: true,
         isNew: true
     },
     {
         id: 'doge-2048',
         title: 'Doge 2048',
-        description: 'Doge 2048 game with Doge meme tiles, perfect for all ages',
+        description: 'Mèmes Doge en 2048',
         mark: 'D',
-        url: 'https://2048hub.com/doge-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/doge-2048/', // Replace with actual game URL
         iframe: true
     },
     {
         id: '2048-remastered',
         title: '2048 Remastered',
-        description: '2048 Remastered game with 2048 theme, perfect for all ages',
+        description: '2048 remasterisé, meilleurs graphismes',
         mark: 'R',
-        url: 'https://2048hub.com/2048-remastered/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/2048-remastered/', // Replace with actual game URL
         iframe: true
     },
     {
         id: 'hex-2048',
         title: 'Hex 2048',
-        description: 'Hexagonal grid 2048 variant with more strategic gameplay',
+        description: '2048 sur grille hexagonale',
         mark: 'H',
-        url: 'https://2048hub.com/hex-2048/', // Replace with actual game URL
+        url: 'https://2048hub.com/fr/hex-2048/', // Replace with actual game URL
         iframe: true
     }
 ];
@@ -166,7 +166,7 @@ function renderGameList() {
         gameItem.className = 'game-item';
         gameItem.dataset.gameId = game.id;
         
-        const newBadge = game.isNew ? '<span class="new-badge">NEW</span>' : '';
+        const newBadge = game.isNew ? '<span class="new-badge">NOUVEAU</span>' : '';
         gameItem.innerHTML = `
             ${newBadge}
             <span class="game-icon" aria-hidden="true">${game.mark || "·"}</span>

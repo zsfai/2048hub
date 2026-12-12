@@ -4,11 +4,12 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://2048hub.com"
-LOCALES = ("ja", "es", "fr", "it")
+LOCALES = ("ja", "es", "fr", "it", "pt", "de", "tr", "ko")
 
 # First FAQ answer is still this English sentence on locale pages.
 EN_ANSWERS = {
@@ -413,6 +414,13 @@ ARCADE = {
     "blackholesquare",
     "xx142-b2exe",
 }
+from locale_wave2 import (
+    FAQ_COPY,
+    HOWTO_LABEL as HOWTO_LABEL_WAVE,
+    LIST_NAMES as LIST_NAMES_WAVE,
+    VARIANT_LABEL as VARIANT_LABEL_WAVE,
+)
+
 LIST_NAMES = {
     "en": ("2048 and number puzzles on 2048 Hub", "Other arcade games on 2048 Hub"),
     "ja": ("2048 Hubの2048と数字パズル", "2048 Hubのその他のアーケード"),
@@ -420,6 +428,11 @@ LIST_NAMES = {
     "fr": ("2048 et puzzles numériques sur 2048 Hub", "Autres jeux d’arcade sur 2048 Hub"),
     "it": ("2048 e puzzle numerici su 2048 Hub", "Altri arcade su 2048 Hub"),
 }
+for _slug, _packs in FAQ_COPY.items():
+    COPY.setdefault(_slug, {}).update(_packs)
+HOWTO_LABEL.update(HOWTO_LABEL_WAVE)
+VARIANT_LABEL.update(VARIANT_LABEL_WAVE)
+LIST_NAMES.update(LIST_NAMES_WAVE)
 
 
 def guide_links(loc: str, slug: str) -> str:
@@ -557,11 +570,16 @@ def split_item_lists() -> None:
 
 
 def main() -> None:
+    locales = LOCALES
+    for arg in sys.argv:
+        if arg.startswith("--only="):
+            locales = tuple(part for part in arg.split("=", 1)[1].split(",") if part)
     for slug in COPY:
-        for loc in LOCALES:
+        for loc in locales:
             patch_game(loc, slug)
-    patch_ja_descriptions()
-    split_item_lists()
+    if locales == LOCALES:
+        patch_ja_descriptions()
+        split_item_lists()
 
 
 if __name__ == "__main__":

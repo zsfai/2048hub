@@ -20,14 +20,15 @@ window.hubGuides = [
 window.renderHubGuides = function(container) {
     if (!container || !window.hubGuides || !window.hubGuides.length) return;
     if (container.querySelector('a')) return;
-    var m = location.pathname.match(/^\/(ja|es|fr|it)(\/|$)/);
+    var m = location.pathname.match(/^\/(ja|es|fr|it|pt|de|tr|ko)(\/|$)/);
     var loc = m ? m[1] : '';
-    var labels = { ja: 'すべてのガイド', es: 'Todas las guías', fr: 'Tous les guides', it: 'Tutte le guide' };
+    var full = { ja: 1, es: 1, fr: 1, it: 1, pt: 1, de: 1, tr: 1, ko: 1 };
+    var labels = { ja: 'すべてのガイド', es: 'Todas las guías', fr: 'Tous les guides', it: 'Tutte le guide', pt: 'Todos os guias', de: 'Alle Anleitungen', tr: 'Tüm rehberler', ko: '모든 공략' };
     var allHref = loc ? 'https://2048hub.com/' + loc + '/guides/' : 'https://2048hub.com/guides/';
     var parts = ['<a href="' + allHref + '">' + (labels[loc] || 'All guides') + '</a>'];
     window.hubGuides.forEach(function(guide) {
         var url = guide.url;
-        if (loc && window.LOCALIZED_GUIDE_SLUGS.indexOf(guide.slug) !== -1) {
+        if (loc && full[loc] && window.LOCALIZED_GUIDE_SLUGS.indexOf(guide.slug) !== -1) {
             url = 'https://2048hub.com/' + loc + '/guides/' + guide.slug + '/';
         }
         parts.push('<span class="hub-guides-sep" aria-hidden="true"> · </span>');

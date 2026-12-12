@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/kakuro/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/kakuro/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/kakuro/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/kakuro/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/kakuro/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/kakuro/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/kakuro/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/kakuro/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/kakuro/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/kakuro/">
+  <meta property="og:locale" content="ko_KR">
+
+
+
+
+
+
+
+
+
+<meta name="twitter:image" content="https://2048hub.com/og-image.png">
+
+
+
+
+
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>카쿠로 | 2048 Hub</title>
+  <meta name="description" content="카쿠로 무료. 쉬움부터 전문가, 메모, 실행 취소, 힌트.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://2048hub.com/ko/kakuro/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://2048hub.com/ko/kakuro/">
+  <meta property="og:title" content="카쿠로 | 2048 Hub">
+  <meta property="og:description" content="카쿠로 무료. 쉬움부터 전문가, 메모, 실행 취소, 힌트.">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta property="og:image" content="https://2048hub.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="카쿠로 | 2048 Hub" />
+  <meta name="twitter:description" content="카쿠로 무료. 쉬움부터 전문가, 메모, 실행 취소, 힌트." />
+  <link rel="stylesheet" href="./style.css?v=20260305b">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Kakuro",
+  "description": "Cross-sum Kakuro with Easy, Medium, Hard, and Expert boards, pencil notes, undo, and hints. Free on 2048 Hub.",
+  "url": "https://2048hub.com/ko/kakuro/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "카쿠로는 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run. Use pencil notes and undo on tougher Expert grids."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "카쿠로는 무료인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 2048 Hub에서 브라우저로 플레이하세요."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://2048hub.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Kakuro",
+      "item": "https://2048hub.com/ko/kakuro/"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <main id="game-container"
+    data-msg-time="시간"
+    data-msg-win="완료!"
+    data-msg-ok="좋아 보입니다"
+    data-msg-errors="충돌 또는 잘못된 합"
+    data-msg-notes="메모"
+    data-msg-hint-none="빈 칸이 없습니다">
+    <h1>Kakuro</h1>
+    <p class="tagline">교차 합</p>
+    <div class="toolbar">
+      <label class="diff-label">난이도
+        <select id="difficulty" aria-label="난이도">
+          <option value="easy">쉬움</option>
+          <option value="medium" selected>중간</option>
+          <option value="hard">어려움</option>
+          <option value="expert">전문가</option>
+        </select>
+      </label>
+      <div id="timer" aria-live="polite">시간: 0초</div>
+    </div>
+    <div class="board-wrap">
+      <div id="board" role="grid" aria-label="Kakuro board"></div>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="numpad" aria-label="Number pad"></div>
+    <div class="actions">
+      <button type="button" id="btn-notes" aria-pressed="false">메모</button>
+      <button type="button" id="btn-erase">지우기</button>
+      <button type="button" id="btn-undo">실행 취소</button>
+      <button type="button" id="btn-hint">힌트</button>
+      <button type="button" id="btn-check">확인</button>
+      <button type="button" id="btn-new" class="primary">새 퍼즐</button>
+    </div>
+    <a class="pro-link" href="https://kakuro.pro/" target="_blank" rel="noopener">
+      <span>
+        <span class="pro-link__label">Professional version</span>
+        <span class="pro-link__host">kakuro.pro</span>
+      </span>
+      <span class="pro-link__go">Open →</span>
+    </a>
+  </main>
+  <script src="./game.js?v=20260305b"></script>
+  <script src="../hub-bar.js" defer></script>
+
+  <section class="game-about">
+    <h2 style="font-size:1.15rem;margin:0 0 8px;">2048 Hub의 카쿠로</h2>
+    <p>Cross-sum Kakuro with Easy, Medium, Hard, and Expert boards, pencil notes, undo, and hints. Free on 2048 Hub.</p>
+    <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+    <div>
+      <h4 style="font-size:0.95rem;margin:12px 0 4px;">카쿠로는 어떻게 하나요?</h4>
+      <p style="margin:0 0 8px;">Fill white cells with digits 1–9 so each across/down run matches its clue sum. Digits never repeat inside a run. Use pencil notes and undo on tougher Expert grids.</p>
+      <h4 style="font-size:0.95rem;margin:12px 0 4px;">카쿠로는 무료인가요?</h4>
+      <p style="margin:0 0 8px;">네. 2048 Hub에서 브라우저로 플레이하세요.</p>
+    </div>
+    <p class="pro-inline"><a href="https://kakuro.pro/" target="_blank" rel="noopener">Professional Kakuro · kakuro.pro</a></p>
+    <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/ko/">← 홈 · 2048 Hub</a></p>
+  </section>
+</body>
+
+</html>

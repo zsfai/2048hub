@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from hub_lang import SITE, game_hreflang_urls
+from hub_lang import FOLDER_LOCALES, HUB_HREFLANG_URLS, SITE, game_hreflang_urls, hreflang_xml
 
 ROOT = Path(__file__).resolve().parents[1]
 LASTMOD = "2026-12-12T00:00:00+00:00"
@@ -15,13 +15,10 @@ EN_TRUST_PAGES = ["about", "privacy"]
 
 
 def guide_hreflang_urls(rel: str) -> dict[str, str]:
-    """rel e.g. guides or guides/how-to-beat-2048"""
+    """rel e.g. guides/how-to-beat-2048. Folder code -> URL."""
     return {
         "en": f"{SITE}/{rel}/",
-        "ja": f"{SITE}/ja/{rel}/",
-        "es": f"{SITE}/es/{rel}/",
-        "fr": f"{SITE}/fr/{rel}/",
-        "it": f"{SITE}/it/{rel}/",
+        **{loc: f"{SITE}/{loc}/{rel}/" for loc in FOLDER_LOCALES},
     }
 
 
@@ -45,14 +42,7 @@ def game_slugs() -> list[str]:
 
 
 def hreflang(urls: dict[str, str]) -> str:
-    return (
-        f'        <xhtml:link rel="alternate" hreflang="en" href="{urls["en"]}"/>\n'
-        f'        <xhtml:link rel="alternate" hreflang="ja" href="{urls["ja"]}"/>\n'
-        f'        <xhtml:link rel="alternate" hreflang="es" href="{urls["es"]}"/>\n'
-        f'        <xhtml:link rel="alternate" hreflang="fr" href="{urls["fr"]}"/>\n'
-        f'        <xhtml:link rel="alternate" hreflang="it" href="{urls["it"]}"/>\n'
-        f'        <xhtml:link rel="alternate" hreflang="x-default" href="{urls["en"]}"/>'
-    )
+    return hreflang_xml(urls)
 
 
 def entry(loc: str, urls: dict[str, str], priority: str, changefreq: str) -> str:
@@ -105,26 +95,15 @@ EN_ONLY_GAMES = [
 
 def main() -> None:
     slugs = game_slugs()
-    hub_urls = {
-        "en": f"{SITE}/",
-        "ja": f"{SITE}/ja/",
-        "es": f"{SITE}/es/",
-        "fr": f"{SITE}/fr/",
-        "it": f"{SITE}/it/",
-    }
+    hub_urls = dict(HUB_HREFLANG_URLS)
     parts = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
         '        xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ]
-    for loc, pri, freq in [
-        (hub_urls["en"], "1.0", "weekly"),
-        (hub_urls["ja"], "0.95", "weekly"),
-        (hub_urls["es"], "0.95", "weekly"),
-        (hub_urls["fr"], "0.95", "weekly"),
-        (hub_urls["it"], "0.95", "weekly"),
-    ]:
-        parts.append(entry(loc, hub_urls, pri, freq))
+    for folder, loc in hub_urls.items():
+        pri = "1.0" if folder == "en" else "0.95"
+        parts.append(entry(loc, hub_urls, pri, "weekly"))
 
     for slug in slugs:
         urls = game_hreflang_urls(slug)
@@ -142,7 +121,7 @@ def main() -> None:
     for path in guide_paths():
         if path == "guides":
             parts.append(en_only_entry("guides", "0.8", "weekly"))
-            for loc in ("ja", "es", "fr", "it"):
+            for loc in FOLDER_LOCALES:
                 if (ROOT / loc / "guides" / "index.html").is_file():
                     parts.append(single_entry(f"{SITE}/{loc}/guides/", "0.72", "weekly"))
             continue

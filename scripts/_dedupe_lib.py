@@ -6,7 +6,9 @@ import importlib.util
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALES = ("ja", "es", "fr", "it")
+from hub_lang import FOLDER_LOCALES
+
+LOCALES = FOLDER_LOCALES
 REPORTS = ROOT / "reports"
 
 ASSET_SUFFIXES = {

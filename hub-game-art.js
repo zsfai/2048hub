@@ -70,7 +70,7 @@
         try {
             var u = new URL(href, global.location.origin);
             var parts = u.pathname.split('/').filter(Boolean);
-            var locales = { ja: 1, es: 1, fr: 1, it: 1 };
+            var locales = { ja: 1, es: 1, fr: 1, it: 1, pt: 1, de: 1, tr: 1, ko: 1 };
             if (parts.length && locales[parts[0]]) {
                 parts.shift();
             }

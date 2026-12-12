@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta name="twitter:image" content="./assets/images/asteroid.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="2048 Hub">
+  <link rel="canonical" href="https://2048hub.com/astro-math/">
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Play AstroMath - The Ultimate Math Game! Challenge your number skills with arithmetic, algebra, and mental math puzzles. Perfect for math game lovers who enjoy brain challenges and number puzzles!" />
+    <meta name="keywords" content="math game online, math puzzle game, number game, arithmetic game, algebra game, mental math game, math challenge, math brain game, number puzzle, math skills" />
+    <meta name="author" content="AstroMath Team" />
+    <meta name="robots" content="noindex, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Play AstroMath - The Ultimate Math Game | Challenge Your Number Skills!">
+    <meta property="og:description" content="Play AstroMath - The Ultimate Math Game! Challenge your number skills with arithmetic, algebra, and mental math puzzles. Perfect for math game lovers who enjoy brain challenges and number puzzles!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://2048hub.com/astro-math/astro-math.html">
+    <meta property="og:image" content="./assets/images/asteroid.png" />
+    
+    <link rel="stylesheet" href="./css/common.css" />
+    <link rel="stylesheet" href="./css/game.css" />
+    <link rel="stylesheet" href="./css/pyro.css" />
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon" />
+    <title>Play AstroMath - The Ultimate Math Game | Challenge Your Number Skills!</title>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Astro Math",
+  "description": "Astro Math is a free space-themed math game: practice arithmetic and mental math in the browser.",
+  "url": "https://2048hub.com/astro-math/astro-math.html",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Astro Math?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A browser math game with levels, survival, and bonus modes for number practice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Astro Math free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 2048 Hub에서 설치 없이 플레이합니다."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://2048hub.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Astro Math",
+      "item": "https://2048hub.com/astro-math/astro-math.html"
+    }
+  ]
+}
+  </script>
+</head>
+  <body class="not-home">
+    <!--Loading Gif-->
+    <div class="loader">
+      <img src="./assets/gifs/loading.gif" alt="AstroMath game loading animation - Space math adventure loading screen" />
+    </div>
+    <!-- theme music -->
+    <audio class="audio__theme" src="./assets/music/themeMusic.mp3"></audio>
+    <!-- Game Music -->
+    <audio class="audio__game" src="./assets/music/game/explode.wav"></audio>
+    <audio class="audio__game" src="./assets/music/game/danger.mp3"></audio>
+    <!-- Fireworks -->
+    <audio
+      class="audio__fireworks"
+      src="./assets/music/game/firework.wav"
+    ></audio>
+    <!--High Score-->
+    <audio class="audio__high" src="./assets/music/game/high_Score.mp3"></audio>
+    <!--Low Score-->
+    <audio class="audio__low" src="./assets/music/game/game_lost.mp3"></audio>
+    <!-- header -->
+    <header class="header">
+      <h2 class="header__info header__info--time">50 s</h2>
+      <h2 class="header__info header__info--score">0</h2>
+      <h2 class="header__info header__info--sound">
+        <img
+          class="header__info--sound-icon settings__sound--icon"
+          src="./assets/images/soundon.svg"
+          alt="sound-toggle"
+        />
+      </h2>
+      <h2 class="header__info header__info--level">
+        <a href="./astro-math-levels.html">0</a>
+      </h2>
+      <h2 class="header__info header__info--exit">
+        <a href="./astro-math-levels.html" id="exit">Exit</a>
+      </h2>
+    </header>
+    <!-- main -->
+    <main class="main">
+      <!-- start popup -->
+      <section class="popup--game">
+        <h2 class="popup__title">Get Ready</h2>
+        <p class="popup__description">Click Start to Play!</p>
+        <button class="popup__button popup__button--start">Start</button>
+      </section>
+      <!-- asteroids -->
+      <div class="main__asteroids none"></div>
+      <!-- result popup -->
+      <div class="result none">
+        <!-- pyro -->
+        <div class="pyro none">
+          <div class="before"></div>
+          <div class="after"></div>
+        </div>
+        <h2 class="result__title secondary-color">Results</h2>
+        <div class="result__details">
+          <div class="result__images">
+            <img
+              src="./assets/images/asteroid.png"
+              alt="Asteroid in space - Math problem target in AstroMath game"
+              class="result__img"
+            />
+            <img
+              src="./assets/gifs/high_score.gif"
+              alt="high_score"
+              class="result__high-score none"
+            />
+            <img
+              src="./assets/gifs/personal_best.gif"
+              alt="personal_best"
+              class="result__pb none"
+            />
+            <div class="result__stars">
+              <img
+                src="./assets/images/silverstar.svg"
+                alt="silver-star"
+                class="result__star"
+              />
+              <img
+                src="./assets/images/silverstar.svg"
+                alt="silver-star"
+                class="result__star"
+              />
+              <img
+                src="./assets/images/silverstar.svg"
+                alt="silver-star"
+                class="result__star"
+              />
+            </div>
+            <p class="result__percent popup__description">20%</p>
+          </div>
+
+          <div class="result__data">
+            <div>
+              <p class="result__score popup__description primary-color">
+                Score: <span class="secondary-color">2</span>
+              </p>
+              <p class="result__time popup__description primary-color">
+                Time: <span class="secondary-color">2s</span>
+              </p>
+            </div>
+
+            <div class="result--row">
+              <p class="result__targets popup__description">
+                Targets: <span class="primary-color">10</span>
+              </p>
+              <p class="result__missed popup__description">
+                Missed: <span class="primary-color">8</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="result__buttons">
+          <button class="result__button popup__button" data-value="again">
+            다시 하기
+          </button>
+          <button
+            id="next-lvl"
+            class="result__button popup__button"
+            disabled
+            data-value="next"
+          >
+            Next
+          </button>
+          <a href="./astro-math-levels.html">
+            <button class="result__button popup__button exit__button">
+              Exit
+            </button></a
+          >
+        </div>
+      </div>
+    </main>
+    <!-- footer -->
+    <footer class="footer">
+      <button
+        class="footer__option footer__option1"
+        data-option="1"
+        data-value="1"
+      ></button>
+      <button
+        class="footer__option footer__option2"
+        data-option="2"
+        data-value="1"
+      ></button>
+      <button
+        class="footer__option footer__option3"
+        data-option="3"
+        data-value="1"
+      ></button>
+    </footer>
+    <!-- js -->
+    <script type="module" src="./js/game.js"></script>
+    <script type="module" src="./js/game_logic.js"></script>
+  
+<section class="game-about" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+  <h2 style="font-size:1.15rem;margin:0 0 8px;">Astro Math on 2048 Hub</h2>
+  <p>Astro Math is a free space-themed math game: practice arithmetic and mental math in the browser.</p>
+  <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+  <div>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">What is Astro Math?</h4>
+    <p style="margin:0 0 8px;">A browser math game with levels, survival, and bonus modes for number practice.</p>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">Is Astro Math free?</h4>
+    <p style="margin:0 0 8px;">네. 2048 Hub에서 설치 없이 플레이합니다.</p>
+  </div>
+  <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/ko/">← 홈 · 2048 Hub</a></p>
+</section>
+
+</body>
+</html>

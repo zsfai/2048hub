@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/flower-field/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/flower-field/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/flower-field/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/flower-field/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/flower-field/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/flower-field/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/flower-field/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/flower-field/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/flower-field/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/flower-field/">
+  <meta property="og:locale" content="de_DE">
+
+
+
+
+
+
+
+
+
+<meta name="twitter:image" content="https://2048hub.com/og-image.png">
+  <meta property="og:image" content="https://2048hub.com/og-image.png">
+
+
+<meta charset="utf-8">
+  <meta name="google" content="notranslate">
+  <title>2048 Flower Field - Kostenlos | 2048 Hub</title>
+  <meta name="description" content="Verbinde Samen zu Blumen und sammle Nachrichten. Dieselbe Basis wie das klassische 2048.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2048 Flower Field - Kostenlos | 2048 Hub">
+  <meta property="og:description" content="Verbinde Samen zu Blumen und sammle Nachrichten. Dieselbe Basis wie das klassische 2048.">
+  <meta property="og:url" content="https://2048hub.com/de/flower-field/">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2048 Flower Field - Kostenlos | 2048 Hub">
+  <meta name="twitter:description" content="Verbinde Samen zu Blumen und sammle Nachrichten. Dieselbe Basis wie das klassische 2048.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, minimal-ui">
+  <meta name="theme-color" content="#f5f0e6">
+  <link rel="canonical" href="https://2048hub.com/de/flower-field/">
+  <link rel="shortcut icon" href="favicon.svg">
+  <link href="/fonts/flower.css" rel="stylesheet">
+  <link href="style/main.css" rel="stylesheet">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2048 Flower Field",
+  "description": "2048 Flower Field grows a calming garden: merge seeds into blooms and collect flower messages.",
+  "url": "https://2048hub.com/de/flower-field/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie spielt man?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Samen zu Blumen verbinden. Schieben und die 2/4 funktionieren wie im Original; der Grund weiterzuspielen ist der Garten, nicht nur die Punkte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ist es kostenlos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Im Browser, ohne Download, ohne Konto und ohne Werbung."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://2048hub.com/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "2048 Flower Field",
+      "item": "https://2048hub.com/de/flower-field/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="garden-bg" aria-hidden="true"></div>
+  <div class="paper-texture" aria-hidden="true"></div>
+
+  <div class="container">
+    <header class="site-header">
+      <p class="eyebrow">2048HUB | GROW &amp; HEAL</p>
+      <h1 class="title">2048 Flower Field</h1>
+      <p class="tagline">Merge seeds into blooms. Every flower is a note written for you.</p>
+    </header>
+
+    <div class="layout-grid">
+      <aside class="panel panel-left">
+        <h2 class="panel-heading">My Garden</h2>
+        <p class="panel-intro">Flower messages you've collected. They stay here, like pressed petals.</p>
+        <ul class="notebook-list"></ul>
+        <p class="notebook-empty">No notes yet. Grow your first bloom to begin.</p>
+        <button type="button" class="text-btn garden-panel-btn">Open full notebook</button>
+      </aside>
+
+      <main class="game-column">
+        <div class="stats-row">
+          <div class="stat-box">
+            <span class="stat-label">Growth</span>
+            <div class="score-container">0</div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Best growth</span>
+            <div class="best-container">0</div>
+          </div>
+          <button type="button" class="wish-drop-btn" title="Plant a seed on any tile">
+            <span class="wish-drop-icon">💧</span>
+            <span class="wish-drop-label">Wish drop</span>
+            <span class="wish-drop-count">0</span>
+          </button>
+        </div>
+
+        <div class="above-game">
+          <p class="game-intro">Slide to merge. Reach <strong>32</strong> for your first bloom.</p>
+          <a class="restart-button">New garden</a>
+        </div>
+
+        <div class="game-container">
+          <div class="game-message">
+            <p class="summary-text"></p>
+            <div class="lower">
+              <a class="keep-playing-button">Keep tending</a>
+              <a class="retry-button">Plant again</a>
+              <button type="button" class="share-btn">Share your field</button>
+            </div>
+            <canvas class="share-canvas" width="480" height="220" aria-hidden="true"></canvas>
+          </div>
+
+          <div class="grid-container">
+            <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+            <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+            <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+            <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+          </div>
+
+          <div class="tile-container"></div>
+        </div>
+      </main>
+
+      <aside class="panel panel-right">
+        <h2 class="panel-heading">How to play</h2>
+        <ul class="how-list">
+          <li>Use arrow keys or swipe to slide tiles.</li>
+          <li>Merge matching stages — seed to sprout to bloom.</li>
+          <li>At <strong>32+</strong>, a bloom opens with a gentle message.</li>
+          <li>Earn <strong>wish drops</strong> for new blooms; tap one, then a tile to plant a seed.</li>
+        </ul>
+        <div class="stage-legend">
+          <p class="legend-title">Growth stages</p>
+          <div class="legend-row"><span>🌱</span> Seed <em>2</em></div>
+          <div class="legend-row"><span>🌿</span> Sprout <em>4</em></div>
+          <div class="legend-row"><span>🌷</span> Bud <em>8</em></div>
+          <div class="legend-row"><span>🌸</span> Opening <em>16</em></div>
+          <div class="legend-row"><span>🌼</span> First Bloom <em>32</em></div>
+          <div class="legend-row"><span>☀️</span> Wishing Bloom <em>2048</em></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="flower-modal" role="dialog" aria-modal="true" aria-labelledby="flower-modal-title">
+    <div class="flower-modal-card">
+      <div class="flower-modal-bloom"></div>
+      <p class="flower-modal-emoji" aria-hidden="true">🌼</p>
+      <h2 id="flower-modal-title" class="flower-modal-title">First Bloom</h2>
+      <p class="flower-modal-text">Look — keep going, and the flower opens.</p>
+      <button type="button" class="flower-modal-keep">Keep this note</button>
+    </div>
+  </div>
+
+  <div class="garden-panel" role="dialog" aria-modal="true" aria-labelledby="garden-panel-title">
+    <div class="garden-panel-inner">
+      <button type="button" class="garden-panel-close" aria-label="Close">&times;</button>
+      <h2 id="garden-panel-title" class="panel-heading">Flower Language Notebook</h2>
+      <p class="panel-intro">Every milestone bloom leaves a whisper here.</p>
+      <ul class="notebook-list notebook-list-full"></ul>
+      <p class="notebook-empty notebook-empty-full">Your notebook is empty. Grow a bloom to fill these pages.</p>
+    </div>
+  </div>
+
+  <script src="js/bind_polyfill.js"></script>
+  <script src="js/classlist_polyfill.js"></script>
+  <script src="js/animframe_polyfill.js"></script>
+  <script src="js/flower_config.js"></script>
+  <script src="js/keyboard_input_manager.js"></script>
+  <script src="js/html_actuator.js"></script>
+  <script src="js/grid.js"></script>
+  <script src="js/tile.js"></script>
+  <script src="js/local_storage_manager.js"></script>
+  <script src="js/sound_manager.js"></script>
+  <script src="js/game_manager.js"></script>
+  <script src="js/application.js"></script>
+
+<section class="game-about" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+  <h2 style="font-size:1.15rem;margin:0 0 8px;">2048 Flower Field</h2>
+  <p>Die Verbindung ist die des Klassikers. Der Unterschied ist das Protokoll: beim ersten Erreichen bestimmter Stufen notiert das Spiel eine kurze Nachricht.</p>
+  <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+  <div>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">Wie spielt man?</h4>
+    <p style="margin:0 0 8px;">Samen zu Blumen verbinden. Schieben und die 2/4 funktionieren wie im Original; der Grund weiterzuspielen ist der Garten, nicht nur die Punkte.</p>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">Ist es kostenlos?</h4>
+    <p style="margin:0 0 8px;">Ja. Im Browser, ohne Download, ohne Konto und ohne Werbung.</p>
+  </div>
+  <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/de/guides/10-2048-variants-2026/">Varianten-Guide</a> · <a href="https://2048hub.com/de/">← Start · 2048 Hub</a></p>
+</section>
+
+<script src="../../hub-bar.js" data-hub-title="2048 Flower Field - Kostenlos" defer></script>
+</body>
+</html>

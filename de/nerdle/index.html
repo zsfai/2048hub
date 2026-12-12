@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/nerdle/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/nerdle/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/nerdle/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/nerdle/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/nerdle/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/nerdle/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/nerdle/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/nerdle/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/nerdle/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/nerdle/">
+  <meta property="og:locale" content="de_DE">
+
+
+
+
+
+
+
+
+
+<meta name="twitter:image" content="https://2048hub.com/og-image.png">
+
+
+
+
+
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nerdle | 2048 Hub</title>
+  <meta name="description" content="Nerdle kostenlos. Errate die Gleichung aus 8 Zeichen in sechs Versuchen.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://2048hub.com/de/nerdle/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://2048hub.com/de/nerdle/">
+  <meta property="og:title" content="Nerdle | 2048 Hub">
+  <meta property="og:description" content="Nerdle kostenlos. Errate die Gleichung aus 8 Zeichen in sechs Versuchen.">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta property="og:image" content="https://2048hub.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nerdle | 2048 Hub" />
+  <meta name="twitter:description" content="Nerdle kostenlos. Errate die Gleichung aus 8 Zeichen in sechs Versuchen." />
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Nerdle",
+  "description": "Guess the hidden 8-character math equation in six tries. Free Wordle-style number puzzle on 2048 Hub.",
+  "url": "https://2048hub.com/de/nerdle/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie spielt man Nerdle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter valid 8-character equations (digits and + − × ÷ =). Green means correct place, purple means wrong place, gray means not in the equation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ist Nerdle kostenlos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Spielen im Browser auf 2048 Hub."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://2048hub.com/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Nerdle",
+      "item": "https://2048hub.com/de/nerdle/"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <main id="game-container" data-msg-invalid="Keine gültige Gleichung" data-msg-win="Gelöst!" data-msg-lose="Keine Versuche mehr. Lösung:" data-msg-time="Zeit" data-msg-enter="Enter" data-msg-back="Löschen">
+    <h1>Nerdle</h1>
+    <p class="tagline">Errate die Gleichung aus 8 Zeichen in 6 Versuchen</p>
+    <div class="toolbar">
+      <label class="diff-label">Schwierigkeit
+        <select id="difficulty" aria-label="Schwierigkeit">
+          <option value="easy">Leicht</option>
+          <option value="normal" selected>Normal</option>
+          <option value="hard">Schwer</option>
+        </select>
+      </label>
+      <div id="timer" aria-live="polite">Zeit: 0s</div>
+    </div>
+    <div id="board" aria-label="Guess board"></div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="keyboard" aria-label="Equation keyboard"></div>
+    <div class="actions">
+      <button type="button" id="new-game">Neues Spiel</button>
+      <button type="button" id="reveal">Aufdecken</button>
+    </div>
+  </main>
+  <script src="./game.js"></script>
+  <script src="../hub-bar.js" defer></script>
+
+  <section class="game-about" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+    <h2 style="font-size:1.15rem;margin:0 0 8px;">Nerdle auf 2048 Hub</h2>
+    <p>Guess the hidden 8-character math equation in six tries. Free Wordle-style number puzzle on 2048 Hub.</p>
+    <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+    <div>
+      <h4 style="font-size:0.95rem;margin:12px 0 4px;">Wie spielt man Nerdle?</h4>
+      <p style="margin:0 0 8px;">Enter valid 8-character equations (digits and + − × ÷ =). Green means correct place, purple means wrong place, gray means not in the equation.</p>
+      <h4 style="font-size:0.95rem;margin:12px 0 4px;">Ist Nerdle kostenlos?</h4>
+      <p style="margin:0 0 8px;">Ja. Spielen im Browser auf 2048 Hub.</p>
+    </div>
+    <p style="margin-top:12px;font-size:0.9rem;">Profi-Version: <a href="https://nerdle.pro/" target="_blank" rel="noopener">Nerdle · nerdle.pro</a></p>
+    <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/de/">← Start · 2048 Hub</a></p>
+  </section>
+</body>
+
+</html>

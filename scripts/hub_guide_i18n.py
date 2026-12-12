@@ -270,6 +270,11 @@ HUB_GUIDE_REPL: dict[str, list[tuple[str, str]]] = {
 
 
 def apply_hub_guide(html: str, locale: str) -> str:
-    for old, new in HUB_GUIDE_REPL[locale]:
+    try:
+        from locale_wave2 import HUB_GUIDE_EXTRA
+    except ImportError:
+        HUB_GUIDE_EXTRA = {}
+    pairs = HUB_GUIDE_REPL.get(locale) or HUB_GUIDE_EXTRA.get(locale) or []
+    for old, new in pairs:
         html = html.replace(old, new)
     return html

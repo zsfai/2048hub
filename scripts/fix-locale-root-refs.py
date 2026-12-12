@@ -6,7 +6,9 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALES = ("ja", "es", "fr", "it")
+from hub_lang import FOLDER_LOCALES
+
+LOCALES = FOLDER_LOCALES
 
 
 def ups_to_root(depth_under_locale: int) -> str:

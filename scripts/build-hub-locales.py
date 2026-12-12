@@ -9,15 +9,32 @@ from pathlib import Path
 
 from hub_guide_i18n import apply_hub_guide
 from hub_lang import (
-    HREFLANG_HEAD,
+    FOLDER_LOCALES,
     HUB_HREFLANG_URLS,
     SITE,
     footer_lang,
     lang_nav,
+    render_hreflang,
 )
+from locale_wave2 import HUB_META, SCRIPT_REPL as SCRIPT_REPL_WAVE
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALE_EXCLUDE = r"(?:ja|es|fr|it)"
+LOCALE_EXCLUDE = "(?:" + "|".join(FOLDER_LOCALES) + ")"
+# These pages stay on the English root. Locale hubs must not invent /{loc}/{slug}/.
+EN_ONLY_GAMES = (
+    "out-of-control-ark",
+    "volley-random-unblocked",
+    "basket-random-unblocked",
+    "basketball-legends-unblocked",
+    "boxing-random-unblocked",
+    "monkey-mart",
+)
+
+
+def keep_english_game_urls(text: str, locale: str) -> str:
+    for slug in EN_ONLY_GAMES:
+        text = text.replace(f"{SITE}/{locale}/{slug}/", f"{SITE}/{slug}/")
+    return text
 
 META = {
     "es": {
@@ -45,6 +62,8 @@ META = {
         "guide_footer": "¿Listo para practicar? <strong>¡Elige un juego en el menú y empieza!</strong>",
         "friend_label": "Enlaces:",
         "friend_aria": "Enlaces",
+        "list_puzzles": "2048 y puzles numéricos en 2048 Hub",
+        "list_arcade": "Otros arcade en 2048 Hub",
     },
     "fr": {
         "lang": "fr",
@@ -71,6 +90,8 @@ META = {
         "guide_footer": "Prêt à vous entraîner ? <strong>Choisissez un jeu dans le menu !</strong>",
         "friend_label": "Liens amis:",
         "friend_aria": "Liens amis",
+        "list_puzzles": "2048 et puzzles numériques sur 2048 Hub",
+        "list_arcade": "Autres jeux d’arcade sur 2048 Hub",
     },
     "it": {
         "lang": "it",
@@ -97,8 +118,11 @@ META = {
         "guide_footer": "Pronto a giocare? <strong>Scegli un gioco dal menu!</strong>",
         "friend_label": "Link amici:",
         "friend_aria": "Link amici",
+        "list_puzzles": "2048 e puzzle numerici su 2048 Hub",
+        "list_arcade": "Altri arcade su 2048 Hub",
     },
 }
+META.update(HUB_META)
 
 SCRIPT_REPL = {
     "es": [
@@ -220,6 +244,7 @@ SCRIPT_REPL = {
         ),
     ],
 }
+SCRIPT_REPL.update(SCRIPT_REPL_WAVE)
 
 
 def build_index(locale: str) -> None:
@@ -240,7 +265,7 @@ def build_index(locale: str) -> None:
         html,
         count=1,
     )
-    href = HREFLANG_HEAD.format(**HUB_HREFLANG_URLS)
+    href = render_hreflang(HUB_HREFLANG_URLS, "    ")
     html = html.replace("<head>", f"<head>\n{href}", 1)
     html = re.sub(r'property="og:url" content="[^"]*"', f'property="og:url" content="{SITE}{m["path"]}"', html)
     html = re.sub(r'property="og:title" content="[^"]*"', f'property="og:title" content="{m["og_title"]}"', html)
@@ -259,6 +284,24 @@ def build_index(locale: str) -> None:
         "<p>Select your favorite 2048 variant and start playing instantly</p>",
         f"<p>{m['welcome_p']}</p>",
     )
+    html = html.replace(
+        "<p>2048 Hub is a free online hub for 2048 variants, number puzzles, and arcade classics—pick a game and play instantly in your browser.</p>",
+        f"<p>{m['welcome_p']}</p>",
+    )
+    html = html.replace(
+        "2048 Hub is a free browser collection of 2048 variants, puzzles, and arcade games. Play Classic 2048, Cupcakes, Hex, Cats, and more—no download.",
+        m["desc"],
+    )
+    html = html.replace('"inLanguage": "en"', f'"inLanguage": "{m["lang"]}"')
+    if m.get("cta_play"):
+        html = html.replace(
+            f'<a class="hub-cta-primary" href="{SITE}/classic-2048/">Play Classic 2048</a>',
+            f'<a class="hub-cta-primary" href="{SITE}/{locale}/classic-2048/">{m["cta_play"]}</a>',
+        )
+        html = html.replace(
+            f'<a class="hub-cta-secondary" href="{SITE}/guides/how-to-beat-2048/">How to beat 2048</a>',
+            f'<a class="hub-cta-secondary" href="{SITE}/{locale}/guides/how-to-beat-2048/">{m["cta_guide"]}</a>',
+        )
     html = html.replace("<span>Instant Play</span>", f"<span>{m['feat1']}</span>")
     html = html.replace("<span>Multiple Variants</span>", f"<span>{m['feat2']}</span>")
     html = html.replace("<span>Cross Platform</span>", f"<span>{m['feat3']}</span>")
@@ -273,7 +316,11 @@ def build_index(locale: str) -> None:
     )
     html = html.replace(
         "<h3 class=\"quick-links-title\">🎯 Quick Game Access</h3>",
-        f"<h3 class=\"quick-links-title\">🎯 {m['quick']}</h3>",
+        f"<h3 class=\"quick-links-title\">{m['quick']}</h3>",
+    )
+    html = html.replace(
+        "<h3 class=\"quick-links-title\">Quick Game Access</h3>",
+        f"<h3 class=\"quick-links-title\">{m['quick']}</h3>",
     )
     html = html.replace(
         "<p>&copy; 2048 Hub - All rights reserved.</p>",
@@ -290,16 +337,26 @@ def build_index(locale: str) -> None:
         count=1,
     )
     html = re.sub(
-        rf'href="https://2048hub.com/(?!{LOCALE_EXCLUDE}/)([^"/]+)/"',
+        rf'href="{re.escape(SITE)}/(?!{LOCALE_EXCLUDE}/)([^"/]+)/"',
         rf'href="{SITE}/{locale}/\1/"',
+        html,
+    )
+    html = re.sub(
+        rf'"url": "{re.escape(SITE)}/(?!{LOCALE_EXCLUDE}/)([^"/]+)/"',
+        rf'"url": "{SITE}/{locale}/\1/"',
         html,
     )
     # Friend links: locale-specific pro sites (Sudoku / Schulte only; no Nerdle/Kakuro)
     html = html.replace('aria-label="Friend links"', f'aria-label="{m["friend_aria"]}"')
     html = html.replace("Friend Links:", m["friend_label"])
-    html = html.replace('href="https://schultetable.pro/"', f'href="https://schultetable.pro/{locale}/"')
-    html = html.replace('href="https://sudokux.pro/"', f'href="https://sudokux.pro/{locale}/"')
+    if locale in {"es", "fr", "it", "ja"}:
+        html = html.replace('href="https://schultetable.pro/"', f'href="https://schultetable.pro/{locale}/"')
+        html = html.replace('href="https://sudokux.pro/"', f'href="https://sudokux.pro/{locale}/"')
+    if m.get("list_puzzles"):
+        html = html.replace("2048 and number puzzles on 2048 Hub", m["list_puzzles"])
+        html = html.replace("Other arcade games on 2048 Hub", m["list_arcade"])
     html = apply_hub_guide(html, locale)
+    html = keep_english_game_urls(html, locale)
     (ROOT / locale / "index.html").write_text(html, encoding="utf-8")
 
 
@@ -331,7 +388,7 @@ def inject_lang_nav(html: str, active: str, aria: str) -> str:
 def patch_hub(path: Path, active: str, aria: str = "Language") -> None:
     html = path.read_text(encoding="utf-8")
     html = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*"[^>]*>\s*', "\n", html)
-    href = HREFLANG_HEAD.format(**HUB_HREFLANG_URLS)
+    href = render_hreflang(HUB_HREFLANG_URLS, "    ")
     html = html.replace("<head>", f"<head>\n{href}", 1)
     html = inject_lang_nav(html, active, aria)
     path.write_text(html, encoding="utf-8")
@@ -346,14 +403,21 @@ def build_script(locale: str) -> None:
         rf"url: '{SITE}/{locale}/\1/'",
         text,
     )
+    text = keep_english_game_urls(text, locale)
     (ROOT / locale / "script.js").write_text(text, encoding="utf-8")
 
 
 def main() -> None:
-    for loc in ("es", "fr", "it"):
+    # es/fr/it hub pages keep their committed copy. Rebuilding them from the
+    # English index drops translations the current replacement table does not cover.
+    hub_locales = ("pt", "de", "tr", "ko")
+    shutil.copy2(ROOT / "styles.css", ROOT / "ja" / "styles.css")
+    for loc in ("es", "fr", "it", *hub_locales):
         d = ROOT / loc
         d.mkdir(exist_ok=True)
         shutil.copy2(ROOT / "styles.css", d / "styles.css")
+    for loc in hub_locales:
+        d = ROOT / loc
         if (ROOT / "manifest.json").is_file():
             shutil.copy2(ROOT / "manifest.json", d / "manifest.json")
         if (ROOT / "favicon.svg").is_file():
@@ -364,7 +428,9 @@ def main() -> None:
 
     patch_hub(ROOT / "index.html", "en")
     patch_hub(ROOT / "ja" / "index.html", "ja", "言語")
-    print("hub en/ ja/ nav updated")
+    for loc in ("es", "fr", "it"):
+        patch_hub(ROOT / loc / "index.html", loc, META[loc]["aria"])
+    print("hub en/ ja/ es/ fr/ it/ nav updated")
 
 
 if __name__ == "__main__":

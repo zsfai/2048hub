@@ -10,7 +10,14 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
-from hub_lang import SITE, game_hreflang_urls
+from hub_lang import (
+    FOLDER_LOCALES,
+    HUB_HREFLANG_URLS,
+    SITE,
+    game_hreflang_urls,
+    hreflang_attr_urls,
+    html_lang,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -24,7 +31,7 @@ EN_ONLY_GAMES = {
     "monkey-mart",
 }
 LONGFORM_GUIDES = {"how-to-beat-2048", "10-2048-variants-2026"}
-LOCALES = ("ja", "es", "fr", "it")
+LOCALES = FOLDER_LOCALES
 ASSET_SUFFIXES = {
     ".png",
     ".jpg",
@@ -192,7 +199,7 @@ def expected_lang_for_file(path: Path) -> str:
     rel = path.relative_to(ROOT).as_posix()
     parts = rel.split("/")
     if parts[0] in LOCALES:
-        return parts[0]
+        return html_lang(parts[0])
     return "en"
 
 
@@ -229,13 +236,10 @@ def looks_english(text: str) -> bool:
 
 
 def guide_hreflang_urls(rel: str) -> dict[str, str]:
-    return {
+    return hreflang_attr_urls({
         "en": f"{SITE}/{rel}/",
-        "ja": f"{SITE}/ja/{rel}/",
-        "es": f"{SITE}/es/{rel}/",
-        "fr": f"{SITE}/fr/{rel}/",
-        "it": f"{SITE}/it/{rel}/",
-    }
+        **{loc: f"{SITE}/{loc}/{rel}/" for loc in LOCALES},
+    })
 
 
 def actual_hreflang(path: Path) -> dict[str, str]:
@@ -310,15 +314,8 @@ def run_audit() -> dict:
 
     # --- Hreflang: localized games ---
     for slug in game_slugs():
-        exp = dict(game_hreflang_urls(slug))
-        exp["x-default"] = exp["en"]
-        for base, code in [
-            (ROOT, "en"),
-            (ROOT / "ja", "ja"),
-            (ROOT / "es", "es"),
-            (ROOT / "fr", "fr"),
-            (ROOT / "it", "it"),
-        ]:
+        exp = hreflang_attr_urls(game_hreflang_urls(slug))
+        for base, code in [(ROOT, "en"), *((ROOT / loc, loc) for loc in LOCALES)]:
             p = base / slug / "index.html"
             if not p.is_file():
                 # Missing locale page but hreflang elsewhere may still point here
@@ -392,14 +389,7 @@ def run_audit() -> dict:
                 )
 
     # --- Hub home hreflang ---
-    hub_exp = {
-        "en": f"{SITE}/",
-        "ja": f"{SITE}/ja/",
-        "es": f"{SITE}/es/",
-        "fr": f"{SITE}/fr/",
-        "it": f"{SITE}/it/",
-        "x-default": f"{SITE}/",
-    }
+    hub_exp = hreflang_attr_urls(HUB_HREFLANG_URLS)
     for path, _code in [
         (ROOT / "index.html", "en"),
         *((ROOT / loc / "index.html", loc) for loc in LOCALES),
@@ -422,7 +412,6 @@ def run_audit() -> dict:
     for slug in LONGFORM_GUIDES:
         rel = f"guides/{slug}"
         exp = guide_hreflang_urls(rel)
-        exp["x-default"] = exp["en"]
         for base in [ROOT, *(ROOT / loc for loc in LOCALES)]:
             p = base / "guides" / slug / "index.html"
             if not p.is_file():
@@ -492,8 +481,8 @@ def run_audit() -> dict:
         lang_m = HTML_LANG_RE.search(text)
         expected_lang = expected_lang_for_file(html_path)
         if lang_m:
-            got_lang = lang_m.group(1).split("-")[0].lower()
-            if got_lang != expected_lang and not is_stub:
+            got_lang = lang_m.group(1)
+            if got_lang.lower() != expected_lang.lower() and not is_stub:
                 issues.append(
                     issue(
                         "P1",
@@ -586,7 +575,7 @@ def run_audit() -> dict:
             )
 
     # --- Meta quality: locale pages with English twitter/og ---
-    for loc in ("es", "fr", "it"):
+    for loc in ("es", "fr", "it", "pt", "de", "tr", "ko"):
         for slug in game_slugs():
             p = ROOT / loc / slug / "index.html"
             if not p.is_file():

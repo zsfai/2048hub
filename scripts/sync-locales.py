@@ -7,17 +7,34 @@ import shutil
 import sys
 from pathlib import Path
 
+from hub_lang import html_lang, render_hreflang, game_hreflang_urls
+from locale_wave2 import (
+    BYD_JS_EXTRA as BYD_JS_EXTRA_WAVE,
+    CLASSIC_2048_SECTION as CLASSIC_2048_SECTION_WAVE,
+    COUCH_2048_BLOCK as COUCH_2048_BLOCK_WAVE,
+    COMMON_REPLACEMENTS as COMMON_REPLACEMENTS_WAVE,
+    EXPLANATION as EXPLANATION_WAVE,
+    GAME_META as GAME_META_WAVE,
+    HOW_TO_MARK,
+    HTML_EXPLANATION as HTML_EXPLANATION_WAVE,
+    LOCALE_INTRO as LOCALE_INTRO_WAVE,
+    OG_LOCALE as OG_LOCALE_WAVE,
+    PATCH_TAILS,
+    UI_PAIRS,
+)
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://2048hub.com"
-LOCALES = ("es", "fr", "it")
+LOCALES = ("es", "fr", "it", "pt", "de", "tr", "ko")
 
 # All game folders under ja/ (hub copies)
 def game_slugs() -> list[str]:
     ja = ROOT / "ja"
+    skip = {"guides"}
     return sorted(
         p.name
         for p in ja.iterdir()
-        if p.is_dir() and (ROOT / p.name).is_dir()
+        if p.is_dir() and p.name not in skip and (ROOT / p.name).is_dir()
     )
 
 GAME_META_ES: dict[str, tuple[str, str]] = {
@@ -366,7 +383,9 @@ GAME_META_IT: dict[str, tuple[str, str]] = {
 }
 
 GAME_META_BY_LOCALE = {"es": GAME_META_ES, "fr": GAME_META_FR, "it": GAME_META_IT}
+GAME_META_BY_LOCALE.update(GAME_META_WAVE)
 OG_LOCALE = {"es": "es_ES", "fr": "fr_FR", "it": "it_IT"}
+OG_LOCALE.update(OG_LOCALE_WAVE)
 
 LOCALE_INTRO = {
     "es": {
@@ -388,6 +407,7 @@ LOCALE_INTRO = {
         "default": "Unisci le <strong>tessere</strong>!",
     },
 }
+LOCALE_INTRO.update(LOCALE_INTRO_WAVE)
 
 EXPLANATION = {
     "es": (
@@ -406,6 +426,7 @@ EXPLANATION = {
         'Due tessere uguali <strong>si uniscono</strong> al contatto!'
     ),
 }
+EXPLANATION.update(EXPLANATION_WAVE)
 
 HTML_EXPLANATION = {
     "es": (
@@ -421,6 +442,7 @@ HTML_EXPLANATION = {
         'Usa le <strong>frecce</strong> per spostare le tessere. '
     ),
 }
+HTML_EXPLANATION.update(HTML_EXPLANATION_WAVE)
 
 COMMON_REPLACEMENTS = {
     "es": [
@@ -756,6 +778,7 @@ COMMON_REPLACEMENTS = {
         ('"name": "Home"', '"name": "Inizio"'),
     ],
 }
+COMMON_REPLACEMENTS.update(COMMON_REPLACEMENTS_WAVE)
 
 CLASSIC_2048_SECTION = {
     "es": """<section class="game-explanation">
@@ -795,6 +818,7 @@ CLASSIC_2048_SECTION = {
       </p>
     </section>""",
 }
+CLASSIC_2048_SECTION.update(CLASSIC_2048_SECTION_WAVE)
 
 COUCH_2048_BLOCK = {
     "es": """<h2>Cómo jugar:</h2>
@@ -819,6 +843,7 @@ COUCH_2048_BLOCK = {
                     <li>⭐️ Goditi la vittoria! <small>(opzionale)</small></li>
                 </ul>""",
 }
+COUCH_2048_BLOCK.update(COUCH_2048_BLOCK_WAVE)
 
 BYD_JS_EXTRA = {
     "es": {
@@ -840,10 +865,75 @@ BYD_JS_EXTRA = {
         "I scored": "Ho segnato",
     },
 }
+BYD_JS_EXTRA.update(BYD_JS_EXTRA_WAVE)
 
 
 def patch_game_html(html: str, locale: str, slug: str = "") -> str:
     expl = HTML_EXPLANATION[locale]
+    extra = PATCH_TAILS.get(locale)
+    if extra:
+        cats = expl + extra["cats"]
+        merge_tail = extra["merge"]
+        minecraft = f'{expl}{extra["minecraft"]}'
+        byd = f'{expl}{extra["byd"]}'
+        cup = f'{expl}{extra["cup"]}'
+        taylor_h2 = extra["taylor_h2"]
+        aria = extra["aria"]
+        if slug == "2048-cats":
+            html = re.sub(
+                r'<p class="game-explanation">\s*.*?</p>',
+                f'<p class="game-explanation">\n      {cats}\n    </p>',
+                html,
+                count=1,
+                flags=re.DOTALL,
+            )
+        else:
+            html = re.sub(
+                r'<strong class="important">How to play:</strong> Use your <strong>arrow keys</strong> to move the tiles\. When two tiles with the same cat rank touch, they <strong>merge into one!</strong>',
+                cats,
+                html,
+            )
+            html = re.sub(
+                r'<strong class="important">How to play:</strong> Use your <strong>arrow keys</strong> to move the tiles\. When two tiles with the same number touch, they <strong>merge into one!</strong>',
+                expl + merge_tail,
+                html,
+            )
+        html = re.sub(
+            r'<strong class="important">How to play:</strong> Use your <strong>arrow keys</strong> or swipe to combine similar Minecraft blocks and score points!',
+            minecraft,
+            html,
+        )
+        html = re.sub(
+            r'<strong class="important">How to play:</strong> Use your <strong>arrow keys</strong> to move the tiles\. When two\s+tiles with the same symbol touch, they <strong>get promoted!</strong> Merge BYD cars to unlock your dream car!',
+            byd,
+            html,
+            flags=re.DOTALL,
+        )
+        html = re.sub(
+            r'<strong class="important">How to play:</strong> Use your <strong>arrow keys</strong> to move the tiles\. When two\s+tiles with the same symbol touch, they <strong>get promoted!</strong>',
+            cup,
+            html,
+            flags=re.DOTALL,
+        )
+        if "Pure 2048 Experience" in html:
+            html = re.sub(
+                r'<section class="game-explanation">.*?</section>',
+                CLASSIC_2048_SECTION[locale],
+                html,
+                count=1,
+                flags=re.DOTALL,
+            )
+        if "<h2>How to play:</h2>" in html:
+            html = re.sub(
+                r'<h2>How to play:</h2>\s*<ul>.*?</ul>',
+                COUCH_2048_BLOCK[locale],
+                html,
+                count=1,
+                flags=re.DOTALL,
+            )
+        html = html.replace("<h2>How to Play Taylor Swift 2048</h2>", f"<h2>{taylor_h2}</h2>")
+        html = html.replace('aria-label="How to play instructions"', aria)
+        return html
     cats = {
         "es": f'{expl}Si dos gatos del mismo rango se tocan, <strong>¡se fusionan!</strong>',
         "fr": f'{expl}Deux chats du même rang <strong>fusionnent</strong> au contact !',
@@ -987,18 +1077,15 @@ def apply_replacements(text: str, locale: str) -> str:
 
 def patch_index_meta(html: str, slug: str, locale: str) -> str:
     meta_map = GAME_META_BY_LOCALE[locale]
-    if slug not in meta_map:
-        return html
-    title, desc = meta_map[slug]
+    title = desc = None
+    if slug in meta_map:
+        title, desc = meta_map[slug]
     canon = f"{SITE}/{locale}/{slug}/"
-    en = f"{SITE}/{slug}/"
-    ja = f"{SITE}/ja/{slug}/"
-    es = f"{SITE}/es/{slug}/"
-    fr = f"{SITE}/fr/{slug}/"
-    it = f"{SITE}/it/{slug}/"
+    lang = html_lang(locale)
 
-    html = re.sub(r"<title>[^<]*</title>", f"<title>{title}</title>", html, count=1)
-    if re.search(r'<meta name="description"', html):
+    if title:
+        html = re.sub(r"<title>[^<]*</title>", f"<title>{title}</title>", html, count=1)
+    if desc and re.search(r'<meta name="description"', html):
         html = re.sub(
             r'<meta name="description"[^>]*>',
             f'<meta name="description" content="{desc}">',
@@ -1006,37 +1093,49 @@ def patch_index_meta(html: str, slug: str, locale: str) -> str:
             count=1,
         )
     html = re.sub(r'<link[^>]*hreflang="[^"]*"[^>]*>\s*', "", html)
-    html = re.sub(r'<html[^>]*>', f'<html lang="{locale}">', html, count=1)
-    html = re.sub(r"<html>", f'<html lang="{locale}">', html, count=1)
+    html = re.sub(r'<html[^>]*>', f'<html lang="{lang}">', html, count=1)
+    html = re.sub(r"<html>", f'<html lang="{lang}">', html, count=1)
     if 'rel="canonical"' in html:
         html = re.sub(r'<link rel="canonical" href="[^"]*"', f'<link rel="canonical" href="{canon}"', html, count=1)
     else:
         html = html.replace("<head>", f'<head>\n  <link rel="canonical" href="{canon}">', 1)
-    links = HREFLANG_LINKS.format(en=en, ja=ja, es=es, fr=fr, it=it)
+    links = render_hreflang(game_hreflang_urls(slug), "  ")
     html = html.replace("<head>", f"<head>\n{links}", 1)
     html = re.sub(r'property="og:url" content="[^"]*"', f'property="og:url" content="{canon}"', html, count=1)
-    html = re.sub(r'property="og:title" content="[^"]*"', f'property="og:title" content="{title}"', html, count=1)
-    html = re.sub(r'property="og:description" content="[^"]*"', f'property="og:description" content="{desc}"', html, count=1)
+    html = html.replace(f'"item": "{SITE}/"', f'"item": "{SITE}/{locale}/"')
+    html = html.replace(f'"item": "{SITE}/{slug}/"', f'"item": "{canon}"')
+    html = html.replace(f'"url": "{SITE}/{slug}/"', f'"url": "{canon}"')
+    html = re.sub(
+        r'(?:name|property)="twitter:url" content="[^"]*"',
+        f'property="twitter:url" content="{canon}"',
+        html,
+        count=1,
+    )
+    if title:
+        html = re.sub(r'property="og:title" content="[^"]*"', f'property="og:title" content="{title}"', html, count=1)
+    if desc:
+        html = re.sub(r'property="og:description" content="[^"]*"', f'property="og:description" content="{desc}"', html, count=1)
     # Support both name= and property= twitter meta (some shells use property=).
     html = re.sub(
         r'(?:name|property)="twitter:title" content="[^"]*"',
-        f'name="twitter:title" content="{title}"',
+        f'name="twitter:title" content="{title}"' if title else r'name="twitter:title" content="\g<0>"',
         html,
         count=1,
-    )
-    html = re.sub(
-        r'(?:name|property)="twitter:description"\s*content="[^"]*"',
-        f'name="twitter:description" content="{desc}"',
-        html,
-        count=1,
-    )
-    # Multiline twitter:description (content on next line)
-    html = re.sub(
-        r'(?:name|property)="twitter:description"\s*\n\s*content="[^"]*"',
-        f'name="twitter:description" content="{desc}"',
-        html,
-        count=1,
-    )
+    ) if title else html
+    if desc:
+        html = re.sub(
+            r'(?:name|property)="twitter:description"\s*content="[^"]*"',
+            f'name="twitter:description" content="{desc}"',
+            html,
+            count=1,
+        )
+    if desc:
+        html = re.sub(
+            r'(?:name|property)="twitter:description"\s*\n\s*content="[^"]*"',
+            f'name="twitter:description" content="{desc}"',
+            html,
+            count=1,
+        )
     og_locale = OG_LOCALE[locale]
     if 'property="og:locale"' not in html:
         html = html.replace("<head>", f'<head>\n  <meta property="og:locale" content="{og_locale}">', 1)
@@ -1071,6 +1170,9 @@ def patch_localization(path: Path, slug: str, locale: str) -> None:
             text = text[:start] + text[end:]
             loc_span = None
         elif locale == "it" and "Come giocare" not in block and "How to play" in block:
+            text = text[:start] + text[end:]
+            loc_span = None
+        elif locale in HOW_TO_MARK and HOW_TO_MARK[locale] not in block and "How to play" in block:
             text = text[:start] + text[end:]
             loc_span = None
     if not loc_span:
@@ -1113,7 +1215,10 @@ def _ui_patch(block: str, locale: str, intro: str, expl: str) -> str:
         block,
         count=1,
     )
-    pairs = {
+    if locale in UI_PAIRS:
+        pairs = UI_PAIRS[locale]
+    else:
+        pairs = {
         "es": [
             ('"%restart-button"       : "New Game"', '"%restart-button"       : "Nueva partida"'),
             ('"%restart-button"       : "Play Again"', '"%restart-button"       : "Jugar de nuevo"'),
@@ -1150,6 +1255,85 @@ def _ui_patch(block: str, locale: str, intro: str, expl: str) -> str:
     return block
 
 
+_FAQ_PLAY = {
+    "pt": "Como se joga?",
+    "de": "Wie spielt man?",
+    "tr": "Nasıl oynanır?",
+    "ko": "어떻게 하나요?",
+}
+_FAQ_FREE_Q = {
+    "pt": "É grátis?",
+    "de": "Ist es kostenlos?",
+    "tr": "Ücretsiz mi?",
+    "ko": "무료인가요?",
+}
+_FAQ_FREE_A = {
+    "pt": "Sim. No navegador, sem download, sem conta e sem anúncios.",
+    "de": "Ja. Im Browser, ohne Download, ohne Konto und ohne Werbung.",
+    "tr": "Evet. Tarayıcıda, indirme yok, hesap yok, reklam yok.",
+    "ko": "네. 브라우저에서 설치 없이, 계정 없이, 광고 없이 플레이합니다.",
+}
+_RELATED = {
+    "pt": ("Mais no 2048 Hub", "Como ganhar no 2048", "Todos os guias"),
+    "de": ("Mehr auf 2048 Hub", "2048 gewinnen", "Alle Anleitungen"),
+    "tr": ("2048 Hub'da diğerleri", "2048 nasıl kazanılır", "Tüm rehberler"),
+    "ko": ("2048 Hub의 다른 글", "2048에서 이기는 법", "모든 공략"),
+}
+
+
+def _short_faq_question(locale: str, question: str) -> str | None:
+    if re.match(r"^Is\b", question) or re.search(r"\bfree\b", question, re.I):
+        return _FAQ_FREE_Q[locale]
+    if re.match(r"^(How|What|Does|Can)\b", question):
+        return _FAQ_PLAY[locale]
+    return None
+
+
+def localize_short_faq(html: str, locale: str) -> str:
+    """Short FAQ prompts and the classic related-links row, matching es/fr/it."""
+    if locale not in _FAQ_PLAY:
+        return html
+
+    def repl(m: re.Match) -> str:
+        new = _short_faq_question(locale, m.group(2))
+        if not new:
+            return m.group(0)
+        return m.group(1) + new + m.group(3)
+
+    html = re.sub(r"(<h4[^>]*>)([^<]*)(</h4>)", repl, html)
+    html = re.sub(r'("name": ")((?:How|Is|What|Does|Can)\b[^"]*)(")', repl, html)
+    html = re.sub(
+        r'(<p style="margin:0 0 8px;">)Yes\.[^<]*(</p>)',
+        lambda m: m.group(1) + _FAQ_FREE_A[locale] + m.group(2),
+        html,
+    )
+    html = re.sub(
+        r'("text": ")Yes\.[^"]*(")',
+        lambda m: m.group(1) + _FAQ_FREE_A[locale] + m.group(2),
+        html,
+    )
+    if "Related on 2048 Hub" in html:
+        heading, howto, all_guides = _RELATED[locale]
+        html = html.replace("Related on 2048 Hub", heading)
+        html = html.replace(
+            'href="https://2048hub.com/guides/how-to-beat-2048/">How to Beat 2048',
+            f'href="{SITE}/{locale}/guides/how-to-beat-2048/">{howto}',
+        )
+        html = html.replace(
+            'href="https://2048hub.com/2048-cupcakes/">2048 Cupcakes',
+            f'href="{SITE}/{locale}/2048-cupcakes/">2048 Cupcakes',
+        )
+        html = html.replace(
+            'href="https://2048hub.com/hex-2048/">Hex 2048',
+            f'href="{SITE}/{locale}/hex-2048/">Hex 2048',
+        )
+        html = html.replace(
+            'href="https://2048hub.com/guides/">All guides',
+            f'href="{SITE}/{locale}/guides/">{all_guides}',
+        )
+    return html
+
+
 def process_slug(slug: str, locale: str) -> None:
     d = ROOT / locale / slug
     if not d.is_dir():
@@ -1171,9 +1355,14 @@ def process_slug(slug: str, locale: str) -> None:
             continue
         orig = text
         text = apply_replacements(text, locale)
+        text = text.replace(
+            'href="https://2048hub.com/">←',
+            f'href="{SITE}/{locale}/">←',
+        )
         if path.name == "index.html":
             text = patch_game_html(text, locale, slug)
             text = patch_index_meta(text, slug, locale)
+            text = localize_short_faq(text, locale)
             text = inject_hub_bar(text, title)
             path.write_text(text, encoding="utf-8")
             continue
@@ -1201,7 +1390,7 @@ def main() -> None:
     locales = LOCALES
     for arg in sys.argv:
         if arg.startswith("--only="):
-            locales = (arg.split("=", 1)[1],)
+            locales = tuple(part for part in arg.split("=", 1)[1].split(",") if part)
     slugs = game_slugs()
     for locale in locales:
         (ROOT / locale).mkdir(exist_ok=True)
@@ -1211,7 +1400,7 @@ def main() -> None:
                 copy_slug(slug, locale)
                 print(f"  copied {slug}")
             process_slug(slug, locale)
-    print("es/ fr/ it/ sync complete")
+    print("locale sync complete:", ", ".join(locales))
 
 
 if __name__ == "__main__":

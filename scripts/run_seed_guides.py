@@ -8,7 +8,11 @@ from __future__ import annotations
 
 import html
 import json
+import sys
 from pathlib import Path
+
+from hub_lang import html_lang
+from locale_wave2 import GUIDE_INDEX
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://2048hub.com"
@@ -84,7 +88,7 @@ def en_article(slug: str, title: str, desc: str, sections: list[tuple]) -> str:
 def stub(loc: str, slug: str, title: str) -> str:
     en = f"{SITE}/guides/{slug}/"
     return f"""<!DOCTYPE html>
-<html lang="{loc}">
+<html lang="{html_lang(loc)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -569,6 +573,7 @@ def locale_index(loc: str) -> str:
             "Guide in italiano",
             "Guide brevi in inglese",
         ),
+        **GUIDE_INDEX,
     }
     h1, desc, back, long_h, short_h = copy[loc]
     long_items = "".join(
@@ -581,7 +586,7 @@ def locale_index(loc: str) -> str:
     )
     url = f"{SITE}/{loc}/guides/"
     return f"""<!DOCTYPE html>
-<html lang="{loc}">
+<html lang="{html_lang(loc)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -680,14 +685,15 @@ def write_config(entries: list[tuple[str, str]]) -> None:
         "window.renderHubGuides = function(container) {",
         "    if (!container || !window.hubGuides || !window.hubGuides.length) return;",
         "    if (container.querySelector('a')) return;",
-        "    var m = location.pathname.match(/^\\/(ja|es|fr|it)(\\/|$)/);",
+        "    var m = location.pathname.match(/^\\/(ja|es|fr|it|pt|de|tr|ko)(\\/|$)/);",
         "    var loc = m ? m[1] : '';",
-        "    var labels = { ja: 'すべてのガイド', es: 'Todas las guías', fr: 'Tous les guides', it: 'Tutte le guide' };",
+        "    var full = { ja: 1, es: 1, fr: 1, it: 1, pt: 1, de: 1, tr: 1, ko: 1 };",
+        "    var labels = { ja: 'すべてのガイド', es: 'Todas las guías', fr: 'Tous les guides', it: 'Tutte le guide', pt: 'Todos os guias', de: 'Alle Anleitungen', tr: 'Tüm rehberler', ko: '모든 공략' };",
         "    var allHref = loc ? 'https://2048hub.com/' + loc + '/guides/' : 'https://2048hub.com/guides/';",
         "    var parts = ['<a href=\"' + allHref + '\">' + (labels[loc] || 'All guides') + '</a>'];",
         "    window.hubGuides.forEach(function(guide) {",
         "        var url = guide.url;",
-        "        if (loc && window.LOCALIZED_GUIDE_SLUGS.indexOf(guide.slug) !== -1) {",
+        "        if (loc && full[loc] && window.LOCALIZED_GUIDE_SLUGS.indexOf(guide.slug) !== -1) {",
         "            url = 'https://2048hub.com/' + loc + '/guides/' + guide.slug + '/';",
         "        }",
         "        parts.push('<span class=\"hub-guides-sep\" aria-hidden=\"true\"> · </span>');",
@@ -702,8 +708,29 @@ def write_config(entries: list[tuple[str, str]]) -> None:
     (ROOT / "guides-config.js").write_text("\n".join(lines), encoding="utf-8")
 
 
+def write_shells(locales: tuple[str, ...]) -> None:
+    for loc in locales:
+        for slug, title, *_rest in GUIDES:
+            stub_path = ROOT / loc / "guides" / slug / "index.html"
+            stub_path.parent.mkdir(parents=True, exist_ok=True)
+            stub_path.write_text(stub(loc, slug, title), encoding="utf-8")
+        idx = ROOT / loc / "guides" / "index.html"
+        idx.parent.mkdir(parents=True, exist_ok=True)
+        idx.write_text(locale_index(loc), encoding="utf-8")
+        print("guide shell", loc)
+
+
 def main() -> None:
+    shells = None
+    for arg in sys.argv:
+        if arg.startswith("--shells="):
+            shells = tuple(part for part in arg.split("=", 1)[1].split(",") if part)
     entries = list(EXISTING) + [(s, t) for s, t, *_ in GUIDES]
+    if shells:
+        write_shells(shells)
+        write_config(entries)
+        print("shells only", ",".join(shells))
+        return
     for slug, title, desc, sections in GUIDES:
         path = ROOT / "guides" / slug / "index.html"
         path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/parity/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/parity/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/parity/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/parity/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/parity/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/parity/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/parity/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/parity/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/parity/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/parity/">
+  <meta property="og:locale" content="ko_KR">
+
+
+
+
+
+
+
+
+
+<meta name="twitter:image" content="https://2048hub.com/parity/images/screenshot.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+
+
+
+
+<meta charset="utf-8" />
+    <meta name="viewport" content="initial-scale=1.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>패리티 - 숫자 퍼즐 | 2048 Hub</title>
+    <meta name="description" content="흑백 숫자 퍼즐. 숫자를 뒤집어 맞추세요.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://2048hub.com/ko/parity/">
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://2048hub.com/ko/parity/">
+    <meta property="og:title" content="패리티 - 숫자 퍼즐 | 2048 Hub">
+    <meta property="og:description" content="흑백 숫자 퍼즐. 숫자를 뒤집어 맞추세요.">
+    <meta property="og:site_name" content="2048 Hub">
+    <meta property="og:image" content="https://2048hub.com/parity/images/screenshot.png" />
+    <script src="scripts/production.min.js"></script>
+    <link href="styles/style.css" rel="stylesheet" type="text/css" />
+    <link href="styles/mobile.css" rel="stylesheet" type="text/css" media="screen and (max-device-width:800px)" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Parity",
+  "description": "Parity is a black-and-white number puzzle: flip tiles to hit each level target. Free online.",
+  "url": "https://2048hub.com/ko/parity/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Web Browser",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og-image.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A numbers puzzle where you flip tiles black and white to match the target."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "무료인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 브라우저에서 설치 없이, 계정 없이, 광고 없이 플레이합니다."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://2048hub.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Parity",
+      "item": "https://2048hub.com/ko/parity/"
+    }
+  ]
+}
+  </script>
+</head>
+  <body>
+    <div id="container">
+      <p id="title" class="light poiret center">parity</p>
+      <div id="box">
+        <div id="overlay">
+          <h1></h1>
+          <div id="content"></div>
+          <div id="holder">
+            <button> </button>
+          </div>
+        </div>
+        <div id="swipeArea"></div>
+        <div class="dSelected" id="selector"></div>
+        <div id="introtutorial"></div>
+        <table id="board">
+          <tbody id="board_body">
+            <tr>
+              <td class="cell center" data-x="0" data-y="0">4</td>
+              <td class="cell center" data-x="1" data-y="0">4</td>
+              <td class="cell center" data-x="2" data-y="0">4</td>
+            </tr>
+            <tr>
+              <td class="cell center" data-x="0" data-y="1">4</td>
+              <td class="cell center" data-x="1" data-y="1">4</td>
+              <td class="cell center" data-x="2" data-y="1">4</td>
+            </tr>
+            <tr>
+              <td class="cell center" data-x="0" data-y="2">4</td>
+              <td class="cell center selected" data-x="1" data-y="2">4</td>
+              <td class="cell center" data-x="2" data-y="2">4</td>
+            </tr>
+            <tr>
+              <td colspan="2"><a id="level" href="#" class="light poiret left">level #</a></td>
+              <td colspan="2" class="right">
+                <a id="reset" href="#" class="poiret"><img src="images/reset.png" style="width:7vh;" /></a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <script src="../hub-bar.js" defer></script>
+  
+<section class="game-about" style="max-width:720px;margin:24px auto;padding:16px;font-family:system-ui,sans-serif;line-height:1.5;color:#333;">
+  <h2 style="font-size:1.15rem;margin:0 0 8px;">Parity on 2048 Hub</h2>
+  <p>Parity is a black-and-white number puzzle: flip tiles to hit each level target. Free online.</p>
+  <h3 style="font-size:1rem;margin:16px 0 8px;">FAQ</h3>
+  <div>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">어떻게 하나요?</h4>
+    <p style="margin:0 0 8px;">A numbers puzzle where you flip tiles black and white to match the target.</p>
+    <h4 style="font-size:0.95rem;margin:12px 0 4px;">무료인가요?</h4>
+    <p style="margin:0 0 8px;">네. 브라우저에서 설치 없이, 계정 없이, 광고 없이 플레이합니다.</p>
+  </div>
+  <p style="margin-top:12px;font-size:0.9rem;"><a href="https://2048hub.com/ko/">← 홈 · 2048 Hub</a></p>
+</section>
+
+</body>
+</html>

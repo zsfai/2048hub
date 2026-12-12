@@ -26,8 +26,8 @@
     --shadow: 0 1px 0 rgba(23, 26, 31, 0.04);
     --radius: 6px;
     --icon-radius: 16px;
-    --font-display: "Space Grotesk", "Segoe UI", sans-serif;
-    --font-body: "IBM Plex Sans", "Segoe UI", sans-serif;
+    --font-display: "Space Grotesk", "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    --font-body: "IBM Plex Sans", "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -183,12 +183,27 @@ body {
 
 .lang-switch--quad .lang-switch__option,
 .lang-switch--multi .lang-switch__option {
-    padding: 7px 4px;
+    padding: 7px 2px;
+    letter-spacing: 0.02em;
+    font-size: 0.64rem;
+}
+
+.lang-switch--sidebar.lang-switch--multi {
+    flex-wrap: wrap;
+}
+
+.lang-switch--sidebar.lang-switch--multi .lang-switch__option {
+    flex: 1 1 18%;
 }
 
 .footer-lang .lang-switch {
     margin: 0 auto;
-    max-width: 320px;
+    max-width: 440px;
+    flex-wrap: wrap;
+}
+
+.footer-lang .lang-switch__option {
+    flex: 1 1 18%;
 }
 
 .menu-title {
@@ -1224,8 +1239,9 @@ body {
     }
 
     .lang-switch--header .lang-switch__option {
-        padding: 6px 5px;
-        font-size: 0.62rem;
+        padding: 6px 2px;
+        font-size: 0.58rem;
+        letter-spacing: 0;
     }
 
     .mobile-logo-link {
