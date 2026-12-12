@@ -243,7 +243,15 @@ body {
 }
 
 .app-container.sidebar-collapsed .sidebar {
-    overflow: visible;
+    overflow: hidden;
+}
+
+.app-container.sidebar-collapsed .sidebar-top,
+.app-container.sidebar-collapsed .sidebar-header,
+.app-container.sidebar-collapsed .game-item {
+    overflow: hidden;
+    max-width: 100%;
+    min-width: 0;
 }
 
 .app-container.sidebar-collapsed .sidebar-collapse-btn {
@@ -256,9 +264,24 @@ body {
     padding-top: 44px;
 }
 
+.app-container.sidebar-collapsed .sidebar-header {
+    padding: 0 4px 8px;
+    text-align: center;
+}
+
+.app-container.sidebar-collapsed .logo {
+    justify-content: center;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.app-container.sidebar-collapsed .logo-text,
+.app-container.sidebar-collapsed .tagline,
+.app-container.sidebar-collapsed .lang-switch--sidebar,
 .app-container.sidebar-collapsed .menu-title,
 .app-container.sidebar-collapsed .game-info,
 .app-container.sidebar-collapsed .game-description,
+.app-container.sidebar-collapsed .game-title,
 .app-container.sidebar-collapsed .new-badge {
     display: none;
 }
@@ -268,6 +291,7 @@ body {
 }
 
 .app-container.sidebar-collapsed .game-menu {
+    overflow-x: hidden;
     overflow-y: auto;
 }
 
