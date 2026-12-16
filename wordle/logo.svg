@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Wordle">
+  <rect width="128" height="128" rx="28" fill="#121213"/>
+  <rect x="10" y="46" width="18" height="36" rx="4" fill="#6aaa64"/>
+  <rect x="32" y="46" width="18" height="36" rx="4" fill="#c9b458"/>
+  <rect x="54" y="46" width="18" height="36" rx="4" fill="#3a3a3c"/>
+  <rect x="76" y="46" width="18" height="36" rx="4" fill="#6aaa64"/>
+  <rect x="98" y="46" width="18" height="36" rx="4" fill="#c9b458"/>
+  <text x="19" y="71" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">W</text>
+  <text x="41" y="71" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">O</text>
+  <text x="63" y="71" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">R</text>
+  <text x="85" y="71" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">D</text>
+  <text x="107" y="71" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">S</text>
+</svg>

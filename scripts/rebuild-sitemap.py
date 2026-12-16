@@ -92,6 +92,11 @@ EN_ONLY_GAMES = [
     "monkey-mart",
 ]
 
+# English hub pages that are not locale game folders.
+EN_HUB_PAGES = [
+    "unblocked-games",
+]
+
 
 def main() -> None:
     slugs = game_slugs()
@@ -128,6 +133,10 @@ def main() -> None:
     for slug in EN_ONLY_GAMES:
         if (ROOT / slug / "index.html").is_file():
             parts.append(en_only_entry(slug, "0.45", "monthly"))
+
+    for slug in EN_HUB_PAGES:
+        if (ROOT / slug / "index.html").is_file():
+            parts.append(en_only_entry(slug, "0.7", "weekly"))
 
     for slug in EN_TRUST_PAGES:
         if (ROOT / slug / "index.html").is_file():

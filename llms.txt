@@ -38,6 +38,7 @@ These are the core of the site. Theme 2048 games use Classic merge rules unless 
 - [2048 Out of Control Ark](https://2048hub.com/out-of-control-ark/): Merge on 4×4 while defusing timed bombs. English only.
 - [8 Puzzle](https://2048hub.com/8-puzzle/): Classic 3×3 sliding puzzle: arrange tiles 1–8.
 - [Nerdle](https://2048hub.com/nerdle/): Guess an 8-character math equation in six tries.
+- [Wordle](https://2048hub.com/wordle/): Daily five-letter English word puzzle. Six guesses. Green means the letter is in the right place, yellow means it is in the word but elsewhere, and gray means it is absent or an extra copy. Hard mode, stats, and a separate practice round. A new puzzle starts at midnight UTC. Answers stay English five-letter words on every language page. Independent game on 2048 Hub; not affiliated with The New York Times. Locale pages: /ja/wordle/, /es/wordle/, /fr/wordle/, /it/wordle/, /pt/wordle/, /de/wordle/, /tr/wordle/, /ko/wordle/.
 - [Sudoku](https://2048hub.com/sudoku/): 9×9 Sudoku with notes, hints, and a timer.
 - [Kakuro](https://2048hub.com/kakuro/): Cross-sum puzzles. Fill runs so sums match without repeating 1–9.
 - [Schulte Grid](https://2048hub.com/schulte-grid/): Tap numbers in order on grids from 3×3 to 7×7.
@@ -61,6 +62,7 @@ Separate from the 2048 hub. Do not treat these as 2048 variants.
 - [Basket Random Unblocked](https://2048hub.com/basket-random-unblocked/): Physics basketball. English only.
 - [Basketball Legends Unblocked](https://2048hub.com/basketball-legends-unblocked/): Arcade basketball. English only.
 - [Boxing Random Unblocked](https://2048hub.com/boxing-random-unblocked/): Physics boxing. English only.
+- [Unblocked Games](https://2048hub.com/unblocked-games/): English list of browser matches that open without a download.
 - [Monkey Mart Unblocked](https://2048hub.com/monkey-mart/): Supermarket tycoon. English only.
 
 ## Guides

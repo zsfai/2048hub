@@ -79,6 +79,7 @@
 | Parity | [英语版](https://2048hub.com/parity/) · [日语版](https://2048hub.com/ja/parity/) | `parity/` | 黑白格数字翻转解谜 |
 | 8 Puzzle | [英语版](https://2048hub.com/8-puzzle/) · [日语版](https://2048hub.com/ja/8-puzzle/) | `8-puzzle/` | 经典八数码滑块 |
 | Nerdle | [英语版](https://2048hub.com/nerdle/) · [日语版](https://2048hub.com/ja/nerdle/) | `nerdle/` | 猜 8 字符算式（Wordle 风） |
+| Wordle | [英语版](https://2048hub.com/wordle/) · [日语版](https://2048hub.com/ja/wordle/) | `wordle/` | 每日五字母猜词，困难模式与统计 |
 | Sudoku | [英语版](https://2048hub.com/sudoku/) · [日语版](https://2048hub.com/ja/sudoku/) | `sudoku/` | 经典 9×9 数独 |
 | Kakuro | [英语版](https://2048hub.com/kakuro/) · [日语版](https://2048hub.com/ja/kakuro/) | `kakuro/` | 纵横填数 / 交叉和 |
 | Black Hole Square | [英语版](https://2048hub.com/blackholesquare/) · [日语版](https://2048hub.com/ja/blackholesquare/) | `blackholesquare/` | 黑洞方块空间解谜 |
@@ -96,6 +97,7 @@
 | Basket Random Unblocked | [英语版](https://2048hub.com/basket-random-unblocked/) | `basket-random-unblocked/` | 物理篮球对战 |
 | Basketball Legends Unblocked | [英语版](https://2048hub.com/basketball-legends-unblocked/) | `basketball-legends-unblocked/` | 街机篮球对战 |
 | Boxing Random Unblocked | [英语版](https://2048hub.com/boxing-random-unblocked/) | `boxing-random-unblocked/` | 物理拳击对战 |
+| Unblocked Games | [英语版](https://2048hub.com/unblocked-games/) | `unblocked-games/` | 英文 unblocked 游戏聚合页 |
 | Monkey Mart Unblocked | [英语版](https://2048hub.com/monkey-mart/) | `monkey-mart/` | 猴子超市模拟经营 |
 
 ### 教育

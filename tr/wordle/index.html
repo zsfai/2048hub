@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <base href="/wordle/">
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/wordle/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/wordle/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/wordle/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/wordle/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/wordle/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/wordle/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/wordle/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/wordle/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/wordle/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/wordle/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordle: günlük beş harfli kelime bulmacası | 2048 Hub</title>
+  <meta name="description" content="Ücretsiz günlük kelime bulmacası. Beş harfli İngilizce kelimeyi altı denemede bulun. Renk ipuçları, zor mod, istatistik ve alıştırma var.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://2048hub.com/tr/wordle/">
+  <link rel="icon" type="image/png" href="./logo.png">
+  <link rel="apple-touch-icon" href="./logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://2048hub.com/tr/wordle/">
+  <meta property="og:title" content="Wordle: günlük beş harfli kelime bulmacası | 2048 Hub">
+  <meta property="og:description" content="Ücretsiz günlük kelime bulmacası. Beş harfli İngilizce kelimeyi altı denemede bulun. Renk ipuçları, zor mod, istatistik ve alıştırma var.">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:image" content="https://2048hub.com/og/games/wordle.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="2048 Hub Wordle kutularında WORDS yazısı">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://2048hub.com/og/games/wordle.png">
+  <meta name="twitter:image:alt" content="2048 Hub Wordle kutularında WORDS yazısı">
+  <meta name="twitter:title" content="Wordle: günlük beş harfli kelime bulmacası | 2048 Hub">
+  <meta name="twitter:description" content="Ücretsiz günlük kelime bulmacası. Beş harfli İngilizce kelimeyi altı denemede bulun. Renk ipuçları, zor mod, istatistik ve alıştırma var.">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Wordle",
+  "description": "Ücretsiz günlük beş harfli İngilizce kelime bulmacası. Altı deneme, renk ipuçları, zor mod, istatistik ve alıştırma. Bulmaca UTC gece yarısında değişir.",
+  "url": "https://2048hub.com/tr/wordle/",
+  "inLanguage": "tr",
+  "applicationCategory": "Game",
+  "genre": "Word puzzle",
+  "operatingSystem": "Web Browser",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "isFamilyFriendly": true,
+  "datePublished": "2026-12-16",
+  "featureList": [
+    "Günlük beş harfli İngilizce kelime",
+    "Yeşil, sarı ve gri ipuçlarıyla altı deneme",
+    "Zor mod, istatistik ve alıştırma"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og/games/wordle.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wordle nasıl oynanır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Beş harfli bir İngilizce kelimeyi altı denemede bulun. Yeşil doğru yer, sarı harf kelimede ama başka yerde, gri harf kelimede yok demektir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zor mod nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zor modda önceki ipuçlarının hepsi sonraki denemelerde kullanılmalıdır. Yeşil harfler yerinde kalır, sarı harfler yeniden kullanılmalıdır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bu resmi Wordle mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. Bu, 2048 Hub üzerindeki bağımsız bir günlük kelime bulmacasıdır ve The New York Times ile bağlantılı değildir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Günlük bulmaca ne zaman değişir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "UTC gece yarısında değişir. O tarihte tüm dil sayfaları aynı İngilizce cevabı kullanır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tekrarlanan harfler nasıl işaretlenir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bir harf, cevapta kaç kez geçiyorsa o kadar işaretlenir. Cevapta bir daha yoksa fazla kopyalar gri kalır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Alıştırma günlük seriyi etkiler mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. Alıştırma ayrı bir kelime kullanır. Günlük seriyi ve günlük istatistiği değiştirmez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Her dil sayfasında cevaplar İngilizce mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Sayfa dili arayüzü, yardımı ve soruları çevirir. Cevap ve her geçerli tahmin yine beş harfli bir İngilizce kelimedir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Burada ücretsiz oynanır mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. 2048 Hub'daki Wordle tarayıcıda ücretsizdir. Hesap veya indirme gerekmez. İlerleme bu tarayıcıda kalır."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana sayfa",
+      "item": "https://2048hub.com/tr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Wordle",
+      "item": "https://2048hub.com/tr/wordle/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div id="game">
+    <header class="topbar">
+      <button type="button" class="icon-btn" id="help-btn" aria-label="Nasıl oynanır">?</button>
+      <div class="brand">
+        <img class="brand-logo" src="./logo.png" width="42" height="42" alt="Wordle">
+        <h1>Wordle</h1>
+        <p class="puzzle-meta" id="puzzle-meta">Günlük</p>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="stats-btn" aria-label="İstatistik">▦</button>
+        <button type="button" class="icon-btn" id="settings-btn" aria-label="Ayarlar">⚙</button>
+      </div>
+    </header>
+
+    <div class="mode-switch" role="tablist" aria-label="Oyun modu">
+      <button type="button" class="mode-btn is-active" id="mode-daily" role="tab" aria-selected="true">Günlük</button>
+      <button type="button" class="mode-btn" id="mode-practice" role="tab" aria-selected="false">Alıştırma</button>
+    </div>
+
+    <div id="board" role="grid" aria-label="Tahmin tablosu"></div>
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <div id="end-panel" hidden>
+      <p id="end-message"></p>
+      <p id="countdown" class="countdown" hidden></p>
+      <div class="end-actions">
+        <button type="button" id="share-btn">Paylaş</button>
+        <button type="button" id="practice-btn">Alıştırma</button>
+      </div>
+    </div>
+
+    <div id="keyboard" aria-label="Klavye"></div>
+  </div>
+
+  <div class="modal" id="help-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <button type="button" class="dialog-close" data-close="help-modal" aria-label="Kapat">×</button>
+      <h2 id="help-title">Nasıl oynanır</h2>
+      <p>Kelimeyi 6 denemede bulun. Her deneme geçerli bir 5 harfli İngilizce kelime olmalı. Kutuların rengi ne kadar yaklaştığınızı gösterir.</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex correct">W</span><span class="ex">E</span><span class="ex">A</span><span class="ex">R</span><span class="ex">Y</span>
+      </div>
+      <p>W kelimede ve doğru yerde.</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex">P</span><span class="ex present">I</span><span class="ex">L</span><span class="ex">L</span><span class="ex">S</span>
+      </div>
+      <p>I kelimede ama başka bir yerde.</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex">V</span><span class="ex">A</span><span class="ex absent">G</span><span class="ex">U</span><span class="ex">E</span>
+      </div>
+      <p>G kelimede yok.</p>
+      <p>Her gün UTC gece yarısında yeni bir bulmaca gelir. Alıştırma ayrı bir kelime kullanır ve günlük seriyi değiştirmez. Cevap beş harfli bir İngilizce kelimedir.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="stats-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="stats-title">
+      <button type="button" class="dialog-close" data-close="stats-modal" aria-label="Kapat">×</button>
+      <h2 id="stats-title">İstatistik</h2>
+      <div class="stat-row" id="stat-row"></div>
+      <h3>Deneme dağılımı</h3>
+      <div id="dist" class="dist"></div>
+      <p id="stats-countdown" class="countdown" hidden></p>
+      <button type="button" id="stats-share" hidden>Paylaş</button>
+    </div>
+  </div>
+
+  <div class="modal" id="settings-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <button type="button" class="dialog-close" data-close="settings-modal" aria-label="Kapat">×</button>
+      <h2 id="settings-title">Ayarlar</h2>
+      <label class="setting">
+        <span>
+          <strong>Zor mod</strong>
+          <small id="hard-note">Açılan ipuçları sonraki denemelerde kullanılmalıdır. Yalnızca ilk denemeden önce değiştirilebilir.</small>
+        </span>
+        <input type="checkbox" id="hard-toggle">
+      </label>
+      <label class="setting">
+        <span>
+          <strong>Yüksek kontrast</strong>
+          <small>Yeşil ve sarı yerine turuncu ve mavi kullan.</small>
+        </span>
+        <input type="checkbox" id="contrast-toggle">
+      </label>
+      <fieldset class="theme-set">
+        <legend>Tema</legend>
+        <label><input type="radio" name="theme" value="system"> Sistem</label>
+        <label><input type="radio" name="theme" value="dark"> Koyu</label>
+        <label><input type="radio" name="theme" value="light"> Açık</label>
+      </fieldset>
+    </div>
+  </div>
+
+  <section class="game-about">
+    <h2>2048 Hub'da Wordle</h2>
+    <p>Beş harfli bir İngilizce kelimeyi altı denemede bulun. Her gün yeni bir bulmaca gelir. Alıştırma modu günlük seriyi değiştirmeden başka bir kelime oynatır. Bu, 2048 Hub üzerindeki bağımsız bir oyundur ve The New York Times ile bağlantılı değildir.</p>
+    <h3>Kurallar</h3>
+    <ul>
+      <li>Gerçek bir beş harfli İngilizce kelime tahmin edin. Altı denemeniz var.</li>
+      <li>Yeşil doğru yerdir. Sarı harf kelimededir ama başka yerdedir. Gri harf kelimede yoktur veya diğer kopyalar işaretlendiği için fazladır.</li>
+      <li>Günlük bulmaca UTC gece yarısında değişir. Alıştırma ayrı bir kelime kullanır ve günlük seriyi değiştirmez.</li>
+      <li>Zor mod yalnızca ilk denemeden önce açılır. Sonraki denemeler açılmış ipuçlarını kullanmalıdır.</li>
+    </ul>
+    <h3>SSS</h3>
+    <h4>Wordle nasıl oynanır?</h4>
+    <p>Beş harfli bir İngilizce kelimeyi altı denemede bulun. Yeşil doğru yer, sarı harf kelimede ama başka yerde, gri harf kelimede yok demektir.</p>
+    <h4>Zor mod nedir?</h4>
+    <p>Zor modda önceki ipuçlarının hepsi sonraki denemelerde kullanılmalıdır. Yeşil harfler yerinde kalır, sarı harfler yeniden kullanılmalıdır.</p>
+    <h4>Bu resmi Wordle mı?</h4>
+    <p>Hayır. Bu, 2048 Hub üzerindeki bağımsız bir günlük kelime bulmacasıdır ve The New York Times ile bağlantılı değildir.</p>
+    <h4>Günlük bulmaca ne zaman değişir?</h4>
+    <p>UTC gece yarısında değişir. O tarihte tüm dil sayfaları aynı İngilizce cevabı kullanır.</p>
+    <h4>Tekrarlanan harfler nasıl işaretlenir?</h4>
+    <p>Bir harf, cevapta kaç kez geçiyorsa o kadar işaretlenir. Cevapta bir daha yoksa fazla kopyalar gri kalır.</p>
+    <h4>Alıştırma günlük seriyi etkiler mi?</h4>
+    <p>Hayır. Alıştırma ayrı bir kelime kullanır. Günlük seriyi ve günlük istatistiği değiştirmez.</p>
+    <h4>Her dil sayfasında cevaplar İngilizce mi?</h4>
+    <p>Evet. Sayfa dili arayüzü, yardımı ve soruları çevirir. Cevap ve her geçerli tahmin yine beş harfli bir İngilizce kelimedir.</p>
+    <h4>Burada ücretsiz oynanır mı?</h4>
+    <p>Evet. 2048 Hub'daki Wordle tarayıcıda ücretsizdir. Hesap veya indirme gerekmez. İlerleme bu tarayıcıda kalır.</p>
+    <p>İlgili bulmaca: <a href="https://2048hub.com/tr/nerdle/">Nerdle, günlük denklem bulmacası</a></p>
+    <h3>Diller</h3>
+    <p class="lang-links"><a href="https://2048hub.com/wordle/">English</a> <a href="https://2048hub.com/ja/wordle/">日本語</a> <a href="https://2048hub.com/es/wordle/">Español</a> <a href="https://2048hub.com/fr/wordle/">Français</a> <a href="https://2048hub.com/it/wordle/">Italiano</a> <a href="https://2048hub.com/pt/wordle/">Português</a> <a href="https://2048hub.com/de/wordle/">Deutsch</a> <a href="https://2048hub.com/tr/wordle/">Türkçe</a> <a href="https://2048hub.com/ko/wordle/">한국어</a></p>
+    <p><a href="https://2048hub.com/tr/">← Ana sayfa · 2048 Hub</a></p>
+  </section>
+
+  <script>
+    window.WORDLE_I18N = {
+    daily: "Günlük",
+    practice: "Alıştırma",
+    hard: "Zor",
+    dailyMeta: "Günlük #{n}",
+    practiceMeta: "Alıştırma",
+    correct: "doğru yer",
+    present: "kelimede, yanlış yer",
+    absent: "kelimede yok",
+    empty: "Boş",
+    enter: "Gir",
+    backspace: "Sil",
+    nextPuzzle: "Sonraki günlük bulmaca {time}",
+    wins: ["Dahi", "Muhteşem", "Etkileyici", "Harika", "İyi", "Ucuz atlattın"],
+    solved: "Çözüldü",
+    wordWas: "Kelime {word} idi",
+    newPractice: "Yeni alıştırma",
+    played: "Oyun",
+    winPct: "Kazanma %",
+    streak: "Seri",
+    maxStreak: "En iyi seri",
+    copied: "Sonuç kopyalandı",
+    copyFailed: "Kopyalanamadı.",
+    notEnough: "Harf eksik",
+    notInList: "Kelime listesinde yok",
+    greenLock: "{n}. harf {letter} olmalı",
+    needOne: "Tahmin {letter} içermeli",
+    needMany: "Tahmin {n} tane {letter} içermeli"
+    };
+  </script>
+  <script src="./words.js"></script>
+  <script src="./score.js"></script>
+  <script src="./game.js"></script>
+  <script src="../../hub-bar.js" data-hub-title="Wordle" data-hub-home="https://2048hub.com/tr/" data-hub-back-aria="2048 Hub'a dön"></script>
+</body>
+</html>

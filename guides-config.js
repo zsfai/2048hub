@@ -16,6 +16,7 @@ window.hubGuides = [
     { title: "2048 Remastered and Undo", slug: "remastered-undo-practice", url: "https://2048hub.com/guides/remastered-undo-practice/" },
     { title: "Meme and Theme 2048 Variants", slug: "meme-theme-2048-variants", url: "https://2048hub.com/guides/meme-theme-2048-variants/" },
     { title: "Schulte Grid and 2048 Warmup", slug: "schulte-grid-focus-training", url: "https://2048hub.com/guides/schulte-grid-focus-training/" },
+    { title: "Unblocked games for a short break", slug: "unblocked-games", url: "https://2048hub.com/unblocked-games/" },
 ];
 window.renderHubGuides = function(container) {
     if (!container || !window.hubGuides || !window.hubGuides.length) return;

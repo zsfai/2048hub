@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <base href="/wordle/">
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/wordle/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/wordle/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/wordle/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/wordle/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/wordle/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/wordle/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/wordle/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/wordle/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/wordle/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/wordle/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordle：毎日の5文字英単語パズル | 2048 Hub</title>
+  <meta name="description" content="無料の毎日単語パズル。5文字の英単語を6回以内に当てます。色のヒント、ハードモード、成績、練習モード付き。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://2048hub.com/ja/wordle/">
+  <link rel="icon" type="image/png" href="./logo.png">
+  <link rel="apple-touch-icon" href="./logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://2048hub.com/ja/wordle/">
+  <meta property="og:title" content="Wordle：毎日の5文字英単語パズル | 2048 Hub">
+  <meta property="og:description" content="無料の毎日単語パズル。5文字の英単語を6回以内に当てます。色のヒント、ハードモード、成績、練習モード付き。">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:image" content="https://2048hub.com/og/games/wordle.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="2048 HubのWordle。WORDSと並んだ色付きタイル">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://2048hub.com/og/games/wordle.png">
+  <meta name="twitter:image:alt" content="2048 HubのWordle。WORDSと並んだ色付きタイル">
+  <meta name="twitter:title" content="Wordle：毎日の5文字英単語パズル | 2048 Hub">
+  <meta name="twitter:description" content="無料の毎日単語パズル。5文字の英単語を6回以内に当てます。色のヒント、ハードモード、成績、練習モード付き。">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Wordle",
+  "description": "無料の毎日5文字英単語パズル。6回の推測、色のヒント、ハードモード、成績、練習モード。問題はUTC 0時に切り替わります。",
+  "url": "https://2048hub.com/ja/wordle/",
+  "inLanguage": "ja",
+  "applicationCategory": "Game",
+  "genre": "Word puzzle",
+  "operatingSystem": "Web Browser",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "isFamilyFriendly": true,
+  "datePublished": "2026-12-16",
+  "featureList": [
+    "毎日の5文字英単語",
+    "6回の推測と緑・黄・灰のヒント",
+    "ハードモード、成績、練習モード"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og/games/wordle.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wordleの遊び方は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "6回以内に5文字の英単語を当てます。緑は位置が正しい、黄は単語にあるが位置が違う、灰は単語にない、という意味です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ハードモードとは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ハードモードでは、それまでのヒントを次の推測でも使います。緑の文字は同じ位置に残し、黄の文字は再び使います。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "公式のWordleですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。2048 Hubの独立した毎日の単語パズルで、The New York Timesとは関係ありません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "デイリー問題はいつ変わりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "毎日 UTC 0時に新しい問題になります。その日の答えは、どの言語ページでも同じ英単語です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "同じ文字が複数あるときは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "文字は答えにある回数だけ色が付きます。答えにそれ以上なければ、余った同じ文字は灰色になります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "練習モードは連続記録に影響しますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。練習は別の単語です。デイリーの連続記録も成績も変わりません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "どの言語ページでも答えは英語ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。画面、遊び方、FAQは各言語です。答えと有効な推測は、どのページでも5文字の英単語です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ここでWordleは無料ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。2048 HubのWordleはブラウザで無料です。登録もダウンロードも不要です。記録はこのブラウザに残ります。"
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://2048hub.com/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Wordle",
+      "item": "https://2048hub.com/ja/wordle/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div id="game">
+    <header class="topbar">
+      <button type="button" class="icon-btn" id="help-btn" aria-label="遊び方">?</button>
+      <div class="brand">
+        <img class="brand-logo" src="./logo.png" width="42" height="42" alt="Wordle">
+        <h1>Wordle</h1>
+        <p class="puzzle-meta" id="puzzle-meta">デイリー</p>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="stats-btn" aria-label="成績">▦</button>
+        <button type="button" class="icon-btn" id="settings-btn" aria-label="設定">⚙</button>
+      </div>
+    </header>
+
+    <div class="mode-switch" role="tablist" aria-label="ゲームモード">
+      <button type="button" class="mode-btn is-active" id="mode-daily" role="tab" aria-selected="true">デイリー</button>
+      <button type="button" class="mode-btn" id="mode-practice" role="tab" aria-selected="false">練習</button>
+    </div>
+
+    <div id="board" role="grid" aria-label="推測ボード"></div>
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <div id="end-panel" hidden>
+      <p id="end-message"></p>
+      <p id="countdown" class="countdown" hidden></p>
+      <div class="end-actions">
+        <button type="button" id="share-btn">シェア</button>
+        <button type="button" id="practice-btn">練習</button>
+      </div>
+    </div>
+
+    <div id="keyboard" aria-label="キーボード"></div>
+  </div>
+
+  <div class="modal" id="help-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <button type="button" class="dialog-close" data-close="help-modal" aria-label="閉じる">×</button>
+      <h2 id="help-title">遊び方</h2>
+      <p>6回以内に単語を当てます。推測は実在する5文字の英単語です。タイルの色で近さがわかります。</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex correct">W</span><span class="ex">E</span><span class="ex">A</span><span class="ex">R</span><span class="ex">Y</span>
+      </div>
+      <p>W は単語に含まれ、位置も合っています。</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex">P</span><span class="ex present">I</span><span class="ex">L</span><span class="ex">L</span><span class="ex">S</span>
+      </div>
+      <p>I は単語に含まれますが、位置が違います。</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex">V</span><span class="ex">A</span><span class="ex absent">G</span><span class="ex">U</span><span class="ex">E</span>
+      </div>
+      <p>G はどの位置にもありません。</p>
+      <p>毎日 UTC 0時に新しい問題が出ます。練習モードは別の単語で、デイリーの連続記録には影響しません。答えは英語の5文字です。</p>
+    </div>
+  </div>
+
+  <div class="modal" id="stats-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="stats-title">
+      <button type="button" class="dialog-close" data-close="stats-modal" aria-label="閉じる">×</button>
+      <h2 id="stats-title">成績</h2>
+      <div class="stat-row" id="stat-row"></div>
+      <h3>推測回数の分布</h3>
+      <div id="dist" class="dist"></div>
+      <p id="stats-countdown" class="countdown" hidden></p>
+      <button type="button" id="stats-share" hidden>シェア</button>
+    </div>
+  </div>
+
+  <div class="modal" id="settings-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <button type="button" class="dialog-close" data-close="settings-modal" aria-label="閉じる">×</button>
+      <h2 id="settings-title">設定</h2>
+      <label class="setting">
+        <span>
+          <strong>ハードモード</strong>
+          <small id="hard-note">出たヒントは次の推測でも使います。最初の推測より前だけ切り替えできます。</small>
+        </span>
+        <input type="checkbox" id="hard-toggle">
+      </label>
+      <label class="setting">
+        <span>
+          <strong>ハイコントラスト</strong>
+          <small>緑と黄の代わりにオレンジと青を使います。</small>
+        </span>
+        <input type="checkbox" id="contrast-toggle">
+      </label>
+      <fieldset class="theme-set">
+        <legend>テーマ</legend>
+        <label><input type="radio" name="theme" value="system"> システム</label>
+        <label><input type="radio" name="theme" value="dark"> ダーク</label>
+        <label><input type="radio" name="theme" value="light"> ライト</label>
+      </fieldset>
+    </div>
+  </div>
+
+  <section class="game-about">
+    <h2>2048 HubのWordle</h2>
+    <p>6回以内に5文字の英単語を当てます。毎日新しい問題があり、練習モードはデイリーの連続記録を変えません。これは2048 Hubの独立したゲームで、The New York Timesとは関係ありません。</p>
+    <h3>ルール</h3>
+    <ul>
+      <li>実在する5文字の英単語を推測します。チャンスは6回です。</li>
+      <li>緑は位置が正しい、黄は単語にあるが位置が違う、灰は単語にない、またはその文字の余りです。</li>
+      <li>デイリー問題は UTC 0時に切り替わります。練習は別の単語で、デイリーの連続記録は変わりません。</li>
+      <li>ハードモードは最初の推測より前だけ切り替えできます。以降の推測では出たヒントを使います。</li>
+    </ul>
+    <h3>FAQ</h3>
+    <h4>Wordleの遊び方は？</h4>
+    <p>6回以内に5文字の英単語を当てます。緑は位置が正しい、黄は単語にあるが位置が違う、灰は単語にない、という意味です。</p>
+    <h4>ハードモードとは？</h4>
+    <p>ハードモードでは、それまでのヒントを次の推測でも使います。緑の文字は同じ位置に残し、黄の文字は再び使います。</p>
+    <h4>公式のWordleですか？</h4>
+    <p>いいえ。2048 Hubの独立した毎日の単語パズルで、The New York Timesとは関係ありません。</p>
+    <h4>デイリー問題はいつ変わりますか？</h4>
+    <p>毎日 UTC 0時に新しい問題になります。その日の答えは、どの言語ページでも同じ英単語です。</p>
+    <h4>同じ文字が複数あるときは？</h4>
+    <p>文字は答えにある回数だけ色が付きます。答えにそれ以上なければ、余った同じ文字は灰色になります。</p>
+    <h4>練習モードは連続記録に影響しますか？</h4>
+    <p>いいえ。練習は別の単語です。デイリーの連続記録も成績も変わりません。</p>
+    <h4>どの言語ページでも答えは英語ですか？</h4>
+    <p>はい。画面、遊び方、FAQは各言語です。答えと有効な推測は、どのページでも5文字の英単語です。</p>
+    <h4>ここでWordleは無料ですか？</h4>
+    <p>はい。2048 HubのWordleはブラウザで無料です。登録もダウンロードも不要です。記録はこのブラウザに残ります。</p>
+    <p>関連パズル： <a href="https://2048hub.com/ja/nerdle/">Nerdle（毎日の数式パズル）</a></p>
+    <h3>言語</h3>
+    <p class="lang-links"><a href="https://2048hub.com/wordle/">English</a> <a href="https://2048hub.com/ja/wordle/">日本語</a> <a href="https://2048hub.com/es/wordle/">Español</a> <a href="https://2048hub.com/fr/wordle/">Français</a> <a href="https://2048hub.com/it/wordle/">Italiano</a> <a href="https://2048hub.com/pt/wordle/">Português</a> <a href="https://2048hub.com/de/wordle/">Deutsch</a> <a href="https://2048hub.com/tr/wordle/">Türkçe</a> <a href="https://2048hub.com/ko/wordle/">한국어</a></p>
+    <p><a href="https://2048hub.com/ja/">← ホーム · 2048 Hub</a></p>
+  </section>
+
+  <script>
+    window.WORDLE_I18N = {
+    daily: "デイリー",
+    practice: "練習",
+    hard: "ハード",
+    dailyMeta: "デイリー #{n}",
+    practiceMeta: "練習",
+    correct: "位置が正しい",
+    present: "単語にあるが位置が違う",
+    absent: "単語にない",
+    empty: "空",
+    enter: "決定",
+    backspace: "削除",
+    nextPuzzle: "次のデイリーまで {time}",
+    wins: ["天才", "見事", "さすが", "すばらしい", "いいね", "ぎりぎり"],
+    solved: "クリア",
+    wordWas: "答えは {word}",
+    newPractice: "新しい練習",
+    played: "プレイ数",
+    winPct: "勝率",
+    streak: "連続",
+    maxStreak: "最長連続",
+    copied: "結果をコピーしました",
+    copyFailed: "コピーできませんでした。",
+    notEnough: "文字が足りません",
+    notInList: "単語リストにありません",
+    greenLock: "{n}文字目は {letter} です",
+    needOne: "推測に {letter} が必要です",
+    needMany: "推測に {letter} が {n} 個必要です"
+    };
+  </script>
+  <script src="./words.js"></script>
+  <script src="./score.js"></script>
+  <script src="./game.js"></script>
+  <script src="../../hub-bar.js" data-hub-title="Wordle" data-hub-home="https://2048hub.com/ja/" data-hub-back-aria="2048 Hubに戻る"></script>
+</body>
+</html>

@@ -38,6 +38,7 @@
         'basket-random-unblocked': '/hub-icons/basket.svg',
         'basketball-legends-unblocked': '/hub-icons/legends.svg',
         'boxing-random-unblocked': '/hub-icons/boxing.svg',
+        'unblocked-games': '/hub-icons/unblocked.svg',
         'monkey-mart': '/hub-icons/monkey.svg',
         'astro-math': '/astro-math/assets/images/asteroid.png',
         '8-puzzle': '/hub-icons/puzzle8.svg',

@@ -28,6 +28,7 @@ EN_ONLY_GAMES = {
     "basket-random-unblocked",
     "basketball-legends-unblocked",
     "boxing-random-unblocked",
+    "unblocked-games",
     "monkey-mart",
 }
 LONGFORM_GUIDES = {"how-to-beat-2048", "10-2048-variants-2026"}

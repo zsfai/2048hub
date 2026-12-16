@@ -27,6 +27,7 @@ EN_ONLY_GAMES = (
     "basket-random-unblocked",
     "basketball-legends-unblocked",
     "boxing-random-unblocked",
+    "unblocked-games",
     "monkey-mart",
 )
 

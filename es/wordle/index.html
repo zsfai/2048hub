@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <base href="/wordle/">
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/wordle/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/wordle/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/wordle/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/wordle/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/wordle/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/wordle/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/wordle/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/wordle/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/wordle/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/wordle/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordle: puzzle diario de cinco letras | 2048 Hub</title>
+  <meta name="description" content="Puzzle diario gratis. Adivina una palabra inglesa de cinco letras en seis intentos, con pistas de color, modo difícil, estadísticas y práctica.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://2048hub.com/es/wordle/">
+  <link rel="icon" type="image/png" href="./logo.png">
+  <link rel="apple-touch-icon" href="./logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://2048hub.com/es/wordle/">
+  <meta property="og:title" content="Wordle: puzzle diario de cinco letras | 2048 Hub">
+  <meta property="og:description" content="Puzzle diario gratis. Adivina una palabra inglesa de cinco letras en seis intentos, con pistas de color, modo difícil, estadísticas y práctica.">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:image" content="https://2048hub.com/og/games/wordle.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fichas de Wordle que forman WORDS en 2048 Hub">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://2048hub.com/og/games/wordle.png">
+  <meta name="twitter:image:alt" content="Fichas de Wordle que forman WORDS en 2048 Hub">
+  <meta name="twitter:title" content="Wordle: puzzle diario de cinco letras | 2048 Hub">
+  <meta name="twitter:description" content="Puzzle diario gratis. Adivina una palabra inglesa de cinco letras en seis intentos, con pistas de color, modo difícil, estadísticas y práctica.">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Wordle",
+  "description": "Puzzle diario y gratuito de palabras inglesas de cinco letras. Seis intentos, pistas de color, modo difícil, estadísticas y práctica. Cambia a medianoche UTC.",
+  "url": "https://2048hub.com/es/wordle/",
+  "inLanguage": "es",
+  "applicationCategory": "Game",
+  "genre": "Word puzzle",
+  "operatingSystem": "Web Browser",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "isFamilyFriendly": true,
+  "datePublished": "2026-12-16",
+  "featureList": [
+    "Palabra inglesa diaria de cinco letras",
+    "Seis intentos con pistas verde, amarilla y gris",
+    "Modo difícil, estadísticas y práctica"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og/games/wordle.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo se juega a Wordle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Adivina una palabra inglesa de cinco letras en seis intentos. Verde significa lugar correcto, amarillo significa que la letra está en la palabra pero en otro lugar, y gris significa que no está."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es el modo difícil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En el modo difícil hay que usar todas las pistas anteriores. Las letras verdes se quedan en su sitio y las amarillas deben volver a aparecer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es el Wordle oficial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Es un puzzle diario independiente en 2048 Hub y no está afiliado a The New York Times."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuándo cambia el puzzle diario?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cambia a medianoche UTC. Todas las páginas de idioma usan la misma respuesta en inglés para esa fecha."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se marcan las letras repetidas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Una letra se marca solo tantas veces como aparece en la respuesta. Las copias de más quedan grises si la respuesta no tiene esa letra otra vez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿La práctica afecta la racha diaria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. La práctica usa otra palabra. No cambia la racha diaria ni las estadísticas diarias."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Las respuestas son en inglés en todas las páginas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. El idioma de la página cambia la interfaz, la ayuda y las preguntas. La respuesta y cada intento válido siguen siendo una palabra inglesa de cinco letras."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se puede jugar gratis aquí?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Wordle en 2048 Hub es gratis en el navegador. No hace falta cuenta ni descarga. El progreso se guarda en este navegador."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://2048hub.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Wordle",
+      "item": "https://2048hub.com/es/wordle/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div id="game">
+    <header class="topbar">
+      <button type="button" class="icon-btn" id="help-btn" aria-label="Cómo jugar">?</button>
+      <div class="brand">
+        <img class="brand-logo" src="./logo.png" width="42" height="42" alt="Wordle">
+        <h1>Wordle</h1>
+        <p class="puzzle-meta" id="puzzle-meta">Diario</p>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="stats-btn" aria-label="Estadísticas">▦</button>
+        <button type="button" class="icon-btn" id="settings-btn" aria-label="Ajustes">⚙</button>
+      </div>
+    </header>
+
+    <div class="mode-switch" role="tablist" aria-label="Modo de juego">
+      <button type="button" class="mode-btn is-active" id="mode-daily" role="tab" aria-selected="true">Diario</button>
+      <button type="button" class="mode-btn" id="mode-practice" role="tab" aria-selected="false">Práctica</button>
+    </div>
+
+    <div id="board" role="grid" aria-label="Tablero"></div>
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <div id="end-panel" hidden>
+      <p id="end-message"></p>
+      <p id="countdown" class="countdown" hidden></p>
+      <div class="end-actions">
+        <button type="button" id="share-btn">Compartir</button>
+        <button type="button" id="practice-btn">Práctica</button>
+      </div>
+    </div>
+
+    <div id="keyboard" aria-label="Teclado"></div>
+  </div>
+
+  <div class="modal" id="help-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <button type="button" class="dialog-close" data-close="help-modal" aria-label="Cerrar">×</button>
+      <h2 id="help-title">Cómo jugar</h2>
+      <p>Adivina la palabra en 6 intentos. Cada intento debe ser una palabra inglesa válida de 5 letras. El color de las casillas indica lo cerca que estás.</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex correct">W</span><span class="ex">E</span><span class="ex">A</span><span class="ex">R</span><span class="ex">Y</span>
+      </div>
+      <p>W está en la palabra y en el lugar correcto.</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex">P</span><span class="ex present">I</span><span class="ex">L</span><span class="ex">L</span><span class="ex">S</span>
+      </div>
+      <p>I está en la palabra, pero en otro lugar.</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex">V</span><span class="ex">A</span><span class="ex absent">G</span><span class="ex">U</span><span class="ex">E</span>
+      </div>
+      <p>G no está en la palabra.</p>
+      <p>Hay un puzzle nuevo cada día a medianoche UTC. La práctica usa otra palabra y no cambia tu racha diaria. La respuesta es una palabra inglesa de cinco letras.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="stats-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="stats-title">
+      <button type="button" class="dialog-close" data-close="stats-modal" aria-label="Cerrar">×</button>
+      <h2 id="stats-title">Estadísticas</h2>
+      <div class="stat-row" id="stat-row"></div>
+      <h3>Distribución de intentos</h3>
+      <div id="dist" class="dist"></div>
+      <p id="stats-countdown" class="countdown" hidden></p>
+      <button type="button" id="stats-share" hidden>Compartir</button>
+    </div>
+  </div>
+
+  <div class="modal" id="settings-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <button type="button" class="dialog-close" data-close="settings-modal" aria-label="Cerrar">×</button>
+      <h2 id="settings-title">Ajustes</h2>
+      <label class="setting">
+        <span>
+          <strong>Modo difícil</strong>
+          <small id="hard-note">Las pistas reveladas deben usarse en los siguientes intentos. Solo se puede cambiar antes del primer intento.</small>
+        </span>
+        <input type="checkbox" id="hard-toggle">
+      </label>
+      <label class="setting">
+        <span>
+          <strong>Alto contraste</strong>
+          <small>Usa naranja y azul en lugar de verde y amarillo.</small>
+        </span>
+        <input type="checkbox" id="contrast-toggle">
+      </label>
+      <fieldset class="theme-set">
+        <legend>Tema</legend>
+        <label><input type="radio" name="theme" value="system"> Sistema</label>
+        <label><input type="radio" name="theme" value="dark"> Oscuro</label>
+        <label><input type="radio" name="theme" value="light"> Claro</label>
+      </fieldset>
+    </div>
+  </div>
+
+  <section class="game-about">
+    <h2>Wordle en 2048 Hub</h2>
+    <p>Adivina una palabra inglesa de cinco letras en seis intentos. Hay un puzzle nuevo cada día, y la práctica permite jugar otra palabra sin cambiar la racha diaria. Es un juego independiente de 2048 Hub y no está afiliado a The New York Times.</p>
+    <h3>Reglas</h3>
+    <ul>
+      <li>Adivina una palabra inglesa real de cinco letras. Tienes seis intentos.</li>
+      <li>Verde: lugar correcto. Amarillo: la letra está en la palabra, pero en otro lugar. Gris: no está, o sobra porque el resto ya está marcado.</li>
+      <li>El puzzle diario cambia a medianoche UTC. La práctica usa otra palabra y no cambia la racha diaria.</li>
+      <li>El modo difícil solo se activa antes del primer intento. Los intentos siguientes deben usar las pistas ya reveladas.</li>
+    </ul>
+    <h3>Preguntas</h3>
+    <h4>¿Cómo se juega a Wordle?</h4>
+    <p>Adivina una palabra inglesa de cinco letras en seis intentos. Verde significa lugar correcto, amarillo significa que la letra está en la palabra pero en otro lugar, y gris significa que no está.</p>
+    <h4>¿Qué es el modo difícil?</h4>
+    <p>En el modo difícil hay que usar todas las pistas anteriores. Las letras verdes se quedan en su sitio y las amarillas deben volver a aparecer.</p>
+    <h4>¿Es el Wordle oficial?</h4>
+    <p>No. Es un puzzle diario independiente en 2048 Hub y no está afiliado a The New York Times.</p>
+    <h4>¿Cuándo cambia el puzzle diario?</h4>
+    <p>Cambia a medianoche UTC. Todas las páginas de idioma usan la misma respuesta en inglés para esa fecha.</p>
+    <h4>¿Cómo se marcan las letras repetidas?</h4>
+    <p>Una letra se marca solo tantas veces como aparece en la respuesta. Las copias de más quedan grises si la respuesta no tiene esa letra otra vez.</p>
+    <h4>¿La práctica afecta la racha diaria?</h4>
+    <p>No. La práctica usa otra palabra. No cambia la racha diaria ni las estadísticas diarias.</p>
+    <h4>¿Las respuestas son en inglés en todas las páginas?</h4>
+    <p>Sí. El idioma de la página cambia la interfaz, la ayuda y las preguntas. La respuesta y cada intento válido siguen siendo una palabra inglesa de cinco letras.</p>
+    <h4>¿Se puede jugar gratis aquí?</h4>
+    <p>Sí. Wordle en 2048 Hub es gratis en el navegador. No hace falta cuenta ni descarga. El progreso se guarda en este navegador.</p>
+    <p>Puzzle relacionado: <a href="https://2048hub.com/es/nerdle/">Nerdle, el puzzle diario de ecuaciones</a></p>
+    <h3>Idiomas</h3>
+    <p class="lang-links"><a href="https://2048hub.com/wordle/">English</a> <a href="https://2048hub.com/ja/wordle/">日本語</a> <a href="https://2048hub.com/es/wordle/">Español</a> <a href="https://2048hub.com/fr/wordle/">Français</a> <a href="https://2048hub.com/it/wordle/">Italiano</a> <a href="https://2048hub.com/pt/wordle/">Português</a> <a href="https://2048hub.com/de/wordle/">Deutsch</a> <a href="https://2048hub.com/tr/wordle/">Türkçe</a> <a href="https://2048hub.com/ko/wordle/">한국어</a></p>
+    <p><a href="https://2048hub.com/es/">← Inicio · 2048 Hub</a></p>
+  </section>
+
+  <script>
+    window.WORDLE_I18N = {
+    daily: "Diario",
+    practice: "Práctica",
+    hard: "Difícil",
+    dailyMeta: "Diario #{n}",
+    practiceMeta: "Práctica",
+    correct: "correcta",
+    present: "está en la palabra, otro lugar",
+    absent: "no está en la palabra",
+    empty: "Vacío",
+    enter: "Enviar",
+    backspace: "Borrar",
+    nextPuzzle: "Siguiente puzzle diario en {time}",
+    wins: ["Genial", "Magnífico", "Impresionante", "Espléndido", "Bien", "Uf"],
+    solved: "Resuelto",
+    wordWas: "La palabra era {word}",
+    newPractice: "Nueva práctica",
+    played: "Jugadas",
+    winPct: "% victorias",
+    streak: "Racha",
+    maxStreak: "Mejor racha",
+    copied: "Resultado copiado",
+    copyFailed: "No se pudo copiar.",
+    notEnough: "Faltan letras",
+    notInList: "No está en la lista",
+    greenLock: "La letra {n} debe ser {letter}",
+    needOne: "El intento debe contener {letter}",
+    needMany: "El intento debe contener {n} {letter}"
+    };
+  </script>
+  <script src="./words.js"></script>
+  <script src="./score.js"></script>
+  <script src="./game.js"></script>
+  <script src="../../hub-bar.js" data-hub-title="Wordle" data-hub-home="https://2048hub.com/es/" data-hub-back-aria="Volver a 2048 Hub"></script>
+</body>
+</html>

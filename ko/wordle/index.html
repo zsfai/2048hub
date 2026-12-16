@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <base href="/wordle/">
+  <link rel="alternate" hreflang="en" href="https://2048hub.com/wordle/">
+  <link rel="alternate" hreflang="ja" href="https://2048hub.com/ja/wordle/">
+  <link rel="alternate" hreflang="es" href="https://2048hub.com/es/wordle/">
+  <link rel="alternate" hreflang="fr" href="https://2048hub.com/fr/wordle/">
+  <link rel="alternate" hreflang="it" href="https://2048hub.com/it/wordle/">
+  <link rel="alternate" hreflang="pt-BR" href="https://2048hub.com/pt/wordle/">
+  <link rel="alternate" hreflang="de" href="https://2048hub.com/de/wordle/">
+  <link rel="alternate" hreflang="tr" href="https://2048hub.com/tr/wordle/">
+  <link rel="alternate" hreflang="ko" href="https://2048hub.com/ko/wordle/">
+  <link rel="alternate" hreflang="x-default" href="https://2048hub.com/wordle/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordle: 매일 다섯 글자 단어 퍼즐 | 2048 Hub</title>
+  <meta name="description" content="무료 매일 단어 퍼즐. 영어 다섯 글자 단어를 여섯 번 안에 맞히세요. 색 힌트, 하드 모드, 통계, 연습 모드가 있습니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://2048hub.com/ko/wordle/">
+  <link rel="icon" type="image/png" href="./logo.png">
+  <link rel="apple-touch-icon" href="./logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://2048hub.com/ko/wordle/">
+  <meta property="og:title" content="Wordle: 매일 다섯 글자 단어 퍼즐 | 2048 Hub">
+  <meta property="og:description" content="무료 매일 단어 퍼즐. 영어 다섯 글자 단어를 여섯 번 안에 맞히세요. 색 힌트, 하드 모드, 통계, 연습 모드가 있습니다.">
+  <meta property="og:site_name" content="2048 Hub">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:image" content="https://2048hub.com/og/games/wordle.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="2048 Hub Wordle 타일에 적힌 WORDS">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://2048hub.com/og/games/wordle.png">
+  <meta name="twitter:image:alt" content="2048 Hub Wordle 타일에 적힌 WORDS">
+  <meta name="twitter:title" content="Wordle: 매일 다섯 글자 단어 퍼즐 | 2048 Hub">
+  <meta name="twitter:description" content="무료 매일 단어 퍼즐. 영어 다섯 글자 단어를 여섯 번 안에 맞히세요. 색 힌트, 하드 모드, 통계, 연습 모드가 있습니다.">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Wordle",
+  "description": "무료 매일 영어 다섯 글자 단어 퍼즐. 여섯 번의 추측, 색 힌트, 하드 모드, 통계, 연습. 퍼즐은 UTC 자정에 바뀝니다.",
+  "url": "https://2048hub.com/ko/wordle/",
+  "inLanguage": "ko",
+  "applicationCategory": "Game",
+  "genre": "Word puzzle",
+  "operatingSystem": "Web Browser",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "isFamilyFriendly": true,
+  "datePublished": "2026-12-16",
+  "featureList": [
+    "매일 영어 다섯 글자 단어",
+    "초록, 노랑, 회색 힌트와 여섯 번의 추측",
+    "하드 모드, 통계, 연습"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "2048 Hub",
+    "url": "https://2048hub.com/"
+  },
+  "image": "https://2048hub.com/og/games/wordle.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wordle은 어떻게 플레이하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "여섯 번 안에 영어 다섯 글자 단어를 맞히세요. 초록은 위치가 맞음, 노랑은 단어에 있지만 위치가 다름, 회색은 단어에 없음입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "하드 모드란?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "하드 모드에서는 이전 힌트를 다음 추측에서도 써야 합니다. 초록 글자는 같은 자리에 두고, 노랑 글자는 다시 사용해야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "공식 Wordle인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 2048 Hub의 독립적인 매일 단어 퍼즐이며 The New York Times와 관련이 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "데일리 퍼즐은 언제 바뀌나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "UTC 자정에 바뀝니다. 그날은 모든 언어 페이지가 같은 영어 정답을 사용합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "같은 글자가 여러 개면 어떻게 표시되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "글자는 정답에 나온 횟수만큼만 표시됩니다. 정답에 더 없으면 남은 같은 글자는 회색입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "연습 모드가 데일리 연속 기록에 영향을 주나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 연습은 다른 단어를 사용합니다. 데일리 연속 기록과 그날의 통계는 바뀌지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "모든 언어 페이지의 정답이 영어인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 페이지 언어는 화면, 도움말, FAQ를 바꿉니다. 정답과 유효한 추측은 여전히 영어 다섯 글자 단어입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "여기서 무료로 플레이할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 2048 Hub의 Wordle은 브라우저에서 무료입니다. 계정이나 다운로드가 필요 없습니다. 기록은 이 브라우저에 남습니다."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://2048hub.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Wordle",
+      "item": "https://2048hub.com/ko/wordle/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div id="game">
+    <header class="topbar">
+      <button type="button" class="icon-btn" id="help-btn" aria-label="플레이 방법">?</button>
+      <div class="brand">
+        <img class="brand-logo" src="./logo.png" width="42" height="42" alt="Wordle">
+        <h1>Wordle</h1>
+        <p class="puzzle-meta" id="puzzle-meta">데일리</p>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="stats-btn" aria-label="통계">▦</button>
+        <button type="button" class="icon-btn" id="settings-btn" aria-label="설정">⚙</button>
+      </div>
+    </header>
+
+    <div class="mode-switch" role="tablist" aria-label="게임 모드">
+      <button type="button" class="mode-btn is-active" id="mode-daily" role="tab" aria-selected="true">데일리</button>
+      <button type="button" class="mode-btn" id="mode-practice" role="tab" aria-selected="false">연습</button>
+    </div>
+
+    <div id="board" role="grid" aria-label="추측 보드"></div>
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <div id="end-panel" hidden>
+      <p id="end-message"></p>
+      <p id="countdown" class="countdown" hidden></p>
+      <div class="end-actions">
+        <button type="button" id="share-btn">공유</button>
+        <button type="button" id="practice-btn">연습</button>
+      </div>
+    </div>
+
+    <div id="keyboard" aria-label="키보드"></div>
+  </div>
+
+  <div class="modal" id="help-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <button type="button" class="dialog-close" data-close="help-modal" aria-label="닫기">×</button>
+      <h2 id="help-title">플레이 방법</h2>
+      <p>6번 안에 단어를 맞히세요. 각 추측은 실제 영어 5글자 단어여야 합니다. 타일 색이 얼마나 가까운지 알려 줍니다.</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex correct">W</span><span class="ex">E</span><span class="ex">A</span><span class="ex">R</span><span class="ex">Y</span>
+      </div>
+      <p>W는 단어에 있고 위치도 맞습니다.</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex">P</span><span class="ex present">I</span><span class="ex">L</span><span class="ex">L</span><span class="ex">S</span>
+      </div>
+      <p>I는 단어에 있지만 위치가 다릅니다.</p>
+      <div class="example" aria-hidden="true">
+        <span class="ex">V</span><span class="ex">A</span><span class="ex absent">G</span><span class="ex">U</span><span class="ex">E</span>
+      </div>
+      <p>G는 단어에 없습니다.</p>
+      <p>매일 UTC 자정에 새 퍼즐이 나옵니다. 연습 모드는 다른 단어를 쓰며 데일리 연속 기록에 영향을 주지 않습니다. 정답은 영어 다섯 글자입니다.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="stats-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="stats-title">
+      <button type="button" class="dialog-close" data-close="stats-modal" aria-label="닫기">×</button>
+      <h2 id="stats-title">통계</h2>
+      <div class="stat-row" id="stat-row"></div>
+      <h3>추측 횟수 분포</h3>
+      <div id="dist" class="dist"></div>
+      <p id="stats-countdown" class="countdown" hidden></p>
+      <button type="button" id="stats-share" hidden>공유</button>
+    </div>
+  </div>
+
+  <div class="modal" id="settings-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <button type="button" class="dialog-close" data-close="settings-modal" aria-label="닫기">×</button>
+      <h2 id="settings-title">설정</h2>
+      <label class="setting">
+        <span>
+          <strong>하드 모드</strong>
+          <small id="hard-note">이미 나온 힌트는 다음 추측에서도 써야 합니다. 첫 추측 전에만 바꿀 수 있습니다.</small>
+        </span>
+        <input type="checkbox" id="hard-toggle">
+      </label>
+      <label class="setting">
+        <span>
+          <strong>고대비</strong>
+          <small>초록과 노랑 대신 주황과 파랑을 사용합니다.</small>
+        </span>
+        <input type="checkbox" id="contrast-toggle">
+      </label>
+      <fieldset class="theme-set">
+        <legend>테마</legend>
+        <label><input type="radio" name="theme" value="system"> 시스템</label>
+        <label><input type="radio" name="theme" value="dark"> 어둡게</label>
+        <label><input type="radio" name="theme" value="light"> 밝게</label>
+      </fieldset>
+    </div>
+  </div>
+
+  <section class="game-about">
+    <h2>2048 Hub의 Wordle</h2>
+    <p>여섯 번 안에 영어 다섯 글자 단어를 맞히세요. 매일 새 퍼즐이 나오고, 연습 모드는 데일리 연속 기록을 바꾸지 않은 채 다른 단어를 플레이합니다. 2048 Hub의 독립 게임이며 The New York Times와 관련이 없습니다.</p>
+    <h3>규칙</h3>
+    <ul>
+      <li>실제 영어 다섯 글자 단어를 맞히세요. 기회는 여섯 번입니다.</li>
+      <li>초록은 위치가 맞음, 노랑은 단어에 있지만 위치가 다름, 회색은 단어에 없거나 이미 표시된 글자의 나머지입니다.</li>
+      <li>데일리 퍼즐은 UTC 자정에 바뀝니다. 연습은 다른 단어를 쓰며 데일리 연속 기록을 바꾸지 않습니다.</li>
+      <li>하드 모드는 첫 추측 전에만 켤 수 있습니다. 이후 추측은 이미 나온 힌트를 써야 합니다.</li>
+    </ul>
+    <h3>FAQ</h3>
+    <h4>Wordle은 어떻게 플레이하나요?</h4>
+    <p>여섯 번 안에 영어 다섯 글자 단어를 맞히세요. 초록은 위치가 맞음, 노랑은 단어에 있지만 위치가 다름, 회색은 단어에 없음입니다.</p>
+    <h4>하드 모드란?</h4>
+    <p>하드 모드에서는 이전 힌트를 다음 추측에서도 써야 합니다. 초록 글자는 같은 자리에 두고, 노랑 글자는 다시 사용해야 합니다.</p>
+    <h4>공식 Wordle인가요?</h4>
+    <p>아니요. 2048 Hub의 독립적인 매일 단어 퍼즐이며 The New York Times와 관련이 없습니다.</p>
+    <h4>데일리 퍼즐은 언제 바뀌나요?</h4>
+    <p>UTC 자정에 바뀝니다. 그날은 모든 언어 페이지가 같은 영어 정답을 사용합니다.</p>
+    <h4>같은 글자가 여러 개면 어떻게 표시되나요?</h4>
+    <p>글자는 정답에 나온 횟수만큼만 표시됩니다. 정답에 더 없으면 남은 같은 글자는 회색입니다.</p>
+    <h4>연습 모드가 데일리 연속 기록에 영향을 주나요?</h4>
+    <p>아니요. 연습은 다른 단어를 사용합니다. 데일리 연속 기록과 그날의 통계는 바뀌지 않습니다.</p>
+    <h4>모든 언어 페이지의 정답이 영어인가요?</h4>
+    <p>네. 페이지 언어는 화면, 도움말, FAQ를 바꿉니다. 정답과 유효한 추측은 여전히 영어 다섯 글자 단어입니다.</p>
+    <h4>여기서 무료로 플레이할 수 있나요?</h4>
+    <p>네. 2048 Hub의 Wordle은 브라우저에서 무료입니다. 계정이나 다운로드가 필요 없습니다. 기록은 이 브라우저에 남습니다.</p>
+    <p>관련 퍼즐: <a href="https://2048hub.com/ko/nerdle/">Nerdle, 매일 수식 퍼즐</a></p>
+    <h3>언어</h3>
+    <p class="lang-links"><a href="https://2048hub.com/wordle/">English</a> <a href="https://2048hub.com/ja/wordle/">日本語</a> <a href="https://2048hub.com/es/wordle/">Español</a> <a href="https://2048hub.com/fr/wordle/">Français</a> <a href="https://2048hub.com/it/wordle/">Italiano</a> <a href="https://2048hub.com/pt/wordle/">Português</a> <a href="https://2048hub.com/de/wordle/">Deutsch</a> <a href="https://2048hub.com/tr/wordle/">Türkçe</a> <a href="https://2048hub.com/ko/wordle/">한국어</a></p>
+    <p><a href="https://2048hub.com/ko/">← 홈 · 2048 Hub</a></p>
+  </section>
+
+  <script>
+    window.WORDLE_I18N = {
+    daily: "데일리",
+    practice: "연습",
+    hard: "하드",
+    dailyMeta: "데일리 #{n}",
+    practiceMeta: "연습",
+    correct: "위치 맞음",
+    present: "단어에 있지만 위치 다름",
+    absent: "단어에 없음",
+    empty: "빈칸",
+    enter: "입력",
+    backspace: "지우기",
+    nextPuzzle: "다음 데일리까지 {time}",
+    wins: ["천재", "대단해요", "멋져요", "훌륭해요", "좋아요", "아슬아슬"],
+    solved: "해결",
+    wordWas: "정답은 {word}",
+    newPractice: "새 연습",
+    played: "플레이",
+    winPct: "승률",
+    streak: "연속",
+    maxStreak: "최장 연속",
+    copied: "결과를 복사했습니다",
+    copyFailed: "복사하지 못했습니다.",
+    notEnough: "글자가 부족합니다",
+    notInList: "단어 목록에 없습니다",
+    greenLock: "{n}번째 글자는 {letter}여야 합니다",
+    needOne: "추측에 {letter}가 있어야 합니다",
+    needMany: "추측에 {letter}가 {n}개 있어야 합니다"
+    };
+  </script>
+  <script src="./words.js"></script>
+  <script src="./score.js"></script>
+  <script src="./game.js"></script>
+  <script src="../../hub-bar.js" data-hub-title="Wordle" data-hub-home="https://2048hub.com/ko/" data-hub-back-aria="2048 Hub로 돌아가기"></script>
+</body>
+</html>
