@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
-"""Fixed deploy zip for manual releases.
+"""Fixed deploy zip for 2048 Hub.
 
-Default profile (release): slim + fast — ~90 MB, finishes in a few seconds.
+This command always builds the same production package:
+  full locale game trees, no zip compression, output 2048hub-deploy.zip
+  in the repo root.
 
 Usage:
   python scripts/pack-release.py
-  python scripts/pack-release.py release
-  python scripts/pack-release.py compact -o D:/tmp/2048hub.zip
-  python scripts/pack-release.py full
-
-Or from repo root on Windows:  pack.bat
+  pack.bat
 """
 from __future__ import annotations
 
@@ -22,31 +20,10 @@ ROOT = Path(__file__).resolve().parents[1]
 PACK_DEPLOY = Path(__file__).resolve().parent / "pack-deploy.py"
 DEFAULT_ZIP = ROOT / "2048hub-deploy.zip"
 
-# (pack-deploy flags…)
-PROFILES: dict[str, tuple[str, ...]] = {
-    "release": ("--slim", "--fast"),
-    "compact": ("--slim",),
-    "full": ("--full", "--fast"),
-}
-
-PROFILE_HELP = {
-    "release": "Slim layout + no zip compression (~90 MB). Default for production upload.",
-    "compact": "Slim + deflate (~60 MB). Smaller download, slightly slower pack.",
-    "full": "All locale game assets, no compression (~400 MB). Use if slim breaks a locale.",
-}
-
 
 def main() -> None:
     ap = argparse.ArgumentParser(
-        description="Build 2048hub deploy zip using a fixed profile.",
-    )
-    ap.add_argument(
-        "profile",
-        nargs="?",
-        default="release",
-        choices=sorted(PROFILES),
-        metavar="PROFILE",
-        help="release (default) | compact | full",
+        description="Build the fixed 2048hub deploy zip: full tree, no compression.",
     )
     ap.add_argument(
         "-o",
@@ -58,10 +35,8 @@ def main() -> None:
     args = ap.parse_args()
 
     out = args.output.resolve()
-    flags = PROFILES[args.profile]
-    cmd = [sys.executable, str(PACK_DEPLOY), *flags, str(out)]
-
-    print(f"Profile: {args.profile} — {PROFILE_HELP[args.profile]}", flush=True)
+    cmd = [sys.executable, str(PACK_DEPLOY), "--full", "--fast", str(out)]
+    print("Fixed pack: full locale trees, no compression", flush=True)
     print("Running:", " ".join(cmd), flush=True)
     subprocess.check_call(cmd)
     print(f"Done: {out}", flush=True)

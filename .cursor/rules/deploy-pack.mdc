@@ -1,0 +1,18 @@
+---
+description: Fixed 2048 Hub deploy zip. Always the same full uncompressed package.
+alwaysApply: true
+---
+
+# Deploy zip
+
+The production package is fixed. Do not switch pack mode between sessions.
+
+- Command: `pack.bat`, or `python scripts/pack-release.py`
+- Output: `2048hub-deploy.zip` in the repo root
+- Contents: full site tree, including each locale game folder's own assets
+- Compression: none
+- Expected size: about 281 MB
+
+Do not use slim, compact, deflate, `Compress-Archive`, or a zip of the whole repo.
+Do not change `scripts/pack-release.py` or `pack.bat` to a different default.
+If a pack is requested, run the fixed command and report the zip path, file count, and size.

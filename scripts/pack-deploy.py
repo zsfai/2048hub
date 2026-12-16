@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Build a production zip with only site-essential files for 2048hub.
 
-Prefer the fixed entry point (manual releases):
+Fixed production entry point:
 
   python scripts/pack-release.py
   pack.bat
 
-Low-level flags: --slim (default), --full, --fast, [output.zip]
+That entry always passes --full --fast and writes 2048hub-deploy.zip
+in the repo root. Do not switch the default pack to slim.
 """
 from __future__ import annotations
 
@@ -15,7 +16,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_OUT = ROOT.parent / "2048hub-deploy.zip"
+DEFAULT_OUT = ROOT / "2048hub-deploy.zip"
 
 # Top-level / any-depth directory names to skip entirely.
 # Do NOT put "scripts" here — Construct games ship runtime under */scripts/
@@ -186,18 +187,17 @@ def main() -> None:
 
     argv = sys.argv[1:]
     check_dup = False
-    fast = False
+    fast = True
     slim = False
     if "--full" in argv:
         argv = [a for a in argv if a != "--full"]
-    else:
-        slim = True
     if "--fast" in argv:
-        fast = True
         argv = [a for a in argv if a != "--fast"]
     if "--slim" in argv:
-        slim = True
-        argv = [a for a in argv if a != "--slim"]
+        raise SystemExit(
+            "Slim packs are disabled. Production zip is always full and uncompressed. "
+            "Run: python scripts/pack-release.py"
+        )
     if "--check-duplicates" in argv:
         check_dup = True
         argv = [a for a in argv if a != "--check-duplicates"]
